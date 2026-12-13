@@ -3422,11 +3422,11 @@
 			(at 158.75 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/Vishay_CRCW_Resistors.pdf"
+		(property "Datasheet" "https://www.yageo.com"
 			(at 158.75 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "0 Ohm 0402 RF Path Selector Jumper (Populated Default = Onboard GPS Chip Antenna AE2)"
+		(property "Description" "0 Ohm 0402 Jumper Resistor (GNSS MAX-M10S RF_IN to Chip Antenna AE2 Select)"
 			(at 158.75 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3486,11 +3486,11 @@
 			(at 170.18 90.17 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
 			(at 170.18 90.17 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "0402 RF Pi-Match Shunt Capacitor Site (DNP Default, GNSS Chip Antenna Tuning)"
+		(property "Description" "Matching Capacitor DNP 0402 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 1)"
 			(at 170.18 90.17 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3574,11 +3574,11 @@
 			(at 181.61 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_LQG15_RF_Inductor.pdf"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=LQW15AN"
 			(at 181.61 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "0402 RF Pi-Match Series Element (0 Ohm Default / GNSS Chip Antenna Tuning Inductor)"
+		(property "Description" "0 Ohm / Matching Inductor 0402 (GNSS Chip Antenna AE2 Pi-Match Series Element)"
 			(at 181.61 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3638,11 +3638,11 @@
 			(at 190.5 90.17 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
 			(at 190.5 90.17 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "0402 RF Pi-Match Shunt Capacitor Site (DNP Default, GNSS Chip Antenna Tuning)"
+		(property "Description" "Matching Capacitor DNP 0402 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 2)"
 			(at 190.5 90.17 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3726,11 +3726,11 @@
 			(at 200.66 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/pulse-electronics/W3011/2267905"
+		(property "Datasheet" "https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf"
 			(at 200.66 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "Pulse Electronics W3011 1575.42 MHz GPS L1 Ceramic Chip Antenna (3.2x1.6mm, 4.0x4.25mm Ground Keepout)"
+		(property "Description" "Pulse W3011 1.575GHz Ceramic GNSS Chip Antenna (MAX-M10S, Top Exposed Edge), 3.2x1.6mm"
 			(at 200.66 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3828,11 +3828,11 @@
 			(at 158.75 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/Vishay_CRCW_Resistors.pdf"
+		(property "Datasheet" "https://www.yageo.com"
 			(at 158.75 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "0 Ohm 0402 RF Path Selector Jumper (DNP Default; Move R31 Here to Enable External U.FL J7)"
+		(property "Description" "0 Ohm 0402 Jumper Resistor DNP (GNSS MAX-M10S RF_IN to External U.FL J7 Select)"
 			(at 158.75 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3879,11 +3879,11 @@
 			(at 198.12 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/Hirose_UFL.pdf"
+		(property "Datasheet" "https://www.hirose.com/product/series/U.FL"
 			(at 198.12 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "Hirose U.FL-R-SMT-1 50 Ohm Micro Coaxial Receptacle (Optional External GNSS Antenna via R32, Top Edge)"
+		(property "Description" "Hirose U.FL-R-SMT-1 50 Ohm Micro Coaxial Receptacle (External GNSS Antenna, Top Edge)"
 			(at 198.12 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

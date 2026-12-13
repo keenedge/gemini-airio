@@ -2,20 +2,20 @@
 
 An open-hardware paraglider variometer and flight instrument designed in **KiCad 10.0.7**, built around a **bare Nordic `nRF52840` (`aQFN-73`)**, a centered **2.9" `ST7305` reflective SPI LCD (`B50B`) via 24-pin 0.5 mm FPC**, dual top-layer solar panels, 4-layer RF + signal/GND/power/mixed PCB stackup, barometric + 9-DOF IMU fusion, USB-C + solar 1S LiPo power, multi-constellation GNSS (`U.FL`), and an 868/915 MHz FLARM/FANET LoRa transceiver (`U.FL`).
 
-## Physical Stackup & Mechanical Layout (`135.0 × 74.0 mm` Landscape Panel / `91.0 × 74.0 mm` Main Board)
+## Physical Stackup & Mechanical Layout (`135.0 × 54.0 mm` Compact Landscape Panel / `91.0 × 54.0 mm` Main Board)
 
 - **Detachable Solar Wings (Short Sides, `0..22 mm` & `113..135 mm`)**:
-  - Two `18.0 × 70.0 mm` monocrystalline solar panels on the top layer with **zero components and zero copper planes underneath**.
-  - Separated from the main board at `x = 22.0 mm` and `x = 113.0 mm` by **1.6 mm routed breakaway slots** and **3× mouse-bite perforation tabs per side** (`5× 0.5 mm` NPTH holes at `0.8 mm` pitch) so the wings can be cleanly snapped off.
+  - Two `18.0 × 50.0 mm` monocrystalline solar panels on the top layer with **zero components and zero copper planes underneath**.
+  - Separated from the main board at `x = 22.0 mm` and `x = 113.0 mm` by **3× `1.6 mm` routed breakaway slots** and **2× mouse-bite perforation tabs per side** (`5× 0.5 mm` NPTH holes at `0.8 mm` pitch) so the wings can be cleanly snapped off.
 - **1.0 cm Buffers (`22..32 mm` & `103..113 mm`)**:
-  - Dedicated `10.0 mm` structural buffer between each mouse-bite line and the centered screen edge, housing all **4× M2.5 mounting holes (`H1–H4`)** centered at `x = 27.0 / 108.0 mm`, `y = 6.5 / 67.5 mm` (`81.0 × 61.0 mm` hole pattern).
-- **Top Long Edge (`F.Cu` — RF Band, `y = 0..21 mm`)**:
-  - `2450AT18A100` BLE chip antenna (`AE1`, all-layer copper keepout underneath) + harmonic match (`L8`, `C53`, `L7`, `C52`); Pulse `W3011` onboard 1575.42 MHz GPS ceramic chip antenna (`AE2`, `4.0 × 4.25 mm` ground keepout) + 0402 Pi match (`C59`, `L9`, `C60`) & 0 Ω path selector (`R31` populated default for `AE2`, `R32` DNP for optional `U.FL` `J7`) → `MAX-M10S` (`U11`); FLARM/LoRa `U.FL` (`J8`) → `C42` → `BGS12WN6E6327` (`U13`) → `0900FM15K0039` (`FL1`) → `SX1262` (`U12`) + TCXO (`Y2`) + `L3/L4`.
-- **Bottom Long Edge (`F.Cu` — Controls & USB-C, `y = 53..74 mm`)**:
+  - Dedicated `10.0 mm` structural buffer between each mouse-bite line and the centered screen edge, housing all **4× M2.5 mounting holes (`H1–H4`)** centered at `x = 27.0 / 108.0 mm`, `y = 6.0 / 48.0 mm` (`81.0 × 42.0 mm` hole pattern).
+- **Top Exposed Edge (`F.Cu` — Antennas Only, `y = 0..11.4 mm`)**:
+  - `2450AT18A100` BLE chip antenna (`AE1`, all-layer copper keepout underneath) + harmonic match (`L8`, `C53`, `L7`, `C52`); Pulse `W3011` onboard 1575.42 MHz GPS ceramic chip antenna (`AE2`, all-layer keepout underneath) + 0402 Pi match (`C59`, `L9`, `C60`) & 0 Ω path selector (`R31` populated default for `AE2`, `R32` DNP for optional `U.FL` `J7`); and FLARM/LoRa `U.FL` (`J8`).
+- **Bottom Exposed Edge (`F.Cu` — Controls & USB-C, `y = 42.6..54.0 mm`)**:
   - 4 glove-friendly tactile buttons (`SW3–SW6`) flanking centered USB-C (`J1`), ESD diode (`D3`), and status LEDs (`D4–D6`) with adjacent passives (`R1/R2`, `R7/R8/R22`).
-- **Centered Landscape Display & Under-Screen Zone (`32.025..102.975 × 21.45..52.55 mm`)**:
+- **Centered Landscape Display & Under-Screen Zone (`32.025..102.975 × 11.45..42.55 mm`)**:
   - `B50B` 2.9" `ST7305` reflective LCD (`70.95 × 31.10 mm` landscape) driven via 24-pin 0.5 mm FPC (`J5`, Amphenol `F32Q`) at the screen's left edge.
-  - **All other components sit under the screen**: bare `nRF52840` (`U6`), crystals (`Y1`, `Y3`), sensors (`U8–U10`), power/charger/protection/fuel gauge/regulators (`U1–U5`, `L1–L2`, `Q1–Q2`, `D1/D2/D8`, `R11`, `SW1`), audio (`U7`, `BZ1`), load switches (`Q3`, `Q4`, `D7`), microSD (`J6`), SWD (`J4`), bottom through-hole JST-PH connectors (`J2`, `J3`, `J9`), and the `46 × 32 mm` 1S LiPo pouch on `B.Cu`.
+  - **All electronics sit under the screen**: RF ICs (`MAX-M10S` `U11`, `SX1262` `U12`, `0900FM15K0039` `FL1`, `BGS12WN6E6327` `U13`, `32 MHz` TCXO `Y2`), bare `nRF52840` (`U6`), crystals (`Y1`, `Y3`), sensors (`U8–U10`), power/charger/protection/fuel gauge/regulators (`U1–U5`, `L1–L2`, `Q1–Q2`, `D1/D2/D8`, `R11`, `SW1`), audio (`U7`, `BZ1`), load switches (`Q3`, `Q4`, `D7`), microSD (`J6`), SWD (`J4`), bottom through-hole JST-PH connectors (`J2`, `J3`, `J9`), and the `44 × 28 mm` 1S LiPo pouch on `B.Cu`.
 - **4-Layer Stackup (Main Board Only, `x = 23.4..111.6 mm`)**:
   - `F.Cu` (Signal + 50 Ω RF) → `In1.Cu` (`GND` plane, voided under `AE1` & `AE2`) → `In2.Cu` (`+3V3` main plane + `VSYS` and `+5V` islands) → `B.Cu` (Mixed `GND` pour + bottom routing).
 
@@ -54,8 +54,8 @@ An open-hardware paraglider variometer and flight instrument designed in **KiCad
 
 - Top-level schematic: [gemini-airio.kicad_sch](gemini-airio.kicad_sch) (`kicad-cli sch erc`: **0 Errors, 0 Warnings**)
 - Sub-sheets: [power.kicad_sch](power.kicad_sch), [mcu_ui.kicad_sch](mcu_ui.kicad_sch), [sensors.kicad_sch](sensors.kicad_sch), [gnss.kicad_sch](gnss.kicad_sch), [lora_rf.kicad_sch](lora_rf.kicad_sch)
-- PCB layout: [gemini-airio.kicad_pcb](gemini-airio.kicad_pcb) — **135.0 mm × 74.0 mm** landscape panel (**91.0 mm × 74.0 mm** main board + two `22.0 mm` mouse-bite detachable solar wings), 4-layer stackup (`F.Cu` Signal + 50 Ω RF, `In1.Cu` GND, `In2.Cu` PWR, `B.Cu` Mixed), **160 footprints** (147 schematic parts incl. 3 DNP + 4 M2.5 mounting holes + 6 mouse-bite tabs + 3 3D assembly anchors; all non-RF passives placed beside their target pins)
-  - `kicad-cli pcb drc --refill-zones`: **0** clearance, **0** shorting items, **0** courtyard overlap, **0** hole clearance, **0** via dangling, **0** keepout/items-not-allowed, **0** copper/silk edge clearance, **0** malformed outline (`160` `unconnected_items` & silkscreen warnings remain for final interactive KiCad routing cleanup; all GNSS RF nets 100% routed)
+- PCB layout: [gemini-airio.kicad_pcb](gemini-airio.kicad_pcb) — **135.0 mm × 54.0 mm** compact landscape panel (**91.0 mm × 54.0 mm** main board + two `22.0 mm` mouse-bite detachable solar wings), 4-layer stackup (`F.Cu` Signal + 50 Ω RF, `In1.Cu` GND, `In2.Cu` PWR, `B.Cu` Mixed), **158 footprints** (147 schematic parts incl. 3 DNP + 4 M2.5 mounting holes + 4 mouse-bite tabs + 3 3D assembly anchors; all 81 non-RF passives placed beside their target pins, avg `3.73 mm`)
+  - `kicad-cli pcb drc --refill-zones`: **0** clearance, **0** shorting items, **0** courtyard overlap, **0** hole clearance, **0** via dangling, **0** keepout/items-not-allowed, **0** copper/silk edge clearance, **0** malformed outline (`166` `unconnected_items`, `126` `silk_over_copper`, `115` `silk_overlap`, `1` `starved_thermal` remain for final interactive KiCad routing cleanup)
 - 3D Layout & Models: [gemini-airio.step](gemini-airio.step) + custom VRML models in [3dmodels/](3dmodels/) ([ST7305_29_Screen.wrl](3dmodels/ST7305_29_Screen.wrl), [Solar_Panel_70x18.wrl](3dmodels/Solar_Panel_70x18.wrl), [LiPo_5060_Pouch.wrl](3dmodels/LiPo_5060_Pouch.wrl)) + renders in [renders/](renders/)
 - BOMs: [bom.csv](bom.csv) (raw KiCad BOM, 147 parts incl. 3 DNP) and [bom_priced.csv](bom_priced.csv) (LCSC vs. DigiKey pricing comparison)
 

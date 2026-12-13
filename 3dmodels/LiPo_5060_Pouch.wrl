@@ -10,12 +10,12 @@ Transform {
           shininess 0.5
         }
       }
-      geometry Box { size 18.11024 12.59843 2.36220 }
+      geometry Box { size 17.32283 11.02362 2.36220 }
     }
   ]
 }
 Transform {
-  translation -8.07087 0.00000 1.25984
+  translation -7.67717 0.00000 1.25984
   children [
     Shape {
       appearance Appearance {
@@ -25,7 +25,7 @@ Transform {
           shininess 0.4
         }
       }
-      geometry Box { size 2.36220 12.67717 2.40157 }
+      geometry Box { size 2.16535 11.10236 2.40157 }
     }
   ]
 }
