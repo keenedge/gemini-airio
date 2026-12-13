@@ -1,0 +1,1088 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e2dfb46b-fe9d-4d0c-a87d-012afab8c548")
+	(paper "A3")
+	(title_block
+		(title "Gemini AirIO - Paraglider Vario (Bare nRF52840 + ST7305 + SX1262)")
+		(date "2026-12-13")
+		(rev "v2.0")
+		(company "Gemini AirIO")
+	)
+	(lib_symbols
+		
+	)
+	(text "GEMINI AIRIO — PARAGLIDER VARIO v2.0 (BARE nRF52840 + B50B ST7305 LCD)"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left bottom))
+		(uuid "c041e6de-9e3f-4e53-a127-a2cf5c64a67c")
+	)
+	(sheet
+		(at 30.48 35.56)
+		(size 55.88 35.56)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "f74b5c1f-79ea-43b7-9176-034e557feb37")
+		(property "Sheetname" "Power & Solar"
+			(at 30.48 34.29 0)
+			(effects (font (size 1.524 1.524) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 30.48 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "USB_DP" bidirectional
+			(at 86.36 40.64 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "a43e9287-5393-45f7-8159-2695b2fce9d0")
+		)
+		(pin "USB_DM" bidirectional
+			(at 86.36 43.18 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "3008b698-b8ae-4d3d-a8d9-70b635b098bc")
+		)
+		(pin "AUDIO_EN" input
+			(at 86.36 45.72 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "c81a8ca0-09b5-4888-9d80-4a6068e2b532")
+		)
+		(pin "CHG_STAT" output
+			(at 86.36 48.26 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "f82c36a7-4f8e-4083-94b7-10842d0ea4e8")
+		)
+		(pin "BAT_ALERT" output
+			(at 86.36 50.8 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "671675e7-3377-4cfe-80eb-926d6d5b86bd")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 86.36 53.34 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "cf2e565e-9899-4f1e-b0d5-ec09e8618d57")
+		)
+		(pin "I2C_SCL" output
+			(at 86.36 55.88 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "394f72a1-5ddb-45c8-8eaa-60adc912c588")
+		)
+		(pin "VSYS" passive
+			(at 86.36 58.42 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "16932008-248b-4a7a-9a06-a599cc10c556")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
+					(page "Power & Solar")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.08 35.56)
+		(size 71.12 76.2)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "53cfc106-8955-4719-82f4-a5f002acee25")
+		(property "Sheetname" "MCU, LCD, Audio & SD"
+			(at 132.08 34.29 0)
+			(effects (font (size 1.524 1.524) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "mcu_ui.kicad_sch"
+			(at 132.08 113.03 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "USB_DP" bidirectional
+			(at 132.08 40.64 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "afdf3c50-bfec-4b46-9d28-029e0d6d2dc0")
+		)
+		(pin "USB_DM" bidirectional
+			(at 132.08 43.18 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "79e2cb5e-c058-4fef-9358-d09147bd598a")
+		)
+		(pin "AUDIO_EN" output
+			(at 132.08 45.72 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "f6fa07c9-3bb7-49d7-a219-611ed931a689")
+		)
+		(pin "CHG_STAT" input
+			(at 132.08 48.26 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "a0cc6a64-3318-4cf2-af9f-333d918da70a")
+		)
+		(pin "BAT_ALERT" input
+			(at 132.08 50.8 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "f9be1e2d-28a9-47a3-a5b5-2c12e5530e0d")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 132.08 53.34 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "d5871204-69b5-474d-912e-8ffad6912cc2")
+		)
+		(pin "I2C_SCL" output
+			(at 132.08 55.88 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "64ec86b8-03f1-4ab4-8418-690e82fecdf7")
+		)
+		(pin "SENS_SCK" output
+			(at 203.2 40.64 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "d5c85396-d1bb-4a5b-abf4-6dc7301cb45b")
+		)
+		(pin "SENS_MOSI" output
+			(at 203.2 43.18 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "ced2ebd1-e917-45db-bb4f-b4a9913a0664")
+		)
+		(pin "SENS_MISO" input
+			(at 203.2 45.72 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "5b29b2e4-6f56-4129-be0f-b7acdb5572da")
+		)
+		(pin "BARO_CS" output
+			(at 203.2 48.26 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "9a7c09c0-b289-4986-a29b-c46a3b756793")
+		)
+		(pin "IMU_CS" output
+			(at 203.2 50.8 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "88a8593a-2c71-4b29-b845-95673c5c8ded")
+		)
+		(pin "IMU_INT1" input
+			(at 203.2 53.34 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "e834ebf9-7b8d-4508-9638-4d0837791210")
+		)
+		(pin "GPS_RX_MCU" input
+			(at 203.2 55.88 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "882ea1b5-6168-4aa2-8fd0-682f277a773f")
+		)
+		(pin "GPS_TX_MCU" output
+			(at 203.2 58.42 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "5fd69295-7d49-470e-919a-6a974322cf54")
+		)
+		(pin "GPS_PPS" input
+			(at 203.2 60.96 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "fcc7bf25-8782-44ae-9d54-06fcd5954064")
+		)
+		(pin "GPS_RST" output
+			(at 203.2 63.5 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "7a5ed52f-e55e-4bcc-aff1-30912f14caff")
+		)
+		(pin "GPS_PWR_EN" output
+			(at 203.2 66.04 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "7295e97a-2f60-4586-bb56-4e9ec35646d4")
+		)
+		(pin "LORA_SCK" output
+			(at 203.2 68.58 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "1c9dffa3-200f-4570-8bf0-ce1dea32628c")
+		)
+		(pin "LORA_MOSI" output
+			(at 203.2 71.12 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "4f9fa926-c72d-40a9-a14f-51fde0ab3954")
+		)
+		(pin "LORA_MISO" input
+			(at 203.2 73.66 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "15a21b1d-be7d-4de2-ae2e-14fb1516dcca")
+		)
+		(pin "LORA_NSS" output
+			(at 203.2 76.2 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "314a086c-71b4-497d-a2fe-4e01d3fa0b14")
+		)
+		(pin "LORA_BUSY" input
+			(at 203.2 78.74 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "4f1c2051-32af-443c-9ef3-90fc29fabbfe")
+		)
+		(pin "LORA_DIO1" input
+			(at 203.2 81.28 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "9643819b-1116-48e0-9010-8550c873ba78")
+		)
+		(pin "LORA_RST" output
+			(at 203.2 83.82 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+			(uuid "e57222d9-94ac-46fc-89ca-c9134f9d9e94")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
+					(page "MCU, LCD, Audio & SD")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 35.56)
+		(size 60.96 35.56)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "0aa94588-d99c-42a6-b619-9e05fea14bd1")
+		(property "Sheetname" "Baro, IMU & Mag"
+			(at 254 34.29 0)
+			(effects (font (size 1.524 1.524) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 254 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "SENS_SCK" input
+			(at 254 40.64 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "8bc512f8-404f-4755-9007-cc47f9b152d2")
+		)
+		(pin "SENS_MOSI" input
+			(at 254 43.18 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "d998c067-8d18-416a-9286-cc02de5583da")
+		)
+		(pin "SENS_MISO" output
+			(at 254 45.72 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ab7c9b8d-3b4e-4dd9-a350-2a2152437beb")
+		)
+		(pin "BARO_CS" input
+			(at 254 48.26 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "18505cc4-9e8d-409b-9225-957ccfcdbfee")
+		)
+		(pin "IMU_CS" input
+			(at 254 50.8 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "3af4a03b-20c7-4221-8a15-5940ce328e90")
+		)
+		(pin "IMU_INT1" output
+			(at 254 53.34 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "0cd3b069-d346-4c31-a85d-f038a27b3b97")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 254 55.88 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "cdbcfad3-dfc7-4855-b3b3-0f593db1c0e2")
+		)
+		(pin "I2C_SCL" input
+			(at 254 58.42 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "09d39a36-0db7-48d9-a7b1-0c13ec2a659c")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
+					(page "Baro, IMU & Mag")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 81.28)
+		(size 60.96 25.4)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "78a20fd5-e063-4e33-930f-83fc32c055ea")
+		(property "Sheetname" "GNSS (MAX-M10S)"
+			(at 254 80.01 0)
+			(effects (font (size 1.524 1.524) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "gnss.kicad_sch"
+			(at 254 107.95 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "GPS_RX_MCU" output
+			(at 254 86.36 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "0c9f1035-ddcd-4e99-b0d9-dd65c0d02ee8")
+		)
+		(pin "GPS_TX_MCU" input
+			(at 254 88.9 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "0b72387e-42c2-4a67-a3a4-41199fdd3eba")
+		)
+		(pin "GPS_PPS" output
+			(at 254 91.44 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "5fea94fa-daa8-4ed4-8cfa-c8894e2920a9")
+		)
+		(pin "GPS_RST" input
+			(at 254 93.98 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "01e2698f-e396-4037-bef5-c7db44b5bee9")
+		)
+		(pin "GPS_PWR_EN" input
+			(at 254 96.52 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "0b7b4360-d72e-45e7-976f-3b55035b1138")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
+					(page "GNSS (MAX-M10S)")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 116.84)
+		(size 60.96 35.56)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "f415c31a-7385-4c58-885e-f4651cadd8ff")
+		(property "Sheetname" "FLARM/FANET LoRa"
+			(at 254 115.57 0)
+			(effects (font (size 1.524 1.524) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "lora_rf.kicad_sch"
+			(at 254 153.67 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "LORA_SCK" input
+			(at 254 121.92 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ed408c01-08f1-4d14-82dd-077eab332d1a")
+		)
+		(pin "LORA_MOSI" input
+			(at 254 124.46 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ea8842eb-9505-476c-96b4-476710ab10dd")
+		)
+		(pin "LORA_MISO" output
+			(at 254 127 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "693ec74f-7f51-4f11-9777-96f33c9b792f")
+		)
+		(pin "LORA_NSS" input
+			(at 254 129.54 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "faeac2cd-2d54-427f-a9c1-0b766755fbc8")
+		)
+		(pin "LORA_BUSY" output
+			(at 254 132.08 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "049228ec-cf3a-4e44-8f89-0d06abb8a22d")
+		)
+		(pin "LORA_DIO1" output
+			(at 254 134.62 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "4dfb1eff-2336-4c38-95df-bafc5f42096a")
+		)
+		(pin "LORA_RST" input
+			(at 254 137.16 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "c6ef7b9b-6768-4b1e-8ec6-d3217c9399bb")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
+					(page "FLARM/FANET LoRa")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 86.36 40.64) (xy 93.98 40.64)
+		)
+		(stroke (width 0) (type default))
+		(uuid "09d69caf-9c91-4095-94f1-645d59f61406")
+	)
+	(label "USB_DP"
+		(at 93.98 40.64 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "8dcc452a-deda-4cc9-bb53-a8c95d8c1c22")
+	)
+	(wire
+		(pts
+			(xy 86.36 43.18) (xy 93.98 43.18)
+		)
+		(stroke (width 0) (type default))
+		(uuid "122f8848-94f0-4c3c-8f41-c145f497d225")
+	)
+	(label "USB_DM"
+		(at 93.98 43.18 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e63c50da-5a93-4788-a212-db242c500f6c")
+	)
+	(wire
+		(pts
+			(xy 86.36 45.72) (xy 93.98 45.72)
+		)
+		(stroke (width 0) (type default))
+		(uuid "6acf264e-018e-42ee-9d47-c3439aeb6515")
+	)
+	(label "AUDIO_EN"
+		(at 93.98 45.72 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "afd85ed0-196b-4d25-be3d-90b961bcdd2a")
+	)
+	(wire
+		(pts
+			(xy 86.36 48.26) (xy 93.98 48.26)
+		)
+		(stroke (width 0) (type default))
+		(uuid "01987b53-fa51-46d1-903e-caa5f0a498e0")
+	)
+	(label "CHG_STAT"
+		(at 93.98 48.26 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a42b624f-ca65-4ecf-ac5d-997a10c00f53")
+	)
+	(wire
+		(pts
+			(xy 86.36 50.8) (xy 93.98 50.8)
+		)
+		(stroke (width 0) (type default))
+		(uuid "15a736e5-3d16-4412-8bab-65f43cead5d0")
+	)
+	(label "BAT_ALERT"
+		(at 93.98 50.8 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d256d6c1-2402-42c7-b5de-86aef913e254")
+	)
+	(wire
+		(pts
+			(xy 86.36 53.34) (xy 93.98 53.34)
+		)
+		(stroke (width 0) (type default))
+		(uuid "6c42d089-4348-4144-9f74-34b4a95ede1c")
+	)
+	(label "I2C_SDA"
+		(at 93.98 53.34 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f1836d77-cc55-4b71-be38-05dc9d7d2ecb")
+	)
+	(wire
+		(pts
+			(xy 86.36 55.88) (xy 93.98 55.88)
+		)
+		(stroke (width 0) (type default))
+		(uuid "85ca890a-1405-4ec8-a585-9491411d74cb")
+	)
+	(label "I2C_SCL"
+		(at 93.98 55.88 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "802102d7-de21-48e5-9b69-43effe2f125d")
+	)
+	(no_connect
+		(at 86.36 58.42)
+		(uuid "f779650c-7a7b-4ed7-b689-825cdad46810")
+	)
+	(wire
+		(pts
+			(xy 132.08 40.64) (xy 124.46 40.64)
+		)
+		(stroke (width 0) (type default))
+		(uuid "99d8b010-bf65-408c-b518-fb44c3844697")
+	)
+	(label "USB_DP"
+		(at 124.46 40.64 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "bd6bb08f-25a2-428f-b7ac-c32fbca2713b")
+	)
+	(wire
+		(pts
+			(xy 132.08 43.18) (xy 124.46 43.18)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5516cc68-608c-4b67-abae-8cdb0d797402")
+	)
+	(label "USB_DM"
+		(at 124.46 43.18 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "1b4dc06b-780f-4cb4-8955-b7219bd4d7dc")
+	)
+	(wire
+		(pts
+			(xy 132.08 45.72) (xy 124.46 45.72)
+		)
+		(stroke (width 0) (type default))
+		(uuid "37af015a-eb70-42f3-b759-60c49ac42cc3")
+	)
+	(label "AUDIO_EN"
+		(at 124.46 45.72 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "9fc2399c-c434-485c-ad08-bc8e4d039be7")
+	)
+	(wire
+		(pts
+			(xy 132.08 48.26) (xy 124.46 48.26)
+		)
+		(stroke (width 0) (type default))
+		(uuid "710c3df9-b3ed-4d05-9f2d-058f90cfbf82")
+	)
+	(label "CHG_STAT"
+		(at 124.46 48.26 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "dde80436-26f2-40d0-9c02-c996b6d64d3b")
+	)
+	(wire
+		(pts
+			(xy 132.08 50.8) (xy 124.46 50.8)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1aab713d-62fa-450d-b929-1cd0fe6c8720")
+	)
+	(label "BAT_ALERT"
+		(at 124.46 50.8 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "86f4e258-274c-4172-be6f-0f8faf9b87d2")
+	)
+	(wire
+		(pts
+			(xy 132.08 53.34) (xy 124.46 53.34)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5eb3f866-4d74-4e47-9a44-0c0219922b17")
+	)
+	(label "I2C_SDA"
+		(at 124.46 53.34 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "d98594c1-090f-4da4-bc64-3f4b7b8fcf15")
+	)
+	(wire
+		(pts
+			(xy 132.08 55.88) (xy 124.46 55.88)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5babb950-4072-41cd-9aa9-b9b08584b1af")
+	)
+	(label "I2C_SCL"
+		(at 124.46 55.88 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "470a99f2-b3fd-4736-ba47-2698960914cb")
+	)
+	(wire
+		(pts
+			(xy 203.2 40.64) (xy 210.82 40.64)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3f1f23c4-fc5d-4995-9601-3f4d60f0b954")
+	)
+	(label "SENS_SCK"
+		(at 210.82 40.64 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "46235235-8f4e-4a6b-b792-6cfa3d727c4d")
+	)
+	(wire
+		(pts
+			(xy 203.2 43.18) (xy 210.82 43.18)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8834cc08-b426-435e-8b28-462ca84aa94d")
+	)
+	(label "SENS_MOSI"
+		(at 210.82 43.18 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4cda122b-2793-42c3-aa30-3e77b2ef91d4")
+	)
+	(wire
+		(pts
+			(xy 203.2 45.72) (xy 210.82 45.72)
+		)
+		(stroke (width 0) (type default))
+		(uuid "7265cc7d-1744-4af5-9f45-31d3243c350d")
+	)
+	(label "SENS_MISO"
+		(at 210.82 45.72 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7a561576-05af-4508-97f8-508d6972e017")
+	)
+	(wire
+		(pts
+			(xy 203.2 48.26) (xy 210.82 48.26)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a5c4996b-129c-483a-a580-e3fd8dfaf63a")
+	)
+	(label "BARO_CS"
+		(at 210.82 48.26 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "58a6e35a-4b98-4d72-ab61-e792dcfbea5a")
+	)
+	(wire
+		(pts
+			(xy 203.2 50.8) (xy 210.82 50.8)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8dc3f549-7ec1-4c04-802b-fd28b8623bbf")
+	)
+	(label "IMU_CS"
+		(at 210.82 50.8 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "48fdc585-058c-4abe-8082-ce1c344041e0")
+	)
+	(wire
+		(pts
+			(xy 203.2 53.34) (xy 210.82 53.34)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3be8c5b1-eef2-4538-97dd-457799099253")
+	)
+	(label "IMU_INT1"
+		(at 210.82 53.34 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "0cb678c2-32ce-40e5-96dd-a2aeb7efd7e2")
+	)
+	(wire
+		(pts
+			(xy 203.2 55.88) (xy 210.82 55.88)
+		)
+		(stroke (width 0) (type default))
+		(uuid "02f4508f-b58b-453d-9ea4-00de5e392c56")
+	)
+	(label "GPS_RX_MCU"
+		(at 210.82 55.88 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ff98b1ac-2ee0-4ca6-b729-1d921936aca4")
+	)
+	(wire
+		(pts
+			(xy 203.2 58.42) (xy 210.82 58.42)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4124e3ab-0660-4e20-bb37-f4f61bc95beb")
+	)
+	(label "GPS_TX_MCU"
+		(at 210.82 58.42 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "22b830e3-b234-43b1-a634-90e0cde33343")
+	)
+	(wire
+		(pts
+			(xy 203.2 60.96) (xy 210.82 60.96)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9018ce8a-f7bc-4913-9d01-a22133823917")
+	)
+	(label "GPS_PPS"
+		(at 210.82 60.96 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "bc0601ea-c179-4f8d-acba-b40b28c6dbb6")
+	)
+	(wire
+		(pts
+			(xy 203.2 63.5) (xy 210.82 63.5)
+		)
+		(stroke (width 0) (type default))
+		(uuid "2144b877-6565-45ed-85d3-09fb2469617b")
+	)
+	(label "GPS_RST"
+		(at 210.82 63.5 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f4a3dd90-e0ba-4dde-81d6-536db2c5172e")
+	)
+	(wire
+		(pts
+			(xy 203.2 66.04) (xy 210.82 66.04)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3ab58495-d9f3-4d70-b3bd-61434ed0e9d9")
+	)
+	(label "GPS_PWR_EN"
+		(at 210.82 66.04 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e832a470-be1e-4ade-bf82-b1ac41473591")
+	)
+	(wire
+		(pts
+			(xy 203.2 68.58) (xy 210.82 68.58)
+		)
+		(stroke (width 0) (type default))
+		(uuid "64ec977f-d2bc-4640-852d-44712cd86498")
+	)
+	(label "LORA_SCK"
+		(at 210.82 68.58 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "5f5d40d1-9324-4316-b675-ef3a083a8a53")
+	)
+	(wire
+		(pts
+			(xy 203.2 71.12) (xy 210.82 71.12)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d879e3d5-2850-4597-a2d5-68235fbc35e0")
+	)
+	(label "LORA_MOSI"
+		(at 210.82 71.12 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "86bb7d97-3ccc-45de-b722-0c5aa8c18b99")
+	)
+	(wire
+		(pts
+			(xy 203.2 73.66) (xy 210.82 73.66)
+		)
+		(stroke (width 0) (type default))
+		(uuid "92dc6758-972d-418c-95df-7ff7a697ea7b")
+	)
+	(label "LORA_MISO"
+		(at 210.82 73.66 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e8e5c410-ec9d-407e-9bac-0a9063bc1a37")
+	)
+	(wire
+		(pts
+			(xy 203.2 76.2) (xy 210.82 76.2)
+		)
+		(stroke (width 0) (type default))
+		(uuid "23dfc973-1d09-439d-bc79-e612d2027ed8")
+	)
+	(label "LORA_NSS"
+		(at 210.82 76.2 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "0ed55cdb-f9c0-4cfe-a922-b1c9fade2ad6")
+	)
+	(wire
+		(pts
+			(xy 203.2 78.74) (xy 210.82 78.74)
+		)
+		(stroke (width 0) (type default))
+		(uuid "7fb42cc7-05a9-456e-864d-b1ea000fa199")
+	)
+	(label "LORA_BUSY"
+		(at 210.82 78.74 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "8f6eeef2-2c68-4580-b7cb-be03dd9fafb0")
+	)
+	(wire
+		(pts
+			(xy 203.2 81.28) (xy 210.82 81.28)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c9d5e2c7-a3a9-4cb7-a48a-c65227a7c627")
+	)
+	(label "LORA_DIO1"
+		(at 210.82 81.28 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b359c072-f2bc-4947-8a9d-ff3dc466db8d")
+	)
+	(wire
+		(pts
+			(xy 203.2 83.82) (xy 210.82 83.82)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a073a375-9a96-407d-99d1-a6dc2bdb9c46")
+	)
+	(label "LORA_RST"
+		(at 210.82 83.82 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6a6ca17a-cf0a-47a0-baa2-a45a9466a4fb")
+	)
+	(wire
+		(pts
+			(xy 254 40.64) (xy 246.38 40.64)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1242dcb1-9d3e-47e7-9452-1062ad1bce9b")
+	)
+	(label "SENS_SCK"
+		(at 246.38 40.64 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "7fdac6bd-9091-49d2-8117-a9dda49a6ae0")
+	)
+	(wire
+		(pts
+			(xy 254 43.18) (xy 246.38 43.18)
+		)
+		(stroke (width 0) (type default))
+		(uuid "92495197-7ccd-4db7-abd5-faa82b98a67e")
+	)
+	(label "SENS_MOSI"
+		(at 246.38 43.18 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "7723d06a-170f-446b-83bf-e98b7c3e0842")
+	)
+	(wire
+		(pts
+			(xy 254 45.72) (xy 246.38 45.72)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a1b4154e-5c77-4c81-85f6-219f5ab53274")
+	)
+	(label "SENS_MISO"
+		(at 246.38 45.72 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "4db65955-5b26-45d2-930b-ffc181d1d874")
+	)
+	(wire
+		(pts
+			(xy 254 48.26) (xy 246.38 48.26)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ae4bf9d5-5c94-48c2-9fbf-f484d9d8ae76")
+	)
+	(label "BARO_CS"
+		(at 246.38 48.26 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "ddb15a98-70b2-4513-90c8-8d887e34ee05")
+	)
+	(wire
+		(pts
+			(xy 254 50.8) (xy 246.38 50.8)
+		)
+		(stroke (width 0) (type default))
+		(uuid "16730451-eda3-4309-946c-db005f8cefaf")
+	)
+	(label "IMU_CS"
+		(at 246.38 50.8 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "868a06aa-3815-4171-9362-d7cbe05c9b59")
+	)
+	(wire
+		(pts
+			(xy 254 53.34) (xy 246.38 53.34)
+		)
+		(stroke (width 0) (type default))
+		(uuid "fd790712-3fc6-461a-a9b8-85e2576a05c7")
+	)
+	(label "IMU_INT1"
+		(at 246.38 53.34 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "087e2653-53e3-4e70-b6d2-9fa852bb1e3f")
+	)
+	(wire
+		(pts
+			(xy 254 55.88) (xy 246.38 55.88)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a04c0a23-ac63-4c97-a67a-0cadeb0bd598")
+	)
+	(label "I2C_SDA"
+		(at 246.38 55.88 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "5edf820a-8581-404e-9c21-9614beb9b926")
+	)
+	(wire
+		(pts
+			(xy 254 58.42) (xy 246.38 58.42)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d91facc0-e4cd-4bf4-8d5a-4182042ce059")
+	)
+	(label "I2C_SCL"
+		(at 246.38 58.42 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "b5ca1099-6c99-4160-a2eb-21132de36e9d")
+	)
+	(wire
+		(pts
+			(xy 254 86.36) (xy 246.38 86.36)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ff042535-111f-4bc2-ab79-8071f81af579")
+	)
+	(label "GPS_RX_MCU"
+		(at 246.38 86.36 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "953554f2-417e-485e-8385-de79d43aea9a")
+	)
+	(wire
+		(pts
+			(xy 254 88.9) (xy 246.38 88.9)
+		)
+		(stroke (width 0) (type default))
+		(uuid "087c6360-b16d-4ff3-b20a-bac59bd23ca9")
+	)
+	(label "GPS_TX_MCU"
+		(at 246.38 88.9 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "18b1ff1d-8848-4800-ae8d-a5e259c779b5")
+	)
+	(wire
+		(pts
+			(xy 254 91.44) (xy 246.38 91.44)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e3915336-4de0-406f-8b2c-65dfc57d1c5b")
+	)
+	(label "GPS_PPS"
+		(at 246.38 91.44 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "aad19ca9-60e7-4aa3-a114-c1a92a91d418")
+	)
+	(wire
+		(pts
+			(xy 254 93.98) (xy 246.38 93.98)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3fd1247e-07c9-4c64-ba26-57281bef108d")
+	)
+	(label "GPS_RST"
+		(at 246.38 93.98 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "15a98b63-9759-4dc1-b954-bebc13dbbf36")
+	)
+	(wire
+		(pts
+			(xy 254 96.52) (xy 246.38 96.52)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a4d8ebd1-749d-407f-a96f-70bc3846ca2c")
+	)
+	(label "GPS_PWR_EN"
+		(at 246.38 96.52 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "45a8fb86-6030-4891-82d9-b7ffdf61fcf5")
+	)
+	(wire
+		(pts
+			(xy 254 121.92) (xy 246.38 121.92)
+		)
+		(stroke (width 0) (type default))
+		(uuid "b28b2bdf-e5d5-44b6-9cd8-f3049c80f96f")
+	)
+	(label "LORA_SCK"
+		(at 246.38 121.92 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "f4a2236f-32b0-4046-80ae-0198fbfe198c")
+	)
+	(wire
+		(pts
+			(xy 254 124.46) (xy 246.38 124.46)
+		)
+		(stroke (width 0) (type default))
+		(uuid "caf5d4ce-2415-4ae5-8ad3-6b88ec43d0e5")
+	)
+	(label "LORA_MOSI"
+		(at 246.38 124.46 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "a79e2e09-6872-4e11-b505-e441032b19b9")
+	)
+	(wire
+		(pts
+			(xy 254 127) (xy 246.38 127)
+		)
+		(stroke (width 0) (type default))
+		(uuid "98ba077b-abae-4734-bca3-3c20e872370f")
+	)
+	(label "LORA_MISO"
+		(at 246.38 127 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "1da240fd-e48f-423f-9976-408e4fc35bfa")
+	)
+	(wire
+		(pts
+			(xy 254 129.54) (xy 246.38 129.54)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8084468e-98d2-42ed-92f0-e99b253a0922")
+	)
+	(label "LORA_NSS"
+		(at 246.38 129.54 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "06a6acce-33a9-4f0a-ae09-ba3828c3a269")
+	)
+	(wire
+		(pts
+			(xy 254 132.08) (xy 246.38 132.08)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e7989c88-efe4-43a7-9c2c-b49d46d98dae")
+	)
+	(label "LORA_BUSY"
+		(at 246.38 132.08 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "4c89dd44-2173-42ad-ac52-0af2d45ccce8")
+	)
+	(wire
+		(pts
+			(xy 254 134.62) (xy 246.38 134.62)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4e14c858-4b72-452e-b094-d73aea3485c2")
+	)
+	(label "LORA_DIO1"
+		(at 246.38 134.62 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "aa73914e-8f08-457b-bc45-36bb87d55daa")
+	)
+	(wire
+		(pts
+			(xy 254 137.16) (xy 246.38 137.16)
+		)
+		(stroke (width 0) (type default))
+		(uuid "56bfab9e-5ce3-4762-ae83-a53e4aed5350")
+	)
+	(label "LORA_RST"
+		(at 246.38 137.16 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "d70efca2-a0b2-4563-bdd3-ca56b54b409d")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

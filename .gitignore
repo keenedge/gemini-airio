@@ -1,0 +1,14 @@
+# KiCad 10 temporary, backup, and local session files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*~
+*.lck
+~*.lck
+fp-info-cache
+.history/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
