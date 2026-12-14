@@ -6003,7 +6003,7 @@
 		)
 		(uuid "0d4b744a-f0c3-4666-a44e-db2b6dc75e64")
 	)
-	(text "VARIO AUDIO BOOST AMP & PIEZO"
+	(text "VARIO AUDIO CLASS-D AMP (VSYS) & PIEZO"
 		(exclude_from_sim no)
 		(at 309.88 147.32 0)
 		(effects
@@ -6076,6 +6076,12 @@
 		(uuid "f8417f23-1ca2-48a6-9f47-23dac5a1e18c")
 	)
 	(junction
+		(at 101.6 274.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "019514ae-df7a-47f8-8f77-1dce5dd77aba")
+	)
+	(junction
 		(at 308.61 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6136,12 +6142,6 @@
 		(uuid "9007f047-f3ec-4b60-8698-0bbd957b56b1")
 	)
 	(junction
-		(at 173.99 227.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9788f38a-22cf-4b0e-9479-aee4256305e0")
-	)
-	(junction
 		(at 308.61 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6158,6 +6158,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "af80f5d8-1b94-4a4d-a921-fee6abfd77ab")
+	)
+	(junction
+		(at 347.98 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0f4c445-4306-4b51-8d4d-1906d98ae38d")
 	)
 	(junction
 		(at 124.46 162.56)
@@ -6184,32 +6190,12 @@
 		(uuid "faa18032-cd6a-439e-86a2-e4b868f27f64")
 	)
 	(no_connect
-		(at 353.06 256.54)
-		(uuid "002752ff-c2ce-45a9-8da3-85a35d7b856a")
-	)
-	(no_connect
-		(at 215.9 96.52)
-		(uuid "0c51cc5b-5038-4493-b513-8022b139efd4")
-	)
-	(no_connect
-		(at 353.06 238.76)
-		(uuid "0efc57a4-b2c0-4aba-8d47-96795811a9f0")
-	)
-	(no_connect
-		(at 340.36 104.14)
+		(at 340.36 99.06)
 		(uuid "1bc7c2e1-3831-4795-a3f4-8f85bdb80ecd")
 	)
 	(no_connect
 		(at 340.36 60.96)
 		(uuid "234675fe-9b26-49f7-880f-36db2804a248")
-	)
-	(no_connect
-		(at 215.9 182.88)
-		(uuid "28ccf945-21bf-4360-a42d-414c01d7be38")
-	)
-	(no_connect
-		(at 215.9 157.48)
-		(uuid "36002f31-8281-4764-8c46-23da8dfc61df")
 	)
 	(no_connect
 		(at 340.36 53.34)
@@ -6242,10 +6228,6 @@
 	(no_connect
 		(at 340.36 109.22)
 		(uuid "b7e086c8-4697-43ed-a16f-be027d43f460")
-	)
-	(no_connect
-		(at 215.9 99.06)
-		(uuid "bb0450d5-96de-4982-82c4-cf1ebd8bd12c")
 	)
 	(no_connect
 		(at 195.58 66.04)
@@ -6296,16 +6278,6 @@
 			(type default)
 		)
 		(uuid "03164a2a-aeb7-4a09-a93c-dd2f005b8c66")
-	)
-	(wire
-		(pts
-			(xy 238.76 119.38) (xy 238.76 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03a7debd-e445-41ed-9be7-9683cd8014d3")
 	)
 	(wire
 		(pts
@@ -6486,6 +6458,16 @@
 			(type default)
 		)
 		(uuid "1cdbb4f4-2d56-4380-ac7b-afb68d8f39ce")
+	)
+	(wire
+		(pts
+			(xy 345.44 148.59) (xy 345.44 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ce3d852-1fd9-4c9d-b176-75599c9b592f")
 	)
 	(wire
 		(pts
@@ -6729,7 +6711,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 160.02) (xy 223.52 160.02)
+			(xy 215.9 116.84) (xy 223.52 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6789,17 +6771,7 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 200.66) (xy 342.9 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d49ae9f-d6de-488e-95b4-49e38730b2df")
-	)
-	(wire
-		(pts
-			(xy 215.9 147.32) (xy 223.52 147.32)
+			(xy 215.9 101.6) (xy 223.52 101.6)
 		)
 		(stroke
 			(width 0)
@@ -6819,7 +6791,17 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 99.06) (xy 322.58 99.06)
+			(xy 350.52 256.54) (xy 353.06 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5458cf5b-a719-4f16-b4b0-a6a4ed291397")
+	)
+	(wire
+		(pts
+			(xy 340.36 104.14) (xy 322.58 104.14)
 		)
 		(stroke
 			(width 0)
@@ -6836,6 +6818,16 @@
 			(type default)
 		)
 		(uuid "559d217d-124b-45a3-a563-07cd97224090")
+	)
+	(wire
+		(pts
+			(xy 347.98 187.96) (xy 347.98 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f2426c-91f2-4e39-9666-a6f0ae61ed93")
 	)
 	(wire
 		(pts
@@ -6899,7 +6891,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 144.78) (xy 223.52 144.78)
+			(xy 215.9 93.98) (xy 223.52 93.98)
 		)
 		(stroke
 			(width 0)
@@ -6979,7 +6971,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 162.56) (xy 223.52 162.56)
+			(xy 215.9 119.38) (xy 223.52 119.38)
 		)
 		(stroke
 			(width 0)
@@ -7019,6 +7011,16 @@
 	)
 	(wire
 		(pts
+			(xy 294.64 237.49) (xy 294.64 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "765e2a8c-62db-4f28-99b0-1a330b20a260")
+	)
+	(wire
+		(pts
 			(xy 325.12 109.22) (xy 318.77 109.22)
 		)
 		(stroke
@@ -7036,16 +7038,6 @@
 			(type default)
 		)
 		(uuid "7d621a74-2574-4db5-900d-b8ed94353913")
-	)
-	(wire
-		(pts
-			(xy 175.26 227.33) (xy 173.99 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f26ec09-c43a-4bed-bf49-2071cfa4f12e")
 	)
 	(wire
 		(pts
@@ -7109,16 +7101,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 119.38) (xy 238.76 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85a5aa33-ab95-486c-aa9d-d376ce19a973")
-	)
-	(wire
-		(pts
 			(xy 304.8 229.87) (xy 304.8 224.79)
 		)
 		(stroke
@@ -7126,6 +7108,16 @@
 			(type default)
 		)
 		(uuid "860613c9-a40c-405d-a934-1b29af9611e5")
+	)
+	(wire
+		(pts
+			(xy 101.6 288.29) (xy 101.6 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b6f1c5-dcc8-414a-a066-b7ac392e5cd3")
 	)
 	(wire
 		(pts
@@ -7149,6 +7141,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 177.8) (xy 350.52 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8843cde3-481c-45da-8f1f-f82e66d8e432")
+	)
+	(wire
+		(pts
 			(xy 330.2 111.76) (xy 340.36 111.76)
 		)
 		(stroke
@@ -7159,6 +7161,16 @@
 	)
 	(wire
 		(pts
+			(xy 15.24 224.79) (xy 15.24 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a7e3a88-9fb2-4576-b962-af1924fd9f9b")
+	)
+	(wire
+		(pts
 			(xy 327.66 63.5) (xy 327.66 88.9)
 		)
 		(stroke
@@ -7166,16 +7178,6 @@
 			(type default)
 		)
 		(uuid "8d7ddc74-423f-473e-9123-798044db8872")
-	)
-	(wire
-		(pts
-			(xy 312.42 229.87) (xy 304.8 229.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f1b5b08-b9c7-49a2-a934-a1c0b4d79b75")
 	)
 	(wire
 		(pts
@@ -7269,6 +7271,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 177.8) (xy 347.98 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d758fa-9e32-48c3-b2c4-d05bc4ee525d")
+	)
+	(wire
+		(pts
 			(xy 353.06 246.38) (xy 328.93 246.38)
 		)
 		(stroke
@@ -7286,6 +7298,16 @@
 			(type default)
 		)
 		(uuid "a2739e4f-f014-4843-8b5e-6dd60da7df12")
+	)
+	(wire
+		(pts
+			(xy 342.9 209.55) (xy 342.9 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2774e59-8e8f-46aa-accc-69c43073f6c9")
 	)
 	(wire
 		(pts
@@ -7409,6 +7431,16 @@
 	)
 	(wire
 		(pts
+			(xy 350.52 238.76) (xy 353.06 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aecaed3d-9d7a-47e7-a264-f755671ef06a")
+	)
+	(wire
+		(pts
 			(xy 215.9 78.74) (xy 223.52 78.74)
 		)
 		(stroke
@@ -7436,16 +7468,6 @@
 			(type default)
 		)
 		(uuid "b3833593-162a-4601-8f91-e1c68c1fffbf")
-	)
-	(wire
-		(pts
-			(xy 350.52 177.8) (xy 342.9 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3b9f4d8-d7fa-4a8c-a5e3-22e243fd32f6")
 	)
 	(wire
 		(pts
@@ -7479,6 +7501,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 274.32) (xy 101.6 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b696247d-ddb7-4e27-a0fb-34c4b293209e")
+	)
+	(wire
+		(pts
 			(xy 215.9 154.94) (xy 223.52 154.94)
 		)
 		(stroke
@@ -7499,7 +7531,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 99.06) (xy 322.58 102.87)
+			(xy 322.58 104.14) (xy 322.58 102.87)
 		)
 		(stroke
 			(width 0)
@@ -7516,16 +7548,6 @@
 			(type default)
 		)
 		(uuid "bbbea6a5-2643-46ee-9b10-55c49c069283")
-	)
-	(wire
-		(pts
-			(xy 238.76 241.3) (xy 304.8 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcf5cd38-e7e7-4975-925c-fe687a09cbd7")
 	)
 	(wire
 		(pts
@@ -7749,6 +7771,26 @@
 	)
 	(wire
 		(pts
+			(xy 15.24 232.41) (xy 15.24 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0e4ee1e-bf87-4f59-9612-df29928290e5")
+	)
+	(wire
+		(pts
+			(xy 25.4 232.41) (xy 25.4 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e108b912-f06e-4e08-8f22-6bb1b5e9291b")
+	)
+	(wire
+		(pts
 			(xy 360.68 157.48) (xy 360.68 162.56)
 		)
 		(stroke
@@ -7949,6 +7991,16 @@
 	)
 	(wire
 		(pts
+			(xy 345.44 156.21) (xy 345.44 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faa67fb3-eb10-4bb8-b802-55547fe8ad49")
+	)
+	(wire
+		(pts
 			(xy 401.32 261.62) (xy 401.32 271.78)
 		)
 		(stroke
@@ -7966,6 +8018,16 @@
 			(type default)
 		)
 		(uuid "faca798e-0f96-41c5-bdda-b266245c2a10")
+	)
+	(wire
+		(pts
+			(xy 342.9 200.66) (xy 342.9 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb6d0cc9-cee8-4dd8-ac35-09007d929b12")
 	)
 	(wire
 		(pts
@@ -8017,6 +8079,16 @@
 		)
 		(uuid "0747cfd7-7cac-46a9-8109-25d4e846d2f2")
 	)
+	(label "SD_MISO"
+		(at 355.6 224.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09b297b2-f20a-45f2-83fa-12a0b9b6e2bb")
+	)
 	(label "AUDIO_EN"
 		(at 330.2 163.83 90)
 		(effects
@@ -8036,16 +8108,6 @@
 			(justify right bottom)
 		)
 		(uuid "11bd7b6a-5e7f-4624-a9c3-e44000c7c784")
-	)
-	(label "LCD_RST"
-		(at 215.9 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "132d39a7-9d4e-4c4f-86a6-7ca0b3849ff6")
 	)
 	(label "SWDCLK"
 		(at 114.3 154.94 0)
@@ -8067,6 +8129,16 @@
 		)
 		(uuid "1f37971f-a5e8-4901-94e0-fae06a379afc")
 	)
+	(label "VDD_SD"
+		(at 355.6 217.17 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f389948-9c66-4c09-a93e-1c1221080afd")
+	)
 	(label "NRF_DCC"
 		(at 97.79 223.52 180)
 		(effects
@@ -8077,16 +8149,6 @@
 		)
 		(uuid "203db3bf-b37b-43a2-a395-8ee43cf2f4a1")
 	)
-	(label "LED_STAT"
-		(at 175.26 227.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2561186b-fe1a-46e4-a79a-997440c049e2")
-	)
 	(label "NRF_DEC4_6"
 		(at 66.04 224.79 90)
 		(effects
@@ -8096,6 +8158,26 @@
 			(justify left bottom)
 		)
 		(uuid "2be71c07-848b-4e2b-a0c2-cb2f8362535a")
+	)
+	(label "LCD_RST"
+		(at 215.9 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f6bd927-e577-4fc2-888b-dd4303fb6a54")
+	)
+	(label "SD_GATE"
+		(at 312.42 229.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3482b360-74e1-4b99-a270-746335f2455f")
 	)
 	(label "SD_SCK"
 		(at 215.9 106.68 0)
@@ -8147,6 +8229,16 @@
 		)
 		(uuid "4ba45702-9dd2-4e4c-8013-3735e41e4064")
 	)
+	(label "AUDIO_EN"
+		(at 339.09 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c175c6e-d591-4f70-9492-a91af18b6e14")
+	)
 	(label "NRF_DEC2"
 		(at 45.72 224.79 90)
 		(effects
@@ -8166,6 +8258,16 @@
 			(justify left bottom)
 		)
 		(uuid "4fe8fcde-3776-4085-b87a-95d4c7a3a521")
+	)
+	(label "SD_DAT1"
+		(at 350.52 256.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "54418d53-4c17-4e42-8186-4ef89ec1e714")
 	)
 	(label "LCD_DC"
 		(at 215.9 91.44 0)
@@ -8217,6 +8319,16 @@
 		)
 		(uuid "6284799e-2af1-45e2-951b-cf4992c7314e")
 	)
+	(label "SD_DAT2"
+		(at 350.52 238.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "63aea4ce-10ef-4db8-b67f-3cc75509939b")
+	)
 	(label "BTN_BACK"
 		(at 184.15 306.07 180)
 		(effects
@@ -8228,7 +8340,7 @@
 		(uuid "6483c050-c989-489f-927f-fdd7c1d7e735")
 	)
 	(label "BTN_BACK"
-		(at 215.9 101.6 0)
+		(at 215.9 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8277,6 +8389,16 @@
 		)
 		(uuid "72d8d5e5-16d9-482b-a813-0ce860d46828")
 	)
+	(label "SD_PWR_EN"
+		(at 304.8 241.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "738451ef-d453-4fea-833e-3ca4802b9ab0")
+	)
 	(label "LED_STAT"
 		(at 156.21 227.33 180)
 		(effects
@@ -8296,6 +8418,16 @@
 			(justify left bottom)
 		)
 		(uuid "78f88bb4-23aa-4ff7-883c-5641d2a5b4b6")
+	)
+	(label "VDD_SD"
+		(at 365.76 217.17 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c395ab6-6e27-46c8-9138-320fbc41df5c")
 	)
 	(label "SWDIO"
 		(at 149.86 185.42 180)
@@ -8336,6 +8468,16 @@
 			(justify right bottom)
 		)
 		(uuid "868e76fd-1e44-4709-9eb2-c5f1fc5ad784")
+	)
+	(label "VDD_SD"
+		(at 375.92 217.17 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a142bc0-f05b-4a66-a0a1-0e3f171c240e")
 	)
 	(label "SD_MOSI"
 		(at 350.52 243.84 180)
@@ -8416,6 +8558,26 @@
 			(justify left bottom)
 		)
 		(uuid "92438e82-f8b6-46e9-8adc-3d1cfc86d0ff")
+	)
+	(label "SD_DAT2"
+		(at 375.92 224.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a35cf3b-c7b6-4816-9654-66228b5d1a2f")
+	)
+	(label "VDD_SD"
+		(at 342.9 246.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b5cea5e-7640-4f66-97f0-461fb05d7a4c")
 	)
 	(label "NRF_DEC5"
 		(at 172.72 66.04 90)
@@ -8538,7 +8700,7 @@
 		(uuid "bdffbb68-a072-4cf6-af1e-b4e9e8cae6ed")
 	)
 	(label "SD_PWR_EN"
-		(at 215.9 119.38 0)
+		(at 215.9 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8586,6 +8748,26 @@
 			(justify right bottom)
 		)
 		(uuid "c72f2279-9310-4fea-816c-220903a33db2")
+	)
+	(label "SD_GATE"
+		(at 294.64 229.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cbb6c0e3-bd11-45aa-b17f-6cc87a367213")
+	)
+	(label "AUDIO_EN"
+		(at 223.52 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cf9c1ce7-c968-4951-a101-9f3993bbc5e3")
 	)
 	(label "NRF_DEC1"
 		(at 162.56 66.04 90)
@@ -8657,8 +8839,18 @@
 		)
 		(uuid "e1627da1-a438-48d9-a0ae-79913d1d5416")
 	)
+	(label "SD_DAT1"
+		(at 365.76 224.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1fa2733-ab4f-41a6-8f10-f9b71b34dcab")
+	)
 	(label "SD_DET"
-		(at 215.9 116.84 0)
+		(at 215.9 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8706,6 +8898,16 @@
 			(justify left bottom)
 		)
 		(uuid "efa2bb32-c5a3-4d8a-b256-69ed94eccd41")
+	)
+	(label "NRF_DEC4_6"
+		(at 25.4 224.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f16fd523-c6f8-490e-96c1-8740e1b2f789")
 	)
 	(label "XL1"
 		(at 215.9 73.66 0)
@@ -8769,7 +8971,7 @@
 		)
 		(uuid "0efbcaa8-702e-4fe7-a0d0-a0c470f00788")
 	)
-	(hierarchical_label "LORA_NSS"
+	(hierarchical_label "CHG_STAT"
 		(shape bidirectional)
 		(at 223.52 165.1 0)
 		(effects
@@ -8791,7 +8993,7 @@
 		)
 		(uuid "32282334-103d-4326-8caa-5b396193cc39")
 	)
-	(hierarchical_label "BAT_ALERT"
+	(hierarchical_label "BAT_ADC"
 		(shape bidirectional)
 		(at 223.52 142.24 0)
 		(effects
@@ -8801,17 +9003,6 @@
 			(justify left)
 		)
 		(uuid "38bdbfce-f58d-4474-aadf-54ae0cad0978")
-	)
-	(hierarchical_label "AUDIO_EN"
-		(shape bidirectional)
-		(at 342.9 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4c175c6e-d591-4f70-9492-a91af18b6e14")
 	)
 	(hierarchical_label "LORA_DIO1"
 		(shape bidirectional)
@@ -8837,7 +9028,7 @@
 	)
 	(hierarchical_label "GPS_RX_MCU"
 		(shape bidirectional)
-		(at 223.52 144.78 0)
+		(at 223.52 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8846,9 +9037,20 @@
 		)
 		(uuid "516f19bc-d783-43d7-a166-7aedaa3c1c30")
 	)
+	(hierarchical_label "CHG_PGOOD"
+		(shape input)
+		(at 215.9 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "61d78eeb-fa4f-4a45-bd98-59a32dc74593")
+	)
 	(hierarchical_label "GPS_TX_MCU"
 		(shape bidirectional)
-		(at 223.52 147.32 0)
+		(at 223.52 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8912,7 +9114,7 @@
 		)
 		(uuid "8305cf98-ed0b-4561-895e-f23535bf2460")
 	)
-	(hierarchical_label "CHG_STAT"
+	(hierarchical_label "LORA_NSS"
 		(shape bidirectional)
 		(at 223.52 104.14 0)
 		(effects
@@ -8922,6 +9124,17 @@
 			(justify left)
 		)
 		(uuid "8c74aa5d-8fe0-450f-82a0-afd8d4436d01")
+	)
+	(hierarchical_label "VSYS"
+		(shape input)
+		(at 345.44 146.05 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8dc8f853-ec5d-4bb6-99a0-525ed464c159")
 	)
 	(hierarchical_label "LORA_RST"
 		(shape bidirectional)
@@ -8934,6 +9147,28 @@
 		)
 		(uuid "99f88a1a-e08b-480f-a681-194528e7c288")
 	)
+	(hierarchical_label "CHG_CE"
+		(shape output)
+		(at 215.9 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ba6a019-6721-43e0-9f34-359e2c3f7937")
+	)
+	(hierarchical_label "VSYS"
+		(shape input)
+		(at 360.68 157.48 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a01c85d5-9cab-44d1-b912-fc6bbabdfafe")
+	)
 	(hierarchical_label "IMU_INT1"
 		(shape bidirectional)
 		(at 223.52 134.62 0)
@@ -8944,6 +9179,17 @@
 			(justify left)
 		)
 		(uuid "a2410a7b-c375-4461-a325-6b316ee35648")
+	)
+	(hierarchical_label "CC_SENSE"
+		(shape input)
+		(at 215.9 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a718408d-905f-4fab-a0b0-ddc60cbd38e3")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
@@ -8969,7 +9215,7 @@
 	)
 	(hierarchical_label "LORA_MISO"
 		(shape bidirectional)
-		(at 223.52 162.56 0)
+		(at 223.52 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8977,6 +9223,17 @@
 			(justify left)
 		)
 		(uuid "c6cd1775-6a2b-4abc-98f5-5e7b6778b949")
+	)
+	(hierarchical_label "CHG_ILIM"
+		(shape output)
+		(at 215.9 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c85eb13a-7f65-4e78-a7a1-2abe1c5bfd6b")
 	)
 	(hierarchical_label "SENS_MOSI"
 		(shape bidirectional)
@@ -8988,17 +9245,6 @@
 			(justify left)
 		)
 		(uuid "cb3fbae7-e0bd-40ea-b855-c18766dc8076")
-	)
-	(hierarchical_label "AUDIO_EN"
-		(shape bidirectional)
-		(at 223.52 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cf9c1ce7-c968-4951-a101-9f3993bbc5e3")
 	)
 	(hierarchical_label "SENS_MISO"
 		(shape bidirectional)
@@ -9024,7 +9270,7 @@
 	)
 	(hierarchical_label "LORA_MOSI"
 		(shape bidirectional)
-		(at 223.52 160.02 0)
+		(at 223.52 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9032,6 +9278,109 @@
 			(justify left)
 		)
 		(uuid "fbc82f9a-8793-4334-aad2-9dacf719b158")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 342.9 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "025e5f25-95d9-457d-a914-d7eb052c3b4a")
+		(property "Reference" "R34"
+			(at 344.93 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 344.93 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 342.9 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 342.9 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0402 input-balancing resistor on PAM8302A IN-"
+			(at 342.9 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 342.9 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 342.9 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19a9ba15-6e7b-4307-84f8-e2cc16e76e9d")
+		)
+		(pin "2"
+			(uuid "724c63e5-58b7-46af-82b9-72f2ab32c267")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9238,7 +9587,29 @@
 				)
 			)
 		)
-		(property "Description" "1.0pF 50V C0G/NP0 0402 MLCC Capacitor (nRF52840 ANT Shunt Harmonic Match Cap)"
+		(property "Description" "1.0pF 50V C0G/NP0 0402 MLCC Capacitor (nRF52840 Config 7 ANT Shunt Cap)"
+			(at 40.64 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 40.64 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H1R0BA01D"
 			(at 40.64 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -9404,6 +9775,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 328.93 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A106KE69D"
+			(at 328.93 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "432e34c8-67a3-4cfb-95e1-9c09a505211e")
 		)
@@ -9414,6 +9807,83 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 294.64 238.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ead9516-2ad0-4832-b1eb-08f3145cdc65")
+		(property "Reference" "#PWR702"
+			(at 294.64 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 294.64 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5523224c-f41e-4442-bb5b-c12738b21a8c")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR702")
 					(unit 1)
 				)
 			)
@@ -9711,6 +10181,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 35.56 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 35.56 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cabc99d7-0979-489d-a2e6-67eb69005b16")
 		)
@@ -9790,6 +10282,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 325.12 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 325.12 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12f18a0a-a572-4312-ae6a-86989f49ac0b")
 		)
@@ -9859,6 +10373,28 @@
 			)
 		)
 		(property "Description" "12pF 50V C0G/NP0 0402 MLCC Capacitor (32MHz HFXO Y3 Load Cap XC2)"
+			(at 71.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 71.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H120JA01D"
 			(at 71.12 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10024,6 +10560,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 86.36 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQW15AN2N2C10D"
+			(at 86.36 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aac469a0-ddb5-40be-be01-cae9dcbc78ec")
 		)
@@ -10103,6 +10661,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "C&K"
+			(at 189.23 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS636 SM25 SMTR LFS"
+			(at 189.23 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "90e730e0-2287-4f59-9cdc-930f4e65107a")
 		)
@@ -10113,6 +10693,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 308.61 229.87 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19c341c3-9601-4372-bbcc-ba5d58cf7657")
+		(property "Reference" "R39"
+			(at 310.64 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 310.64 231.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 308.61 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 308.61 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 1% 0402 Resistor (Q3 microSD P-MOSFET Gate Soft-Start)"
+			(at 308.61 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 308.61 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 308.61 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c5adb86-eb7a-4a9f-b9e8-0ff1d916390c")
+		)
+		(pin "2"
+			(uuid "72ee4b1f-8983-4e43-b8f5-84a559473299")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -10248,6 +10931,28 @@
 			)
 		)
 		(property "Description" "10uH Shielded Buck Inductor (nRF52840 REG1 Core DC-DC Converter), 1008/2520"
+			(at 116.84 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 116.84 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFE252012F-100M=P2"
 			(at 116.84 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -10413,6 +11118,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samtec"
+			(at 106.68 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTSH-105-01-L-DV-K"
+			(at 106.68 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2251c9f1-2995-439a-9672-1a7a04a1747c")
 		)
@@ -10516,6 +11243,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 101.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61C475KAAJD"
+			(at 101.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68eb62d7-f8aa-4bab-bfcb-09733ac637fa")
 		)
@@ -10595,6 +11344,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 40.64 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H120JA01D"
+			(at 40.64 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6a7563c2-1b98-4c92-abef-2371378531f2")
 		)
@@ -10663,7 +11434,29 @@
 				)
 			)
 		)
-		(property "Description" "1.2pF 50V C0G/NP0 0402 MLCC Capacitor (nRF52840 2.4GHz Pi/Shunt Antenna Match Cap)"
+		(property "Description" "1.2pF 50V C0G/NP0 0402 MLCC Capacitor (nRF52840 Config 7 Shunt Cap)"
+			(at 71.12 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 71.12 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H1R2BA01D"
 			(at 71.12 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -10710,7 +11503,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100pF"
 			(at 55.88 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10742,7 +11535,29 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (nRF52840 DEC3 Radio Decoupling)"
+		(property "Description" "100pF 0402 C0G/NP0 DEC3 RF-supply decoupling for nRF52840"
+			(at 55.88 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 55.88 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H101JA01D"
 			(at 55.88 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -10908,6 +11723,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 304.8 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 304.8 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8db4d971-52a9-4d05-bfd8-bee32700e692")
 		)
@@ -10918,6 +11755,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 294.64 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2abd9db1-3457-4ced-acb8-b8b86c0dc6d1")
+		(property "Reference" "C67"
+			(at 296.67 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 296.67 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 294.64 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 294.64 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 16V X7R 0402 MLCC Capacitor (Q3 Gate-to-Source Soft-Start)"
+			(at 294.64 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 294.64 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 294.64 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6e0ff93-373f-4449-93d7-d1e04a4e107a")
+		)
+		(pin "2"
+			(uuid "2037fc7f-58c7-4256-b4a8-e1d32451eef9")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -10977,6 +11917,28 @@
 			)
 		)
 		(property "Description" "Diodes Inc PAM8302AAD 2.5W Filterless Class-D Mono Audio Amplifier (Vario Piezo), SOIC-8"
+			(at 360.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 360.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PAM8302AADCR"
 			(at 360.68 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -11084,6 +12046,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 314.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
+			(at 314.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e6f4f337-c9a1-4553-9b6d-a01cdbbc6ca8")
 		)
@@ -11170,6 +12154,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 25.4 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3371e4c0-c6fb-4970-aa3e-a1d80a32b8ae")
+		(property "Reference" "C62"
+			(at 27.43 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 27.43 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47nF 0402 X7R HF decoupling on DEC4/DEC6 per nRF52840 Fig. 222"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E473KA88D"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4ed9feb-85aa-4af2-9652-830bc382095b")
+		)
+		(pin "2"
+			(uuid "521b261f-8ac1-45e7-812a-14aaf4c34b2b")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -11305,6 +12392,28 @@
 			)
 		)
 		(property "Description" "1uF 25V X5R 0603 MLCC Capacitor (ST7305 FPC J5 Pin 20 VGHL/Bias Charge Pump Cap)"
+			(at 314.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 314.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
 			(at 314.96 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11676,7 +12785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1"
+		(property "Datasheet" "datasheets/Hirose_DM3.pdf"
 			(at 375.92 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -11688,6 +12797,28 @@
 			)
 		)
 		(property "Description" "Hirose DM3AT-SF-PEJM5 Push-Push microSD Card Socket with Card Detect (IGC Flight Log)"
+			(at 375.92 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hirose Electric"
+			(at 375.92 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DM3AT-SF-PEJM5"
 			(at 375.92 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -11804,6 +12935,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 342.9 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 342.9 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "528fbe2f-08cc-4593-aa27-5b28a5f84b36")
 		)
@@ -11873,6 +13026,28 @@
 			)
 		)
 		(property "Description" "1uF 10V X7R 0603 MLCC Capacitor (ST7305 J5 +3V3 Display Logic Decoupling)"
+			(at 370.84 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 370.84 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
 			(at 370.84 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11962,6 +13137,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "C&K"
+			(at 189.23 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS636 SM25 SMTR LFS"
+			(at 189.23 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "98513af8-04af-441e-a665-84ea95e1038e")
 		)
@@ -12041,6 +13238,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 132.08 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61C475KAAJD"
+			(at 132.08 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "868ccb2a-22fc-4852-b7c7-b1a29054b8d3")
 		)
@@ -12110,6 +13329,28 @@
 			)
 		)
 		(property "Description" "C&K PTS636Sx25SMTRLFS Tactile Navigation Button OK (Bottom Edge), 6.0x3.5mm SMT"
+			(at 189.23 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 189.23 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS636 SM25 SMTR LFS"
 			(at 189.23 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -12341,6 +13582,28 @@
 			)
 		)
 		(property "Description" "Nordic Semiconductor nRF52840-QIAA Bare SoC, Cortex-M4F, BLE 5 / USB-FS, aQFN-73"
+			(at 182.88 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nordic Semiconductor"
+			(at 182.88 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "nRF52840-QIAA-R"
 			(at 182.88 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12831,7 +14094,7 @@
 				)
 			)
 		)
-		(property "Value" "27"
+		(property "Value" "0R"
 			(at 50.8 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12863,7 +14126,29 @@
 				)
 			)
 		)
-		(property "Description" "27 Ohm 1% 0.1W 0603 Resistor (nRF52840 Native USB D+ Series Termination)"
+		(property "Description" "0 Ohm 0603 Jumper (nRF52840 USB FS PHY internally terminated)"
+			(at 50.8 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 50.8 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
 			(at 50.8 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13194,6 +14479,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 15.24 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a8a8e6a-ad44-4ca9-8b9c-9b8285fd71a0")
+		(property "Reference" "#PWR605"
+			(at 15.24 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 15.24 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 15.24 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 15.24 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fef924c-c8e4-419b-85c6-538045515a2f")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR605")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 116.84 45.72 0)
 		(unit 1)
@@ -13257,6 +14619,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 116.84 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 116.84 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a10b6608-f33a-4645-ba0d-1a4dba4cfec2")
 		)
@@ -13267,6 +14651,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 101.6 284.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "6d993374-12c1-449d-aabb-f419f7c33286")
+		(property "Reference" "C64"
+			(at 103.63 283.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DNP"
+			(at 103.63 285.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 101.6 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 101.6 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DNP 0402 RF matching pi-network shunt pad for 2450AT18A100"
+			(at 101.6 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 101.6 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DNP"
+			(at 101.6 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1d45de9-68b3-4b73-b132-baedb59772d2")
+		)
+		(pin "2"
+			(uuid "429d188e-a853-4b06-956c-4d7f402f4a09")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -13412,6 +14899,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Johanson Technology"
+			(at 116.84 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2450AT18A100E"
+			(at 116.84 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16d483c0-60e6-4c40-85de-cb8aa2bfa147")
 		)
@@ -13498,6 +15007,83 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 345.44 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "725d27e2-44d0-41ac-95c1-b71c37bb1228")
+		(property "Reference" "#PWR609"
+			(at 345.44 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 345.44 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 345.44 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e35f89d2-ae58-49de-b562-dbc698c2ef78")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR609")
 					(unit 1)
 				)
 			)
@@ -13633,6 +15219,28 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (PAM8302AAD Class-D Amp Decoupling)"
+			(at 381 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 381 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
 			(at 381 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13788,6 +15396,28 @@
 			)
 		)
 		(property "Description" "100k 1% 0.1W 0603 Resistor (PAM8302AAD ~SD / AUDIO_EN Shutdown Pull-Down)"
+			(at 330.2 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 330.2 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
 			(at 330.2 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -14029,6 +15659,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "C&K"
+			(at 137.16 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS636 SM25 SMTR LFS"
+			(at 137.16 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8652bc54-d8f4-4406-b7f3-7e36793a2464")
 		)
@@ -14121,6 +15773,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 365.76 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8439dbbc-899e-470d-8377-d7388d5c6ee9")
+		(property "Reference" "R37"
+			(at 367.79 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 367.79 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 365.76 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 365.76 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47k 1% 0402 Resistor (microSD DAT1 Pull-Up)"
+			(at 365.76 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 365.76 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0747KL"
+			(at 365.76 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c90907f-6d88-466c-977a-b5906408c4a0")
+		)
+		(pin "2"
+			(uuid "37a40897-b2ee-439b-9a40-bf88dc290a4f")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 109.22 52.07 0)
 		(unit 1)
@@ -14191,6 +15946,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 355.6 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84f3002e-5630-4e72-a48e-d02eea50003f")
+		(property "Reference" "R36"
+			(at 357.63 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 357.63 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 355.6 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 355.6 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47k 1% 0402 Resistor (microSD DAT0/MISO Pull-Up)"
+			(at 355.6 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 355.6 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0747KL"
+			(at 355.6 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc662ce7-1fd7-48b1-b7cb-c8d81182d6df")
+		)
+		(pin "2"
+			(uuid "cbb6579b-0ec4-4f76-add5-f51a437b07fc")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -14478,6 +16336,28 @@
 			)
 		)
 		(property "Description" "100 Ohm 1% 0.1W 0603 Resistor (Piezo Buzzer BZ1 Series Damping Resistor)"
+			(at 391.16 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 391.16 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100RL"
 			(at 391.16 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -14795,6 +16675,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 71.12 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H120JA01D"
+			(at 71.12 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a2cf0a63-3b5e-42bc-84bc-d108b08888ac")
 		)
@@ -14864,6 +16766,28 @@
 			)
 		)
 		(property "Description" "820pF 50V C0G/NP0 0402 MLCC Capacitor (nRF52840 DEC5 2.4GHz PA Decoupling)"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H821JA01D"
 			(at 76.2 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14953,6 +16877,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c75fbe9d-7cb7-46b3-9ea5-0e74c58d247c")
 		)
@@ -14963,6 +16909,186 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "C47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 347.98 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a11901fe-a72d-4799-8a6f-b3be91187146")
+		(property "Reference" "C68"
+			(at 350.01 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 350.01 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 347.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 347.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 16V X7R 0402 MLCC Capacitor (PAM8302A ~SD ~10ms Anti-Pop Delay)"
+			(at 347.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 347.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 347.98 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e58fb61f-b13f-41f5-82f1-1a5de0ebc96a")
+		)
+		(pin "2"
+			(uuid "ae8b3c84-24a6-4974-8b46-51ff1b5d2ae5")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "C68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 15.24 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a334059f-3d3e-4b24-9fc6-6b2660624b68")
+		(property "Reference" "#PWR604"
+			(at 15.24 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 15.24 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 15.24 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 15.24 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3868ae8-d821-4b13-acfe-f6bbe291ecbd")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR604")
 					(unit 1)
 				)
 			)
@@ -15108,6 +17234,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 86.36 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61C475KAAJD"
+			(at 86.36 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea428426-2740-4d1a-969b-175de4ff4f83")
 		)
@@ -15177,6 +17325,28 @@
 			)
 		)
 		(property "Description" "15nH High-Q Chip Inductor (nRF52840 REG1 DC-DC HF Filter), 0402"
+			(at 101.6 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 101.6 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQW15AN15NH00D"
 			(at 101.6 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -15495,6 +17665,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 55.88 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQW15AN4N7B80D"
+			(at 55.88 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2616668e-6289-4a3d-b238-72d315756a51")
 		)
@@ -15607,7 +17799,7 @@
 				)
 			)
 		)
-		(property "Value" "27"
+		(property "Value" "0R"
 			(at 50.8 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15639,7 +17831,29 @@
 				)
 			)
 		)
-		(property "Description" "27 Ohm 1% 0.1W 0603 Resistor (nRF52840 Native USB D- Series Termination)"
+		(property "Description" "0 Ohm 0603 Jumper (nRF52840 USB FS PHY internally terminated)"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
 			(at 50.8 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15667,7 +17881,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 160.02 227.33 0)
+		(at 160.02 227.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15707,7 +17921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/239/Lite-On_LTST-C190KSKT-1897368.pdf"
+		(property "Datasheet" "datasheets/LiteOn_LTST-C190.pdf"
 			(at 160.02 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -15719,6 +17933,28 @@
 			)
 		)
 		(property "Description" "Lite-On LTST-C190 Blue 0603 Indicator LED (nRF52840 P1.15 System Status)"
+			(at 160.02 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 160.02 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C190TBKT"
 			(at 160.02 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -15745,8 +17981,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 360.68 157.48 0)
+		(lib_id "power:GND")
+		(at 342.9 212.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15754,9 +17990,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c6c6160f-fa9a-436a-9cd1-af47ab03df4a")
-		(property "Reference" "#PWR110"
-			(at 360.68 157.48 0)
+		(uuid "c489a111-67d1-4432-a3cf-f32751188f4c")
+		(property "Reference" "#PWR607"
+			(at 342.9 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15766,8 +18002,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 360.68 153.67 0)
+		(property "Value" "GND"
+			(at 342.9 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15777,7 +18013,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 360.68 157.48 0)
+			(at 342.9 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15788,7 +18024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 157.48 0)
+			(at 342.9 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15799,7 +18035,8 @@
 			)
 		)
 		(property "Description" ""
-			(at 360.68 157.48 0)
+			(at 342.9 212.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15809,12 +18046,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "485681b8-7b78-4b4d-849b-71749d99325d")
+			(uuid "81180829-d714-4da2-b68d-0d08aacf5ce3")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
-					(reference "#PWR110")
+					(reference "#PWR607")
 					(unit 1)
 				)
 			)
@@ -15960,6 +18197,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 314.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
+			(at 314.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36be5bd0-310a-4fec-9929-f7ab6e8e90aa")
 		)
@@ -16029,6 +18288,28 @@
 			)
 		)
 		(property "Description" "1uF 25V X5R 0603 MLCC Capacitor (ST7305 FPC J5 Pin 18 VGL/Bias Charge Pump Cap)"
+			(at 314.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 314.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
 			(at 314.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -16118,6 +18399,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 173.99 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 173.99 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31823a48-b997-448b-a0f7-1a8316b36d6a")
 		)
@@ -16175,7 +18478,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pdf1.alldatasheet.com/datasheet-pdf/view/489525/KSS/CX2016DB.html"
+		(property "Datasheet" "datasheets/Epson_FA-128.pdf"
 			(at 55.88 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16186,7 +18489,29 @@
 				)
 			)
 		)
-		(property "Description" "Kyocera CX2016DB 32.000MHz +/-10ppm HFXO Crystal (nRF52840 RF/USB Clock), SMD 2016"
+		(property "Description" "Epson FA-128 32MHz 8pF +/-10ppm 2016 SMD Crystal (nRF52840 HFXO), 2.0x1.6mm"
+			(at 55.88 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Epson"
+			(at 55.88 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FA-128 32.0000MF10Z-AJ3"
 			(at 55.88 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16282,6 +18607,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Alpha & Omega Semiconductor"
+			(at 317.5 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 317.5 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9c09e064-3e1b-4efc-ac63-7e2caebbdf87")
 		)
@@ -16295,6 +18642,83 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 25.4 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d06b3ec7-4619-4b99-bc42-e1312cd72f08")
+		(property "Reference" "#PWR603"
+			(at 25.4 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 25.4 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 25.4 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15854627-1774-4960-820d-b668a96995c4")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR603")
 					(unit 1)
 				)
 			)
@@ -16382,10 +18806,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d5493aa0-4c3c-4d0a-ba86-3cc94717814e")
 		(property "Reference" "C45"
 			(at 45.72 224.79 0)
@@ -16397,7 +18821,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "DNP"
 			(at 45.72 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16429,7 +18853,29 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (nRF52840 DEC2 Radio Decoupling)"
+		(property "Description" "DNP (N.C. per nRF52840 aQFN73 Fig. 222 on DEC2)"
+			(at 45.72 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 45.72 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DNP"
 			(at 45.72 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -16497,7 +18943,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/3/FC_135R_FC_135_en-1979438.pdf"
+		(property "Datasheet" "datasheets/Epson_FC-135.pdf"
 			(at 55.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -16508,7 +18954,29 @@
 				)
 			)
 		)
-		(property "Description" "Epson FC-135 32.768kHz +/-20ppm 12.5pF LFXO Crystal (nRF52840 RTC), SMD 3215"
+		(property "Description" "Epson FC-135 32.768kHz +/-20ppm 9pF LFXO Crystal (nRF52840 RTC, matches 12pF load caps), SMD 3215"
+			(at 55.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Epson"
+			(at 55.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FC-135 32.7680KA-AC0"
 			(at 55.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -16588,6 +19056,28 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (nRF52840 +3V3 VDD Decoupling)"
+			(at 109.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 109.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
 			(at 109.22 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -16690,6 +19180,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 347.98 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da3282cd-2b47-40d6-819a-5c937d8ce097")
+		(property "Reference" "#PWR703"
+			(at 347.98 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 347.98 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 347.98 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 347.98 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9b025fa-9b2d-4b35-bcfa-d806b16698ef")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 313.69 243.84 0)
 		(unit 1)
@@ -16767,7 +19334,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 342.9 203.2 0)
+		(at 101.6 290.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16775,9 +19342,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dcebc8c5-3ed0-4c62-9ea2-cdc3ca6420a2")
-		(property "Reference" "#PWR114"
-			(at 342.9 203.2 0)
+		(uuid "deb5b2e8-2a27-4921-b7c8-ea71271764a2")
+		(property "Reference" "#PWR606"
+			(at 101.6 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16788,7 +19355,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 342.9 207.01 0)
+			(at 101.6 294.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16798,7 +19365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 342.9 203.2 0)
+			(at 101.6 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16809,7 +19376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 203.2 0)
+			(at 101.6 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16820,7 +19387,8 @@
 			)
 		)
 		(property "Description" ""
-			(at 342.9 203.2 0)
+			(at 101.6 290.83 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16830,12 +19398,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "dcf6c205-21f4-40e1-8166-d81d177e01f3")
+			(uuid "c5a8f13a-42c3-44c6-93b8-4b59a5eb34f4")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
-					(reference "#PWR114")
+					(reference "#PWR606")
 					(unit 1)
 				)
 			)
@@ -16918,6 +19486,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 375.92 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e230a310-9f33-430a-899e-5ef56e47b595")
+		(property "Reference" "R38"
+			(at 377.95 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 377.95 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 375.92 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 375.92 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47k 1% 0402 Resistor (microSD DAT2 Pull-Up)"
+			(at 375.92 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 375.92 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-0747KL"
+			(at 375.92 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2edb5b10-dbe1-47b8-a09f-67a4fb896691")
+		)
+		(pin "2"
+			(uuid "e488ca99-4958-43fb-8b9b-5f8ee61bdef2")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 40.64 172.72 0)
 		(unit 1)
@@ -16981,6 +19652,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H120JA01D"
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d3dea0a-6876-4e0c-95b4-6df1a985e462")
 		)
@@ -16991,6 +19684,212 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
 					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 342.9 177.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebf4ac39-d04f-4fb7-b7ca-70bdd5364fb3")
+		(property "Reference" "R40"
+			(at 344.93 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 344.93 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 342.9 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 342.9 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% 0402 Resistor (PAM8302A ~SD ~10ms Anti-Pop Startup Delay)"
+			(at 342.9 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 342.9 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07100KL"
+			(at 342.9 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87c31f80-c0cb-424d-8d15-0249d8dbd0cc")
+		)
+		(pin "2"
+			(uuid "1e842c83-415c-4964-b2d9-5ae7c2172ca1")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 15.24 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecaac591-7342-4d79-9579-c6213039345f")
+		(property "Reference" "C63"
+			(at 17.27 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 17.27 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 15.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 15.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 0402 X7R VDD decoupling for nRF52840 (5th VDD pin)"
+			(at 15.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 15.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 15.24 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d9097a6-79d7-4120-8556-d9d8bd6bfae5")
+		)
+		(pin "2"
+			(uuid "360f2b17-3043-4efe-a042-c960d76d8479")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -17050,6 +19949,28 @@
 			)
 		)
 		(property "Description" "1uF 25V X5R 0603 MLCC Capacitor (ST7305 FPC J5 Pin 22 VSH/VSL Panel Bias Cap)"
+			(at 314.96 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 314.96 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
 			(at 314.96 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -17291,6 +20212,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 335.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A106KE69D"
+			(at 335.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "43c4f98e-efe5-4bd9-9561-3db44f429a93")
 		)
@@ -17383,6 +20326,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 345.44 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f604f26a-541e-49d3-9046-60e02b95a37f")
+		(property "Reference" "C65"
+			(at 347.47 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 347.47 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 345.44 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 345.44 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF 0402 X5R HF VDD decoupling for PAM8302A"
+			(at 345.44 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 345.44 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R61E105KA12D"
+			(at 345.44 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41510be4-6bed-4534-89a2-20c9bd451991")
+		)
+		(pin "2"
+			(uuid "6edf32e9-ec7e-4724-8742-bc4536d2367d")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic_MountingPin:Conn_01x24_MountingPin")
 		(at 345.44 81.28 0)
 		(unit 1)
@@ -17424,7 +20470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.good-display.com/product/435.html"
+		(property "Datasheet" "datasheets/Amphenol_F32Q.pdf"
 			(at 345.44 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -17435,7 +20481,29 @@
 				)
 			)
 		)
-		(property "Description" "Amphenol F32Q 24-Pin 0.5mm ZIF FPC Connector for B50B 2.9-Inch ST7305 Reflective SPI LCD"
+		(property "Description" "Amphenol F32Q 24-Pin 0.5mm ZIF FPC Connector for B50B 2.9-Inch ST7305 LCD (Verify exact B50B FPC pinout C54-C58 single-ended vs flying caps before fab)"
+			(at 345.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol ICC"
+			(at 345.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "F32Q-1A7H1-11024"
 			(at 345.44 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -17594,6 +20662,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "C&K"
+			(at 189.23 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS636 SM25 SMTR LFS"
+			(at 189.23 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac154d6f-e386-4ca5-a029-bf27019e3f5d")
 		)
@@ -17673,6 +20763,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 314.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 314.96 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "745a7b0e-c385-4ed6-98b4-70b3fdf139fc")
 		)
@@ -17730,7 +20842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=PKLCS1212E4001-R1"
+		(property "Datasheet" "datasheets/PKLCS1212E4001.pdf"
 			(at 412.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -17742,6 +20854,28 @@
 			)
 		)
 		(property "Description" "Murata PKLCS1212E4001-R1 4.0kHz SMD Piezo Sounder (Vario Audio), 12x12mm"
+			(at 412.75 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 412.75 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PKLCS1212E4001-R1"
 			(at 412.75 170.18 0)
 			(hide yes)
 			(show_name no)

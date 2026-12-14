@@ -2,37 +2,36 @@ Category,Refs,Qty,Part/Value,LCSC_Unit_USD,LCSC_Ext_USD,LCSC_Notes,DigiKey_Unit_
 MCU & RF,U6,1,nRF52840-QIAA-R (aQFN-73),6.770,6.77,In stock (>35k); $6.09 at 10+,8.310,8.31,In stock; $4.40 at 3k
 MCU & RF,AE1,1,2450AT18A100 (2.4GHz Chip Ant),0.610,0.61,In stock ~$0.61,0.950,0.95,In stock ~$0.70-1.20
 MCU & RF,AE2,1,Pulse W3011 (1.575GHz GPS Chip Ant),0.750,0.75,~$0.50-1.00,1.450,1.45,In stock ~$1.30-1.60
-MCU & RF,Y3,1,32MHz HFXO Crystal (2016 4-pin),0.150,0.15,~$0.10-0.25,0.350,0.35,~$0.25-0.50
-MCU & RF,Y1,1,32.768kHz LFXO (FC-135 3215),0.110,0.11,~$0.09-0.12,0.650,0.65,~$0.50-0.80
+MCU & RF,Y3,1,Epson FA-128 32MHz 8pF Crystal (2016 4-pin / ABM11W alt),0.150,0.15,~$0.10-0.25,0.350,0.35,~$0.25-0.50
+MCU & RF,Y1,1,Epson FC-135 32.768kHz 9pF LFXO (3215),0.110,0.11,~$0.09-0.12,0.650,0.65,~$0.50-0.80
 MCU & RF,U12,1,SX1262IMLTRT (LoRa),3.250,3.25,In stock; $2.79 at 10+,9.040,9.04,In stock
 MCU & RF,U11,1,MAX-M10S-00B (GNSS),10.110,10.11,~$9.50-10.72,11.150,11.15,In stock
 MCU & RF,FL1,1,0900FM15K0039001E (868/915 IPD),0.870,0.87,Ref $0.87 (OOS),1.100,1.10,In stock ~$0.70-1.50
 MCU & RF,U13,1,BGS12WN6E6327 (RF Switch),0.290,0.29,Ref ~$0.29 (5+),0.650,0.65,In stock ~$0.50-0.80
-MCU & RF,Y2,1,32MHz 1.8V 2520 TCXO (TG2520SMN/DSB221SDN),0.650,0.65,KDS ~$0.50-0.80,0.760,0.76,Epson TG2520SMN ~$0.76
+MCU & RF,Y2,1,Kyocera KT2520K 32MHz 1.8V 6-pad 2520 TCXO (-40C option),0.650,0.65,6-pad 2520 ONLY (not 4-pad),0.760,0.76,6-pad 2520 ONLY (custom -40C spec)
 Sensors,U8,1,MS5611-01BA03 (Baro),6.190,6.19,In stock; $5.56 at 10+,12.250,12.25,In stock ~$12.25-19.66
 Sensors,U9,1,ISM330DHCXTR (6-Axis IMU),5.510,5.51,In stock; $4.72 at 10+,8.850,8.85,In stock
 Sensors,U10,1,LIS3MDLTR (3-Axis Mag),5.940,5.94,In stock; $5.08 at 10+,3.100,3.10,In stock
 Power,U1,1,BQ24074RGTR (Solar/USB Charger),2.240,2.24,~$2.18-2.29,4.450,4.45,~$3.85-5.05
-Power,U3,1,BQ27441DRZR-G1A (Fuel Gauge),5.790,5.79,Ref $5.79 (fluctuates),5.700,5.70,~$5.24-6.17
 Power,U4,1,TPS63031DSKR (3.3V Buck-Boost),1.010,1.01,In stock; $0.81 at 10+,3.850,3.85,~$3.85-6.18
-Power,U5,1,MCP1640BT-I/CHY (5V Audio Boost),0.890,0.89,In stock,0.770,0.77,~$0.64-0.89
-Power,U2,1,AP9101CK6 (1S LiPo Prot),0.250,0.25,~$0.15-0.35,0.520,0.52,~$0.49-0.55
 Audio,U7,1,PAM8302AADCR (Class-D Amp),0.400,0.40,Stock fluctuates,0.520,0.52,In stock ~$0.48-0.55
 Audio,BZ1,1,PKLCS1212E4001-R1 (Piezo),0.680,0.68,Stock fluctuates,1.600,1.60,In stock ~$1.24-1.99
 Connectors,J1,1,USB4105 (USB-C 16P),1.000,1.00,~$0.74-1.30,1.150,1.15,In stock
-Connectors,"J2,J3,J9",3,JST B2B-PH-K-S (2-pin TH Solar L/R + LiPo),0.020,0.06,$0.017,0.180,0.54,~$0.10-0.25
+Connectors,"J2,J9",2,JST B2B-PH-K-S (2-pin TH Solar L/R),0.020,0.04,$0.017,0.180,0.36,~$0.10-0.25
+Connectors,J3,1,JST B3B-PH-K-S (3-pin TH LiPo: BAT+/GND/NTC),0.030,0.03,est. (not re-quoted),0.200,0.20,est. (not re-quoted)
 Connectors,J4,1,2x05 1.27mm SMD Header,0.200,0.20,~$0.05-0.35,0.900,0.90,~$0.40-1.50
 Connectors,J5,1,Amphenol F32Q 24-pin 0.5mm FPC (ST7305),0.450,0.45,~$0.30-0.60,1.050,1.05,In stock ~$0.90-1.20
 Connectors,J6,1,DM3AT-SF-PEJM5 (microSD),1.400,1.40,In stock,2.200,2.20,In stock
 Connectors,"J7,J8",2,U.FL-R-SMT-1 (Optional GNSS & FLARM Coax),0.200,0.40,~$0.06-0.75,1.500,3.00,~$1.33-2.54
-Switches,SW1,1,JS102011SAQN (Slide SW),0.470,0.47,In stock,1.260,1.26,In stock
 Switches,SW2-SW6,5,PTS636 Tactile Switch,0.100,0.50,~$0.05-0.20,0.250,1.25,~$0.15-0.35
-Discretes,"Q1,Q2",2,AO3400A (N-MOSFET),0.080,0.16,AOS $0.079,0.400,0.80,~$0.30-0.50
-Discretes,"Q3,Q4",2,AO3401A (P-MOSFET),0.060,0.12,AOS $0.059,0.480,0.96,~$0.35-0.60
-Discretes,"D1,D2,D8",3,MBR120 (Schottky SOD-123),0.050,0.15,~$0.02-0.08,0.940,2.82,~$0.92-0.97
-Discretes,D7,1,BAT54 (Schottky),0.010,0.01,~$0.005-0.01,0.180,0.18,~$0.10-0.25
-Discretes,D3,1,PRTR5V0U2X (USB ESD),0.260,0.26,Nexperia $0.258,0.600,0.60,~$0.40-0.80
-Discretes,D4-D6,3,0603 LEDs (Amber/Green/Blue),0.020,0.06,~$0.01-0.03,0.150,0.45,~$0.10-0.25
-Passives,L1-L9 (9),9,Inductors (2520 DCDC/Power + 0402 RF/0R),0.080,0.72,~$0.03-0.15,0.400,3.60,~$0.25-0.75
-Passives,C1-C33 C35-C58 (57; C59-C60 DNP),57,MLCC Capacitors (0603/0402 incl. 5x 1uF/25V),0.010,0.57,~$0.002-0.01,0.150,8.55,~$0.10-0.30
-Passives,R1-R31 (31; R32 DNP),31,Chip Resistors (0603 + 1206 10mR + 0402 0R),0.005,0.16,~$0.001-0.005,0.100,3.10,~$0.10 (1pc CT)
+Discretes,"Q3,Q4,Q5",3,AO3401A (P-MOSFET: SD/GNSS switches + reverse-battery),0.060,0.18,AOS $0.059,0.480,1.44,~$0.35-0.60
+Discretes,Q6,1,"AO3400A (N-MOSFET, charger EN1 inverter)",0.080,0.08,AOS $0.079 (earlier quote),0.400,0.40,~$0.30-0.50 (earlier quote)
+Discretes,"D1,D2,D8",3,ROHM RB160M-40TR (40V 1A Low-Leakage Schottky SOD-123F),0.080,0.24,~$0.05-0.12,0.550,1.65,~$0.45-0.65
+Discretes,"D7,D9",2,STMicro BAT54ZFILM (30V 200mA Schottky SOD-123),0.030,0.06,~$0.02-0.05,0.250,0.50,~$0.18-0.35
+Discretes,D3,1,"PRTR5V0U2X,215 (USB ESD)",0.260,0.26,Nexperia $0.258,0.600,0.60,~$0.40-0.80
+Discretes,D10,1,"Littelfuse SMF5.0A (5V TVS SOD-123FL, VBUS)",0.050,0.05,est. (not re-quoted),0.400,0.40,est. (not re-quoted)
+Discretes,RT1,0,SEMITEC 103AT-2 10k B3435 THT NTC (DNP: fit only for 2-wire packs),0.300,0.00,est.; not in default build,0.900,0.00,est.; not in default build
+Discretes,"D4,D6",2,Lite-On LTST-C190 0603 LEDs (Amber/Blue),0.020,0.04,~$0.01-0.03,0.150,0.30,~$0.10-0.25
+Passives,"L1,L3-L9 (8)",8,Inductors (Murata DFE252012F + TDK VLS252012HBU-150M + Murata LQW15AN + 0R),0.080,0.64,~$0.03-0.15,0.400,3.20,~$0.25-0.75
+Passives,C1-C3 C7-C9 C11-C33 C35-C70 (62 pop; C45/C59/C64 DNP),62,Murata GRM MLCC Capacitors (0603/0402 incl. 5x 1uF/25V),0.010,0.62,~$0.002-0.01,0.150,9.30,~$0.10-0.30
+Passives,R1-R7 R16-R32 R34-R48 (37 pop; R3/R32 DNP),37,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.37,~$0.001-0.005,0.100,3.70,~$0.08-0.12
