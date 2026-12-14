@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v2.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -662,13 +662,38 @@
       {
         "filename": "gemini-airio.kicad_sch",
         "name": "gemini-airio",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "e2dfb46b-fe9d-4d0c-a87d-012afab8c548",
+      "gemini-airio"
+    ],
+    [
+      "0aa94588-d99c-42a6-b619-9e05fea14bd1",
+      "Baro, IMU & Mag"
+    ],
+    [
+      "f415c31a-7385-4c58-885e-f4651cadd8ff",
+      "FLARM/FANET LoRa"
+    ],
+    [
+      "78a20fd5-e063-4e33-930f-83fc32c055ea",
+      "GNSS (MAX-M10S)"
+    ],
+    [
+      "53cfc106-8955-4719-82f4-a5f002acee25",
+      "MCU, LCD, Audio & SD"
+    ],
+    [
+      "f74b5c1f-79ea-43b7-9176-034e557feb37",
+      "Power & Solar"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
