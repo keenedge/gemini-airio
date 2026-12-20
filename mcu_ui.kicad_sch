@@ -6825,7 +6825,7 @@
 		(uuid "47727b2e-30a1-4c80-af3a-4f71a8618476")
 	)
 	(no_connect
-		(at 300.99 176.53)
+		(at 300.99 173.99)
 		(uuid "47d8440a-8cf8-4d8b-ac22-0dd2d05c2bf8")
 	)
 	(no_connect
@@ -6833,7 +6833,7 @@
 		(uuid "4e8837eb-4b87-4bc8-a0a5-376053009562")
 	)
 	(no_connect
-		(at 300.99 161.29)
+		(at 300.99 113.03)
 		(uuid "594955f9-9b01-49bc-a793-492fed2bcc59")
 	)
 	(no_connect
@@ -6918,7 +6918,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 146.05) (xy 308.61 146.05)
+			(xy 300.99 199.39) (xy 308.61 199.39)
 		)
 		(stroke
 			(width 0)
@@ -6988,7 +6988,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 166.37) (xy 308.61 166.37)
+			(xy 300.99 207.01) (xy 308.61 207.01)
 		)
 		(stroke
 			(width 0)
@@ -7068,7 +7068,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 97.79) (xy 308.61 97.79)
+			(xy 300.99 186.69) (xy 308.61 186.69)
 		)
 		(stroke
 			(width 0)
@@ -7088,7 +7088,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 138.43) (xy 308.61 138.43)
+			(xy 300.99 171.45) (xy 308.61 171.45)
 		)
 		(stroke
 			(width 0)
@@ -7128,7 +7128,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 181.61) (xy 308.61 181.61)
+			(xy 300.99 125.73) (xy 308.61 125.73)
 		)
 		(stroke
 			(width 0)
@@ -7228,7 +7228,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 133.35) (xy 308.61 133.35)
+			(xy 300.99 156.21) (xy 308.61 156.21)
 		)
 		(stroke
 			(width 0)
@@ -7278,7 +7278,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 118.11) (xy 308.61 118.11)
+			(xy 300.99 209.55) (xy 308.61 209.55)
 		)
 		(stroke
 			(width 0)
@@ -7328,7 +7328,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 148.59) (xy 308.61 148.59)
+			(xy 300.99 196.85) (xy 308.61 196.85)
 		)
 		(stroke
 			(width 0)
@@ -7398,7 +7398,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 110.49) (xy 308.61 110.49)
+			(xy 300.99 97.79) (xy 308.61 97.79)
 		)
 		(stroke
 			(width 0)
@@ -7458,7 +7458,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 120.65) (xy 308.61 120.65)
+			(xy 300.99 102.87) (xy 308.61 102.87)
 		)
 		(stroke
 			(width 0)
@@ -7478,7 +7478,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 135.89) (xy 308.61 135.89)
+			(xy 300.99 153.67) (xy 308.61 153.67)
 		)
 		(stroke
 			(width 0)
@@ -7598,7 +7598,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 179.07) (xy 308.61 179.07)
+			(xy 300.99 158.75) (xy 308.61 158.75)
 		)
 		(stroke
 			(width 0)
@@ -7628,7 +7628,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 158.75) (xy 308.61 158.75)
+			(xy 300.99 95.25) (xy 308.61 95.25)
 		)
 		(stroke
 			(width 0)
@@ -7638,7 +7638,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 140.97) (xy 308.61 140.97)
+			(xy 300.99 151.13) (xy 308.61 151.13)
 		)
 		(stroke
 			(width 0)
@@ -7728,7 +7728,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 151.13) (xy 308.61 151.13)
+			(xy 300.99 189.23) (xy 308.61 189.23)
 		)
 		(stroke
 			(width 0)
@@ -7828,7 +7828,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 143.51) (xy 308.61 143.51)
+			(xy 300.99 148.59) (xy 308.61 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7898,7 +7898,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 95.25) (xy 308.61 95.25)
+			(xy 300.99 204.47) (xy 308.61 204.47)
 		)
 		(stroke
 			(width 0)
@@ -7928,7 +7928,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 186.69) (xy 308.61 186.69)
+			(xy 300.99 161.29) (xy 308.61 161.29)
 		)
 		(stroke
 			(width 0)
@@ -7958,7 +7958,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 171.45) (xy 308.61 171.45)
+			(xy 300.99 100.33) (xy 308.61 100.33)
 		)
 		(stroke
 			(width 0)
@@ -8118,7 +8118,7 @@
 	)
 	(wire
 		(pts
-			(xy 312.42 199.39) (xy 300.99 199.39)
+			(xy 312.42 123.19) (xy 300.99 123.19)
 		)
 		(stroke
 			(width 0)
@@ -8218,7 +8218,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 184.15) (xy 308.61 184.15)
+			(xy 300.99 163.83) (xy 308.61 163.83)
 		)
 		(stroke
 			(width 0)
@@ -8258,7 +8258,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 194.31) (xy 308.61 194.31)
+			(xy 300.99 130.81) (xy 308.61 130.81)
 		)
 		(stroke
 			(width 0)
@@ -8308,7 +8308,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 156.21) (xy 308.61 156.21)
+			(xy 300.99 143.51) (xy 308.61 143.51)
 		)
 		(stroke
 			(width 0)
@@ -8338,7 +8338,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 189.23) (xy 308.61 189.23)
+			(xy 300.99 166.37) (xy 308.61 166.37)
 		)
 		(stroke
 			(width 0)
@@ -8358,7 +8358,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 153.67) (xy 308.61 153.67)
+			(xy 300.99 146.05) (xy 308.61 146.05)
 		)
 		(stroke
 			(width 0)
@@ -8477,7 +8477,7 @@
 		(uuid "02425ab5-9fc0-44fd-87a5-96e62d90f006")
 	)
 	(label "BTN_UP"
-		(at 300.99 201.93 0)
+		(at 300.99 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8527,7 +8527,7 @@
 		(uuid "1d5d9b8a-f829-49ca-a37a-142852e115b0")
 	)
 	(label "LCD_CS"
-		(at 300.99 105.41 0)
+		(at 300.99 191.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8577,7 +8577,7 @@
 		(uuid "2ca10284-870a-4fd0-8b80-f7bb13966edc")
 	)
 	(label "LCD_RST"
-		(at 300.99 113.03 0)
+		(at 300.99 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8607,7 +8607,7 @@
 		(uuid "34f08d66-ce88-4936-9a30-f1dfb38f89e2")
 	)
 	(label "FLASH_SCK"
-		(at 300.99 123.19 0)
+		(at 300.99 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8697,7 +8697,7 @@
 		(uuid "4cd1465d-cfef-4b72-9263-bf26b44d2e16")
 	)
 	(label "LCD_TE"
-		(at 300.99 191.77 0)
+		(at 300.99 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8717,7 +8717,7 @@
 		(uuid "52c493e7-469c-46d7-bac5-ccc5abbe7f49")
 	)
 	(label "LCD_DC"
-		(at 300.99 107.95 0)
+		(at 300.99 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8777,7 +8777,7 @@
 		(uuid "6483c050-c989-489f-927f-fdd7c1d7e735")
 	)
 	(label "BTN_BACK"
-		(at 300.99 163.83 0)
+		(at 300.99 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8817,7 +8817,7 @@
 		(uuid "6efe9c10-75d2-48e8-8eb7-183c84426e88")
 	)
 	(label "LCD_SCK"
-		(at 300.99 100.33 0)
+		(at 300.99 194.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8837,7 +8837,7 @@
 		(uuid "77fcdd2e-d5ab-4648-8d11-70ed4d3a3c25")
 	)
 	(label "FLASH_CS"
-		(at 300.99 130.81 0)
+		(at 300.99 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8867,7 +8867,7 @@
 		(uuid "804994d0-3630-4291-afff-b9aa411ab3c2")
 	)
 	(label "LCD_MOSI"
-		(at 421.64 102.87 180)
+		(at 421.64 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8937,7 +8937,7 @@
 		(uuid "8fa8eedf-d5b8-4271-9070-ad7b8e856970")
 	)
 	(label "BTN_DN"
-		(at 300.99 207.01 0)
+		(at 300.99 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8977,7 +8977,7 @@
 		(uuid "a704e2c0-d705-4cbe-9a9c-6cf931510e05")
 	)
 	(label "LCD_SCK"
-		(at 421.64 100.33 180)
+		(at 421.64 194.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8997,7 +8997,7 @@
 		(uuid "b1fa059b-2c1f-421c-b73b-774d0ef73f91")
 	)
 	(label "LED_STAT"
-		(at 300.99 209.55 0)
+		(at 300.99 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9007,7 +9007,7 @@
 		(uuid "b21aee85-098c-481e-a88d-5ebbf83bbdb4")
 	)
 	(label "FLASH_MOSI"
-		(at 300.99 125.73 0)
+		(at 300.99 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9027,7 +9027,7 @@
 		(uuid "b58492ec-0373-4b3a-89e8-dedc3f2f09e5")
 	)
 	(label "FLASH_MISO"
-		(at 300.99 128.27 0)
+		(at 300.99 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9107,7 +9107,7 @@
 		(uuid "c57d19ea-b132-4987-ac1e-4a37b04477c3")
 	)
 	(label "AUDIO_BOOST"
-		(at 308.61 194.31 0)
+		(at 308.61 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9157,7 +9157,7 @@
 		(uuid "da841a66-cf41-4e04-b0b5-4a3afa142cce")
 	)
 	(label "LCD_MOSI"
-		(at 300.99 102.87 0)
+		(at 300.99 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9207,7 +9207,7 @@
 		(uuid "e8b44b4a-db25-4fc2-a554-7bf7601b1075")
 	)
 	(label "BTN_OK"
-		(at 300.99 204.47 0)
+		(at 300.99 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9227,7 +9227,7 @@
 		(uuid "e9498fad-a92f-4628-81be-f15a5b4acf38")
 	)
 	(label "AUDIO_PWM"
-		(at 300.99 196.85 0)
+		(at 300.99 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9308,7 +9308,7 @@
 	)
 	(hierarchical_label "GPS_PPS"
 		(shape bidirectional)
-		(at 308.61 166.37 0)
+		(at 308.61 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9319,7 +9319,7 @@
 	)
 	(hierarchical_label "GPS_PWR_EN"
 		(shape bidirectional)
-		(at 308.61 97.79 0)
+		(at 308.61 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9330,7 +9330,7 @@
 	)
 	(hierarchical_label "CHG_STAT"
 		(shape bidirectional)
-		(at 308.61 181.61 0)
+		(at 308.61 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9341,7 +9341,7 @@
 	)
 	(hierarchical_label "BAT_ADC"
 		(shape bidirectional)
-		(at 308.61 158.75 0)
+		(at 308.61 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9352,7 +9352,7 @@
 	)
 	(hierarchical_label "LORA_DIO1"
 		(shape bidirectional)
-		(at 308.61 186.69 0)
+		(at 308.61 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9363,7 +9363,7 @@
 	)
 	(hierarchical_label "BARO_CS"
 		(shape bidirectional)
-		(at 308.61 146.05 0)
+		(at 308.61 199.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9385,7 +9385,7 @@
 	)
 	(hierarchical_label "GPS_RX_MCU"
 		(shape bidirectional)
-		(at 308.61 110.49 0)
+		(at 308.61 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9396,7 +9396,7 @@
 	)
 	(hierarchical_label "CHG_PGOOD"
 		(shape input)
-		(at 312.42 199.39 0)
+		(at 312.42 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9407,7 +9407,7 @@
 	)
 	(hierarchical_label "GPS_TX_MCU"
 		(shape bidirectional)
-		(at 308.61 118.11 0)
+		(at 308.61 209.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9418,7 +9418,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 308.61 156.21 0)
+		(at 308.61 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9429,7 +9429,7 @@
 	)
 	(hierarchical_label "RF_SW_PWR"
 		(shape output)
-		(at 308.61 179.07 0)
+		(at 308.61 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9440,7 +9440,7 @@
 	)
 	(hierarchical_label "LORA_BUSY"
 		(shape bidirectional)
-		(at 308.61 184.15 0)
+		(at 308.61 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9451,7 +9451,7 @@
 	)
 	(hierarchical_label "SENS_SCK"
 		(shape bidirectional)
-		(at 308.61 138.43 0)
+		(at 308.61 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9462,7 +9462,7 @@
 	)
 	(hierarchical_label "IMU_CS"
 		(shape bidirectional)
-		(at 308.61 148.59 0)
+		(at 308.61 196.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9473,7 +9473,7 @@
 	)
 	(hierarchical_label "LORA_NSS"
 		(shape bidirectional)
-		(at 308.61 120.65 0)
+		(at 308.61 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9484,7 +9484,7 @@
 	)
 	(hierarchical_label "LORA_RST"
 		(shape bidirectional)
-		(at 308.61 189.23 0)
+		(at 308.61 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9495,7 +9495,7 @@
 	)
 	(hierarchical_label "CHG_CE"
 		(shape output)
-		(at 300.99 173.99 0)
+		(at 300.99 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9506,7 +9506,7 @@
 	)
 	(hierarchical_label "IMU_INT1"
 		(shape bidirectional)
-		(at 308.61 151.13 0)
+		(at 308.61 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9517,7 +9517,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 308.61 153.67 0)
+		(at 308.61 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9539,7 +9539,7 @@
 	)
 	(hierarchical_label "GPS_RST"
 		(shape bidirectional)
-		(at 308.61 95.25 0)
+		(at 308.61 204.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9550,7 +9550,7 @@
 	)
 	(hierarchical_label "LORA_MISO"
 		(shape bidirectional)
-		(at 308.61 135.89 0)
+		(at 308.61 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9561,7 +9561,7 @@
 	)
 	(hierarchical_label "SENS_MOSI"
 		(shape bidirectional)
-		(at 308.61 140.97 0)
+		(at 308.61 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9572,7 +9572,7 @@
 	)
 	(hierarchical_label "SENS_MISO"
 		(shape bidirectional)
-		(at 308.61 143.51 0)
+		(at 308.61 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9583,7 +9583,7 @@
 	)
 	(hierarchical_label "LORA_SCK"
 		(shape bidirectional)
-		(at 308.61 171.45 0)
+		(at 308.61 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9594,7 +9594,7 @@
 	)
 	(hierarchical_label "LORA_MOSI"
 		(shape bidirectional)
-		(at 308.61 133.35 0)
+		(at 308.61 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
