@@ -145,26 +145,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 60.96) (xy 93.98 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e6ea260-e102-4bb5-bf63-d258bc474d78")
-	)
-	(wire
-		(pts
-			(xy 132.08 63.5) (xy 124.46 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f58c5e1-061d-44b6-9700-bb277fc224c1")
-	)
-	(wire
-		(pts
 			(xy 86.36 53.34) (xy 93.98 53.34)
 		)
 		(stroke
@@ -172,16 +152,6 @@
 			(type default)
 		)
 		(uuid "318120e2-54ea-4fe7-b8e7-be4a53f26c68")
-	)
-	(wire
-		(pts
-			(xy 132.08 45.72) (xy 124.46 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37af015a-eb70-42f3-b759-60c49ac42cc3")
 	)
 	(wire
 		(pts
@@ -245,6 +215,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 86.36) (xy 210.82 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "520b16bf-e19b-44e1-b1b3-91397bef5fc0")
+	)
+	(wire
+		(pts
 			(xy 132.08 43.18) (xy 124.46 43.18)
 		)
 		(stroke
@@ -295,16 +275,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 45.72) (xy 93.98 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6acf264e-018e-42ee-9d47-c3439aeb6515")
-	)
-	(wire
-		(pts
 			(xy 132.08 48.26) (xy 124.46 48.26)
 		)
 		(stroke
@@ -325,6 +295,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 139.7) (xy 246.38 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b120f22-3475-4dfc-9539-b9b16ae03f72")
+	)
+	(wire
+		(pts
 			(xy 203.2 78.74) (xy 210.82 78.74)
 		)
 		(stroke
@@ -342,16 +322,6 @@
 			(type default)
 		)
 		(uuid "8084468e-98d2-42ed-92f0-e99b253a0922")
-	)
-	(wire
-		(pts
-			(xy 86.36 58.42) (xy 93.98 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "829da5cb-8187-40e7-841b-39ae68e3c1de")
 	)
 	(wire
 		(pts
@@ -525,16 +495,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 66.04) (xy 124.46 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0c5fda1-fee2-41fe-956e-4db4e26ef7ee")
-	)
-	(wire
-		(pts
 			(xy 203.2 71.12) (xy 210.82 71.12)
 		)
 		(stroke
@@ -663,7 +623,7 @@
 		)
 		(uuid "18b1ff1d-8848-4800-ae8d-a5e259c779b5")
 	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 124.46 43.18 180)
 		(effects
 			(font
@@ -692,16 +652,6 @@
 			(justify left bottom)
 		)
 		(uuid "22b830e3-b234-43b1-a634-90e0cde33343")
-	)
-	(label "CHG_ILIM"
-		(at 93.98 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2a3b4b8b-ffa7-4a5c-a7a9-659a1dce1db8")
 	)
 	(label "CHG_CE"
 		(at 93.98 55.88 0)
@@ -803,16 +753,6 @@
 		)
 		(uuid "4f25881a-7f2a-48a3-9d65-d60452704b0e")
 	)
-	(label "CC_SENSE"
-		(at 124.46 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50dcb8aa-bd6d-4f98-ac84-c1cd72615ce6")
-	)
 	(label "BARO_CS"
 		(at 210.82 48.26 0)
 		(effects
@@ -873,6 +813,16 @@
 		)
 		(uuid "7a561576-05af-4508-97f8-508d6972e017")
 	)
+	(label "RF_SW_PWR"
+		(at 210.82 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f0c48b4-d497-4ed9-a24f-a898a67a5748")
+	)
 	(label "SENS_SCK"
 		(at 246.38 40.64 180)
 		(effects
@@ -913,7 +863,7 @@
 		)
 		(uuid "86f4e258-274c-4172-be6f-0f8faf9b87d2")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 93.98 40.64 0)
 		(effects
 			(font
@@ -933,6 +883,16 @@
 		)
 		(uuid "8f6eeef2-2c68-4580-b7cb-be03dd9fafb0")
 	)
+	(label "RF_SW_PWR"
+		(at 246.38 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "936970a7-3984-41ac-bd4c-c75caa3615a0")
+	)
 	(label "GPS_RX_MCU"
 		(at 246.38 86.36 180)
 		(effects
@@ -942,26 +902,6 @@
 			(justify right bottom)
 		)
 		(uuid "953554f2-417e-485e-8385-de79d43aea9a")
-	)
-	(label "VSYS"
-		(at 124.46 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9fc2399c-c434-485c-ad08-bc8e4d039be7")
-	)
-	(label "CHG_ILIM"
-		(at 124.46 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a206546d-5f69-46a5-a778-c874a2290777")
 	)
 	(label "CHG_STAT"
 		(at 93.98 48.26 0)
@@ -1003,16 +943,6 @@
 		)
 		(uuid "aad19ca9-60e7-4aa3-a114-c1a92a91d418")
 	)
-	(label "VSYS"
-		(at 93.98 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "afd85ed0-196b-4d25-be3d-90b961bcdd2a")
-	)
 	(label "CHG_PGOOD"
 		(at 93.98 53.34 0)
 		(effects
@@ -1053,7 +983,7 @@
 		)
 		(uuid "bc0601ea-c179-4f8d-acba-b40b28c6dbb6")
 	)
-	(label "USB_DP"
+	(label "USB_D+"
 		(at 124.46 40.64 180)
 		(effects
 			(font
@@ -1113,17 +1043,7 @@
 		)
 		(uuid "dde80436-26f2-40d0-9c02-c996b6d64d3b")
 	)
-	(label "CC_SENSE"
-		(at 93.98 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e1c9d940-58a5-4255-8821-cd81e291e520")
-	)
-	(label "USB_DM"
+	(label "USB_D-"
 		(at 93.98 43.18 0)
 		(effects
 			(font
@@ -1349,7 +1269,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_DP" bidirectional
+		(pin "USB_D+" bidirectional
 			(at 132.08 40.64 180)
 			(uuid "afdf3c50-bfec-4b46-9d28-029e0d6d2dc0")
 			(effects
@@ -1359,19 +1279,9 @@
 				(justify left)
 			)
 		)
-		(pin "USB_DM" bidirectional
+		(pin "USB_D-" bidirectional
 			(at 132.08 43.18 180)
 			(uuid "79e2cb5e-c058-4fef-9358-d09147bd598a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VSYS" input
-			(at 132.08 45.72 180)
-			(uuid "f6fa07c9-3bb7-49d7-a219-611ed931a689")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1432,26 +1342,6 @@
 		(pin "CHG_CE" output
 			(at 132.08 60.96 180)
 			(uuid "2de14ce1-cdc0-41cb-b61e-b5af899056e1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CHG_ILIM" output
-			(at 132.08 63.5 180)
-			(uuid "6e47a724-f81e-48e7-b089-52698976bcf8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CC_SENSE" input
-			(at 132.08 66.04 180)
-			(uuid "60ac9fac-27df-46b8-b774-88eca2b0ad80")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1639,6 +1529,16 @@
 				(justify right)
 			)
 		)
+		(pin "RF_SW_PWR" output
+			(at 203.2 86.36 0)
+			(uuid "0eaf831f-8a13-4416-a642-083fa1a68db4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
@@ -1760,7 +1660,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "f415c31a-7385-4c58-885e-f4651cadd8ff")
-		(property "Sheetname" "FLARM/FANET LoRa"
+		(property "Sheetname" "radio"
 			(at 254 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,6 +1753,16 @@
 				(justify left)
 			)
 		)
+		(pin "RF_SW_PWR" input
+			(at 254 139.7 180)
+			(uuid "9b1b7213-e9b6-4d7e-b6f6-1898fcdb2c2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
@@ -1900,7 +1810,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_DP" bidirectional
+		(pin "USB_D+" bidirectional
 			(at 86.36 40.64 0)
 			(uuid "a43e9287-5393-45f7-8159-2695b2fce9d0")
 			(effects
@@ -1910,19 +1820,9 @@
 				(justify right)
 			)
 		)
-		(pin "USB_DM" bidirectional
+		(pin "USB_D-" bidirectional
 			(at 86.36 43.18 0)
 			(uuid "3008b698-b8ae-4d3d-a8d9-70b635b098bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VSYS" output
-			(at 86.36 45.72 0)
-			(uuid "c81a8ca0-09b5-4888-9d80-4a6068e2b532")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1963,26 +1863,6 @@
 		(pin "CHG_CE" input
 			(at 86.36 55.88 0)
 			(uuid "aba7b4ba-a419-499d-ae9d-02d6dc901dc9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CHG_ILIM" input
-			(at 86.36 58.42 0)
-			(uuid "55608b37-acf7-4397-b4fc-024c8e07d5ed")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CC_SENSE" output
-			(at 86.36 60.96 0)
-			(uuid "284b4e68-d3c8-43a3-8c5b-8d3386f41b09")
 			(effects
 				(font
 					(size 1.27 1.27)

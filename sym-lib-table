@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "airio_local")(type "KiCad")(uri "${KIPRJMOD}/airio_local.kicad_sym")(options "")(descr "Project-local custom symbols"))
+)
