@@ -1,43 +1,57 @@
 # Gemini AirIO v2.0 — Schematic Review (2026-12-20)
 
-Method: the netlist was taken from the pad nets in `gemini-airio.kicad_pcb` (synced to the schematic in commit `78f270b`) and every IC pin was checked against the datasheets in `datasheets/`. ERC passing does not catch these, because they are wrong connections, not unconnected pins.
+**Revision reviewed:** branch `power-protection-charger-control` as it is in the working copy (commit `09f68c8` plus local, unsaved-to-git edits; PCB saved 2026-12-20 ~05:50). An earlier version of this file reviewed `main` (`78f270b`); all seven must-fix items found there are already fixed on this branch (see the end of this file).
+
+Method: the netlist was taken from the pad nets in `gemini-airio.kicad_pcb`, schematic pin connectivity was traced from the `.kicad_sch` files, and every IC pin was checked against the datasheets in `datasheets/`.
 
 ## Must fix before ordering
 
 | # | Where | Problem | Fix |
 |---|---|---|---|
-| 1 | `U1` BQ24074 pin 1 (TS) | TS is tied to `VSYS` (~4.4 V). TS expects a 10 kΩ NTC or a 10 kΩ fixed resistor to VSS. At 4.4 V the charger sees a TS fault and **will not charge**. | Add 10 kΩ from TS to GND (or the pack NTC); remove the VSYS connection. |
-| 2 | `U1` pin 16 (ISET) | ISET is on the same net as CHG (pin 9), the amber LED cathode and nRF `P0.12`. When CHG pulls low it shorts ISET to ground (unlimited charge-current request); when it releases, R4 is the only ISET load. | Give ISET its own net with only R4 (1.1 kΩ → ~810 mA) to GND. Keep CHG → D4/R7 and the MCU. |
-| 3 | `U1` pin 15 (ITERM) | ITERM is tied to `VSYS`. It should be a 0–15 kΩ resistor to VSS or left open (10 % default). R6 (2.2 kΩ) is instead a 2 mA dead load from VSYS to GND, permanently draining the battery. | Move R6 to ITERM → GND (2.2 kΩ ≈ 6.6 % ITERM) or delete R6 and leave ITERM open. |
-| 4 | `D6` status LED | Both D6 pads are on `LED_STAT`; the LED is shorted and never lights. R22 goes straight from `LED_STAT` to GND. | `P1.15 → R22 → D6 anode`, `D6 cathode → GND` (or the reverse for active-low). |
-| 5 | `U13` BGS12WN6 RF switch | Truth table: CTRL=0 → RFIN–RF1, CTRL=1 → RFIN–RF2. SX1262 DIO2 is **high during TX**. RF2 goes to `FL1 SW_RFI` (RX) and RF1 to `FL1 SW_RFO` (TX), so the antenna is on the RX port while transmitting and on the TX port while receiving. | Swap the RF1/RF2 connections (C39 ↔ C40 nets). |
-| 6 | `U11` MAX-M10S V_BCKP | V_BCKP comes from `+BATT` through BAT54 (D7). A full LiPo gives ~3.9–4.0 V at backup current; V_BCKP absolute max is **3.6 V**. | Feed V_BCKP from a nano-power 3.3 V LDO on +BATT (e.g. XC6206P332MR, LCSC C5446, 1 µA Iq), or from +3V3 through D7 if hot start only matters when the unit is on. |
-| 7 | `U1` EN1/EN2 + solar | EN2=1/EN1=0 selects ILIM mode. The datasheet's VIN‑DPM (4.5 V input regulation) is only active when **EN2 = LO**. In ILIM mode a solar panel will be dragged down to its collapse point, so the "VIN-DPM solar tracking" in the README does not happen. | Either tie EN2=LO/EN1=HI (USB500 mode, VIN‑DPM on, 500 mA max) or put EN1/EN2 on spare nRF GPIOs (P1.01/P1.11 are free) so firmware picks ILIM for USB and USB500 for solar. |
+| 1 | `C2` 47 µF VSYS bulk cap, Power sheet at (273.05, 62.23) | Pin 1 is not connected to anything (`unconnected-(C2-Pad1)` in the PCB; nothing ends on pin 1 at (273.05, 58.42) in the schematic). Pin 2 is on GND. VSYS has no bulk capacitance, so TPS63031 start-up and PAM8904 load steps can trip the BQ24074 into its short-circuit/supplement behaviour. The pushed commit `09f68c8` does not have this, so it looks like a wire lost during a recent edit. | Reconnect C2 pin 1 to `VSYS`. |
+| 2 | `J3` LiPo header, Power sheet at (330.2, 162.56) | Wiring is pin 1 = `BAT_PACK`, **pin 2 = `U1_TS` (NTC)**, **pin 3 = GND**. The BOM/symbol description says 1 = BAT+, 2 = GND, 3 = NTC. A pack wired to the description puts its negative lead on TS and its NTC on GND: no charging (TS fault) and the board's GND is floating relative to the pack except through the NTC. | Pick one order and make wiring, description and silkscreen agree. Most 3-wire 1S packs are `+ / NTC / −` or `+ / − / NTC`; check the pack you will buy. |
 
-## Should fix
+## Firmware / bring-up notes (no hardware change)
 
-- **32.768 kHz load caps (C14/C15)**: Y1 is the 12.5 pF FC‑135 (`Q13FC13500004`). 12 pF caps suit a 9 pF crystal (Nordic reference). With 12.5 pF use ~20–22 pF (C105620, 22 pF C0G 0603), or switch to the 9 pF FC‑135 (currently out of stock at LCSC).
-- **TPS63031 inductor (L1)**: datasheet specifies 1.5 µH; L1 is 2.2 µH and the BOM text cites LQM21PN (0805, ~0.8 A). Use Murata DFE252012F‑1R5M (C909806, 2.7 A) in the existing 1008 footprint.
-- **MBR120 vs ILIM**: R5 sets 1.41 A input limit but D1/D2/D8 are 1 A Schottkys. Lower ILIM (R5 ≥ 1.6 kΩ → < 1 A) or use 2 A diodes.
-- **Charge current**: 810 mA is > 1C for a 44 × 28 mm pouch (typically 300–500 mAh). Consider R4 ≈ 2.2–3 kΩ (300–400 mA).
-- **Y2 TCXO footprint**: the footprint is a 6‑pad Kyocera 2520 (VCC pad 6, OUT pad 4). LCSC‑stocked 1.8 V 32 MHz TCXOs (Epson TG2520SMN, C7527388) are 4‑pad (1 NC, 2 GND, 3 OUT, 4 VCC). Pick the exact part and match the footprint.
-- **AP9101CK6 (U2)**: datasheet says *Not Recommended for New Design* and every variant is out of stock at LCSC. DW01A (C351410) is pin‑compatible (OD, CS, OC, TD, VCC, GND). Also R9 = 100 Ω is below the recommended 330–470 Ω.
-- **BQ27441 (U3)**: 0 in stock at LCSC. Connections are correct (high‑side 10 mΩ, SRP on pack side, SRN on system side). If LCSC is the only source, MAX17048 (C2682616) needs no shunt but is a footprint change.
-- **0900FM15K0039 (FL1)**: 0 in stock at LCSC and it is a silver‑lead part with storage limits. Buy elsewhere or use Semtech's discrete match.
-- **R3 (10 kΩ VSYS→GND)**: labelled "VIN‑DPM or pull resistor", but the BQ24074 has no such pin. It is a 0.44 mA constant drain; remove it.
-- **MAX-M10S VIO_SEL (pin 15)**: tied to VCC_GPS. Datasheet says *leave open* for 3.3 V V_IO. Leave it unconnected.
-- **Back‑powering**: GPS UART/RESET and microSD SPI lines are driven by the nRF while Q4/Q3 have the rail off. Set those GPIOs to input/disconnected before cutting power (firmware note), and add a 10–47 kΩ pull‑up on SD CS and SD_DET (or enable nRF pull‑ups).
-- **PAM8302 decoupling**: C17 (described as the amp's 100 nF) is on +3V3; the amp's +5V pin only has C18 10 µF. Move C17 to +5V at U7 pin 6.
+- **No battery protection IC.** The pack must have its own PCM. Firmware should also enforce an undervoltage cut-off from `BAT_ADC` (AIN4).
+- **BAT_ADC source impedance** is 500 kΩ (R41/R42 1 MΩ/1 MΩ, C69 100 nF). Use SAADC acquisition time ≥ 40 µs, or rely on C69 and sample slowly.
+- **LCD_RST on P0.09 (NFC1).** Set UICR `NFCPINS` to GPIO mode, otherwise P0.09/P0.10 are NFC pads and leak. Drive P0.10 to the same level as P0.09 to avoid the NFC-pin leakage path.
+- **Reset on P0.18** needs UICR `PSELRESET[0..1]` programmed, or SW2 does nothing.
+- **U13 BGS12WN6 VDD from GPIO P1.03** while SX1262 DIO2 drives CTRL: power U13 before the radio starts DIO2 switching, and keep DIO2 low (or the radio in sleep) while U13 is off to avoid back-powering through CTRL.
+- **Y2 TCXO from DIO3:** call `SetDIO3AsTcxoCtrl(1.8 V, …)` before calibration. The substitute in `bom_priced.csv` is a 1.8 V part.
+- **No power switch:** U4 EN is tied to VSYS, so the board is always on when a battery or USB is present. Fine if intended; shipping-mode is only by unplugging the pack.
 
-## Minor / documentation
+## BOM description fixes (cosmetic)
 
-- `BAT54` with a SOD‑123 footprint: the LCSC BAT54 parts are SOT‑23. B5819W (C8598) fits SOD‑123 if a diode stays.
-- `C35` description says 0402, footprint is 0603.
-- USB 27 Ω series resistors (R16/R17) aren't in Nordic's reference; harmless, but can be 0 Ω.
-- `nRF52840` P0.18 is used as the reset pin: firmware must set `UICR.PSELRESET`.
-- Several files in `datasheets/` are the wrong document: `Epson_FC-135.pdf` (Si510 XO), `Hirose_DM3.pdf` (Vishay TSOP IR receiver), `CK_JS_Slide.pdf` (KEMET tantalum), `PKLCS1212E4001.pdf` (Si6926 MOSFET), `Abracon_ABM12W_32MHz.pdf` (1612 crystal, not the 2016 CX2016DB), `Murata_DFE2520_Inductor.pdf` (LQM32PN). `PRTR5V0U2X.pdf`, `Amphenol_F32Q.pdf` and `JST_PH.pdf` have no extractable text. AE2's BOM datasheet link points at the MAX‑M10S sheet.
-- `J5` ST7305 FPC pinout still needs checking against the actual B50B glass datasheet (README already flags this).
+- `C1` description says 10 µF; value/MPN is 4.7 µF/16 V.
+- `C55` description says pin 19; it sits on pin 21.
+- `R5` description describes ILIM mode, but EN1/EN2 select USB500, so R5 only sets the ceiling if firmware later switches mode.
+- `C35` description says 0402; footprint is 0603.
+- `D7`, `D9` BAT54ZFILM is not stocked at LCSC; `bom_priced.csv` uses an SOD-123 BAT54W instead.
 
-## Checked and OK
+## LCSC sourcing (from `bom_priced.csv`, checked 2026-12-20)
 
-nRF52840 supply/DEC/DC‑DC (normal‑voltage mode, VDDH=VDD, DCCH open, 10 µH + 15 nH), SX1262 pinout incl. VDD_IN on VBAT, DC‑DC (15 µH, 470 nF VREG), TCXO on DIO3; ISM330DHCX / MS5611 SPI and LIS3MDL I²C strapping; TPS63031 fixed‑output pins and power‑save; MCP1640B divider (5.03 V); BQ27441 sense wiring; AP9101C/DW01A + dual FET orientation; USB‑C CC 5.1 kΩ pull‑downs; SWD header pinout; MOSFET load‑switch pinouts.
+Totals: **~$86.78 for one board** (LCSC minimum order quantities, e.g. 100 pcs per resistor, inflate this) and **~$535 for 10 boards (~$54/board)**. Excludes shipping, tax, PCB, display glass, LiPo and solar panels.
+
+Out of stock or not listed, with the substitute used:
+
+| Ref | Designed part | Substitute (LCSC) | Note |
+|---|---|---|---|
+| FL1 | Johanson 0900FM15K0039001E | none | 0 stock; buy from DigiKey/Mouser |
+| Y1 | Epson FC-135 32.7680KA-AC0 | Epson Q13FC13500003 (C99010) | Same FC-135 9 pF, Epson order code |
+| Y2 | Epson TG2520SMN 32.0000M-ECGNNM0 | Epson X1G0054210205 (C7527388) | Epson TG2520 32 MHz 1.8 V order code; confirm ±0.5 ppm, clipped sine |
+| Y3 | Epson FA-128 32.0000MF10Z-AJ3 | NDK NX2016SA 32 MHz 8 pF (C5441424) | Nordic reference crystal; cheaper YXC X201632MKB4SI (C718072) |
+| J1 | GCT USB4105-GF-A | USB4105-GF-A-060 (C3025063) | Same family; confirm footprint |
+| SW2–SW6 | C&K PTS636 SM25 | PTS636 SM43 (C2801245) | 4.3 mm instead of 2.5 mm actuator |
+| D7, D9 | ST BAT54ZFILM | R+O BAT54W SOD-123 (C7502705) | Check cathode band |
+| L3 | VLS252012HBU-150M | Murata LQH2HPN150MGRL (C1333227) | 560 mA rating; check PAM8904 peak current |
+| C14, C15 | GRM1885C1H120JA01D | Samsung CL10C120JB8NNNC (C38523) | |
+| C38, C50/51, C53, C60 | Murata GRM1555 C0G | FH 0402 C0G | RF match parts: FH is ±0.25 pF vs Murata ±0.1 pF |
+| C71 | GRM21BR61A226ME51L | Samsung CL21A226MAQNNNE (C45783) | |
+| C75 | GRM21BR71E225KA73L | Samsung CL21A225KAFNNNE (C87994) | X5R instead of X7R |
+
+Low stock: `L7` LQW15AN4N7B80D (C417136) has 40 pcs, enough for ~40 boards.
+
+## Already fixed on this branch (findings from the `main` review)
+
+TS on its own net (R3/RT1 DNP + pack NTC); ISET R4 1.8 kΩ (~490 mA) on its own net; ITERM R6 2.7 kΩ; EN2 = GND, EN1 = +3V3 (USB500, VIN-DPM active for solar); CE on P1.01 with R43 pull-down; PGOOD on P1.11 with R44 pull-up; CHG to the LED on VBUS via R7 and to P1.04 through D9; D6 wired correctly; BGS12WN6 RF2 = TX, RF1 = RX, R35/C66 on CTRL; MAX-M10S V_BCKP from +3V3 via D7; VIO_SEL open; Y1 9 pF with 12 pF caps; L1 1.5 µH; Y2 4-pad TG2520 footprint with VCC on DIO3; Y3 FA-128 8 pF; BQ27441/AP9101 removed in favour of the BAT_ADC divider; microSD replaced by W25Q128 (CS/WP/HOLD pull-ups present); MCP1640/PAM8302 replaced by PAM8904 (pinout matches the datasheet); Q5 AO3401A reverse-battery FET oriented correctly; D10 SMF5.0A TVS on VBUS; J5 pinout matches the Osptek YDP290H001 datasheet.

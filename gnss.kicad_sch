@@ -2425,6 +2425,10 @@
 		(uuid "9ed72414-d3dd-437d-b352-0da38d9b093b")
 	)
 	(no_connect
+		(at 106.68 109.22)
+		(uuid "aae3f7f8-80b3-4556-a07d-3e671428f206")
+	)
+	(no_connect
 		(at 127 78.74)
 		(uuid "ab031517-2ee9-4f60-94cb-90aa0aa22354")
 	)
@@ -2942,16 +2946,6 @@
 		)
 		(uuid "ffb8160f-067d-4933-81c0-d9a90acaa149")
 	)
-	(label "VCC_GPS"
-		(at 106.68 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3b461313-8ef4-43d0-8a79-5c6fb344feb7")
-	)
 	(label "U11_V_BCKP"
 		(at 121.92 72.39 90)
 		(effects
@@ -3079,7 +3073,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf"
+		(property "Datasheet" "datasheets/Pulse_W3011.pdf"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3091,6 +3085,28 @@
 			)
 		)
 		(property "Description" "Pulse W3011 1.575GHz Ceramic GNSS Chip Antenna (MAX-M10S, Top Exposed Edge), 3.2x1.6mm"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Pulse Electronics"
+			(at 193.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W3011"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3187,6 +3203,83 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR154")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 34.29 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11aab208-778f-4c41-9af1-af5146567b30")
+		(property "Reference" "#PWR711"
+			(at 34.29 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 34.29 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 34.29 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eae2a066-1dda-4d93-9bb4-0488c3faabf2")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
+					(reference "#PWR711")
 					(unit 1)
 				)
 			)
@@ -3560,6 +3653,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 142.24 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
+			(at 142.24 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82250e73-4cf4-45c9-95e5-086c215706db")
 		)
@@ -3596,7 +3711,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAT54ZFILM"
 			(at 43.18 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3617,7 +3732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.nexperia.com/products/diodes/schottky-diodes-and-rectifiers/schottky-diodes-and-rectifiers-if-1-a/BAT54.html"
+		(property "Datasheet" "datasheets/BAT54.pdf"
 			(at 43.18 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3628,7 +3743,29 @@
 				)
 			)
 		)
-		(property "Description" "Nexperia BAT54 30V 200mA Schottky Diode (+BATT to MAX-M10S V_BCKP Hot-Start), SOD-123"
+		(property "Description" "STMicroelectronics BAT54ZFILM 30V 200mA Schottky Diode (+3V3 to MAX-M10S V_BCKP Hot-Start), SOD-123"
+			(at 43.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 43.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAT54ZFILM"
 			(at 43.18 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3708,6 +3845,28 @@
 			)
 		)
 		(property "Description" "u-blox MAX-M10S-00B Concurrent Multi-Constellation GNSS Receiver Module, LCC-18"
+			(at 121.92 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "u-blox"
+			(at 121.92 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MAX-M10S-00B"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3845,6 +4004,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 179.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 179.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7b52291-8d69-4e7a-9b5e-9c6044449419")
 		)
@@ -3914,6 +4095,28 @@
 			)
 		)
 		(property "Description" "AOS AO3401A -30V -4.0A P-Channel MOSFET (High-Side GNSS VCC_GPS Load Switch), SOT-23"
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Alpha & Omega Semiconductor"
+			(at 55.88 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
 			(at 55.88 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4006,6 +4209,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DNP"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e72a474c-78f6-46ad-9001-3e9db3d7f670")
 		)
@@ -4085,6 +4310,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97ed43b3-8a9a-47bf-a3ef-171be1b33d1f")
 		)
@@ -4095,82 +4342,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 34.29 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f65d08a-54ef-45cb-a328-4f06ab25a234")
-		(property "Reference" "#PWR159"
-			(at 34.29 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+BATT"
-			(at 34.29 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 34.29 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 34.29 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e4ab068-a8f5-4407-a159-4fae9ce23424")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
-					(reference "#PWR159")
 					(unit 1)
 				)
 			)
@@ -4230,6 +4401,28 @@
 			)
 		)
 		(property "Description" "0 Ohm 0402 Jumper Resistor (GNSS MAX-M10S RF_IN to Chip Antenna AE2 Select)"
+			(at 158.75 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 158.75 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
 			(at 158.75 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4395,6 +4588,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Hirose Electric"
+			(at 181.61 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "U.FL-R-SMT-1(10)"
+			(at 181.61 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b5e3d425-a91a-4d55-b7ca-bd3bef1e047e")
 		)
@@ -4464,6 +4679,28 @@
 			)
 		)
 		(property "Description" "0 Ohm 0402 Jumper Resistor DNP (GNSS MAX-M10S RF_IN to External U.FL J7 Select)"
+			(at 158.75 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 158.75 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DNP"
 			(at 158.75 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4574,7 +4811,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "da9b123c-01fb-4087-95b7-31eb6e8fdf40")
 		(property "Reference" "C60"
 			(at 194.31 88.9 0)
@@ -4586,7 +4823,7 @@
 				)
 			)
 		)
-		(property "Value" "DNP"
+		(property "Value" "1.8pF"
 			(at 194.31 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,7 +4855,29 @@
 				)
 			)
 		)
-		(property "Description" "Matching Capacitor DNP 0402 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 2)"
+		(property "Description" "1.8pF 0402 C0G/NP0 shunt matching capacitor for Pulse W3011 GNSS antenna"
+			(at 190.5 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 190.5 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H1R8BA01D"
 			(at 190.5 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4708,6 +4967,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 74.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 74.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36348de5-f98d-41d0-8e28-40e0b1a61905")
 		)
@@ -4777,6 +5058,28 @@
 			)
 		)
 		(property "Description" "4.7uF 10V X5R 0603 MLCC Capacitor (MAX-M10S GNSS VCC_GPS Bulk Capacitor)"
+			(at 82.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 82.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61C475KAAJD"
 			(at 82.55 69.85 0)
 			(hide yes)
 			(show_name no)
