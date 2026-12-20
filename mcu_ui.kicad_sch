@@ -7458,7 +7458,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 102.87) (xy 308.61 102.87)
+			(xy 300.99 161.29) (xy 308.61 161.29)
 		)
 		(stroke
 			(width 0)
@@ -7478,7 +7478,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 153.67) (xy 308.61 153.67)
+			(xy 300.99 100.33) (xy 308.61 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7928,7 +7928,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 161.29) (xy 308.61 161.29)
+			(xy 300.99 102.87) (xy 308.61 102.87)
 		)
 		(stroke
 			(width 0)
@@ -7958,7 +7958,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 100.33) (xy 308.61 100.33)
+			(xy 300.99 153.67) (xy 308.61 153.67)
 		)
 		(stroke
 			(width 0)
@@ -8218,7 +8218,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 163.83) (xy 308.61 163.83)
+			(xy 300.99 166.37) (xy 308.61 166.37)
 		)
 		(stroke
 			(width 0)
@@ -8338,7 +8338,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 166.37) (xy 308.61 166.37)
+			(xy 300.99 163.83) (xy 308.61 163.83)
 		)
 		(stroke
 			(width 0)
@@ -9352,7 +9352,7 @@
 	)
 	(hierarchical_label "LORA_DIO1"
 		(shape bidirectional)
-		(at 308.61 161.29 0)
+		(at 308.61 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9440,7 +9440,7 @@
 	)
 	(hierarchical_label "LORA_BUSY"
 		(shape bidirectional)
-		(at 308.61 163.83 0)
+		(at 308.61 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9473,7 +9473,7 @@
 	)
 	(hierarchical_label "LORA_NSS"
 		(shape bidirectional)
-		(at 308.61 102.87 0)
+		(at 308.61 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9484,7 +9484,7 @@
 	)
 	(hierarchical_label "LORA_RST"
 		(shape bidirectional)
-		(at 308.61 166.37 0)
+		(at 308.61 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9550,7 +9550,7 @@
 	)
 	(hierarchical_label "LORA_MISO"
 		(shape bidirectional)
-		(at 308.61 153.67 0)
+		(at 308.61 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9583,7 +9583,7 @@
 	)
 	(hierarchical_label "LORA_SCK"
 		(shape bidirectional)
-		(at 308.61 100.33 0)
+		(at 308.61 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
