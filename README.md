@@ -59,7 +59,8 @@ An open-hardware paraglider variometer and flight instrument designed in **KiCad
 - PCB layout: [gemini-airio.kicad_pcb](gemini-airio.kicad_pcb) — **135.0 mm × 54.0 mm** compact landscape panel (**91.0 mm × 54.0 mm** main board + two `22.0 mm` mouse-bite detachable solar wings), 4-layer stackup (`F.Cu` Signal + 50 Ω RF, `In1.Cu` GND, `In2.Cu` PWR, `B.Cu` Mixed), **168 footprints** (157 schematic parts incl. 6 DNP + 11 board-only mechanical/mounting/3D footprints)
   - `kicad-cli pcb drc --schematic-parity`: **0** clearance, **0** shorting items, **0** hole clearance, **0** solder mask bridge, **0** schematic-parity issues, **2** `via_dangling`, **7** `track_dangling`, **1** `starved_thermal`, **9** `lib_footprint_mismatch` (C61–C69 differ from the current KiCad library copy), **121** `silk_overlap` / **136** `silk_over_copper` (cosmetic), **217** `unconnected_items` remaining for final interactive KiCad routing
 - 3D Layout & Models: [gemini-airio.step](gemini-airio.step) + custom VRML models in [3dmodels/](3dmodels/) ([ST7305_29_Screen.wrl](3dmodels/ST7305_29_Screen.wrl), [Solar_Panel_70x18.wrl](3dmodels/Solar_Panel_70x18.wrl), [LiPo_5060_Pouch.wrl](3dmodels/LiPo_5060_Pouch.wrl)) + renders in [renders/](renders/)
-- BOMs: [bom.csv](bom.csv) (raw KiCad BOM with Manufacturer & MPN, 154 in-BOM parts incl. `C59`/`R32`/`RT1` DNP; `C45`/`C64`/`R3` marked `in_bom no` + `DNP`) and [bom_priced.csv](bom_priced.csv) (LCSC vs. DigiKey pricing comparison)
+- BOMs: [bom.csv](bom.csv) (raw KiCad BOM with Manufacturer & MPN) and [bom_priced.csv](bom_priced.csv) (grouped BOM with LCSC part numbers, live stock and price breaks, checked 2026-12-20: ~$87 for one board after LCSC minimum order quantities, ~$54/board for a 10-board build; out-of-stock parts have in-stock substitutes noted)
+- Schematic review: [SCHEMATIC_REVIEW.md](SCHEMATIC_REVIEW.md) (2 connection errors to fix, firmware notes, BOM description fixes)
 
 ## Firmware & Pre-Fabrication Checklist
 
