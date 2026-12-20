@@ -1472,10 +1472,125 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "MS5611-01BA PRECISION BAROMETER (SPI)"
 		(exclude_from_sim no)
-		(at 30.48 30.48 0)
+		(at 129.54 54.61 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1487,7 +1602,7 @@
 	)
 	(text "LIS3MDL 3-AXIS MAGNETOMETER & I2C PULL-UPS"
 		(exclude_from_sim no)
-		(at 30.48 127 0)
+		(at 129.54 151.13 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1499,7 +1614,7 @@
 	)
 	(text "ISM330DHCX LOW-NOISE 6-AXIS IMU (SPI, 3.3V NATIVE)"
 		(exclude_from_sim no)
-		(at 152.4 30.48 0)
+		(at 251.46 54.61 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1510,124 +1625,142 @@
 		(uuid "78226d17-9f45-42c7-837c-8c145265a8be")
 	)
 	(junction
-		(at 195.58 54.61)
+		(at 294.64 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "088c94ef-eced-4aec-9fab-163e304aebce")
 	)
 	(junction
-		(at 19.05 140.97)
+		(at 118.11 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ce58602-080c-4c30-91b8-59081a93194e")
 	)
 	(junction
-		(at 76.2 137.16)
+		(at 175.26 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1cedd624-5ce1-4136-8b20-5d875967466b")
 	)
 	(junction
-		(at 106.68 165.1)
+		(at 184.15 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fd7124f-298f-469e-92b4-c2824cf7fb8e")
+	)
+	(junction
+		(at 189.23 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51772fbb-32b1-46cd-8d59-c32377820784")
+	)
+	(junction
+		(at 205.74 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51f3fa40-b268-4578-8cbe-111cd3105b10")
 	)
 	(junction
-		(at 226.06 99.06)
+		(at 325.12 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "549e58fc-5ad5-4b31-abc8-5f042cd37fcf")
 	)
 	(junction
-		(at 76.2 184.15)
+		(at 175.26 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80151160-20fa-4ef1-9bf9-7bcbfac18aa2")
 	)
 	(junction
-		(at 217.17 99.06)
+		(at 184.15 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8eaaa27d-1632-42b2-802d-595dd57b84a6")
+	)
+	(junction
+		(at 316.23 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92122832-c22e-490d-a053-57022418e334")
 	)
 	(junction
-		(at 99.06 137.16)
+		(at 198.12 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a19a720c-5837-457a-bcb9-4e518244fbe0")
 	)
 	(junction
-		(at 71.12 55.88)
+		(at 170.18 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1f61e1b-d3e6-4abe-9ba8-64e3c21d6011")
 	)
 	(junction
-		(at 198.12 99.06)
+		(at 297.18 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ceb5922a-62af-438d-9966-a484926f8a8a")
 	)
 	(junction
-		(at 71.12 82.55)
+		(at 170.18 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e35934bb-a004-4275-b225-28212beca8d4")
 	)
 	(junction
-		(at 213.36 99.06)
+		(at 312.42 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee54e568-1b40-49ae-aa13-0033f1631924")
 	)
 	(junction
-		(at 78.74 137.16)
+		(at 177.8 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef369962-d27f-4c5c-a8fb-8358dcad7579")
 	)
 	(junction
-		(at 226.06 49.53)
+		(at 325.12 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2719b9d-3b1c-4dd4-8956-2c67c0c4fa8a")
 	)
 	(junction
-		(at 106.68 149.86)
+		(at 205.74 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f62beae5-0bfa-498c-8986-7e38dafcc3c5")
 	)
 	(junction
-		(at 195.58 49.53)
+		(at 294.64 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fda6503a-1af7-4dd4-a680-773242229f0e")
 	)
 	(no_connect
-		(at 187.96 83.82)
+		(at 287.02 107.95)
 		(uuid "04d5a391-9b65-4903-ad26-17d1d63453db")
 	)
 	(no_connect
-		(at 88.9 157.48)
+		(at 187.96 181.61)
 		(uuid "1f8debef-f083-4884-9223-13aabe0d0771")
 	)
 	(no_connect
-		(at 208.28 81.28)
+		(at 307.34 105.41)
 		(uuid "2850d34a-927b-4268-a1aa-c975eed3999a")
 	)
 	(no_connect
-		(at 208.28 83.82)
+		(at 307.34 107.95)
 		(uuid "bdd166dd-2003-4101-ae31-9e884b40477c")
 	)
 	(no_connect
-		(at 88.9 160.02)
+		(at 187.96 184.15)
 		(uuid "d24d9817-56f4-4efa-9101-43bdc9490e18")
 	)
 	(wire
 		(pts
-			(xy 58.42 179.07) (xy 58.42 184.15)
+			(xy 157.48 203.2) (xy 157.48 208.28)
 		)
 		(stroke
 			(width 0)
@@ -1637,7 +1770,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 71.12) (xy 180.34 71.12)
+			(xy 287.02 95.25) (xy 279.4 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1647,7 +1780,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 71.12) (xy 213.36 99.06)
+			(xy 312.42 95.25) (xy 312.42 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1657,7 +1790,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 184.15) (xy 106.68 184.15)
+			(xy 175.26 208.28) (xy 205.74 208.28)
 		)
 		(stroke
 			(width 0)
@@ -1667,7 +1800,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 162.56) (xy 31.75 162.56)
+			(xy 118.11 186.69) (xy 162.56 186.69)
 		)
 		(stroke
 			(width 0)
@@ -1677,7 +1810,17 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 137.16) (xy 78.74 149.86)
+			(xy 184.15 106.68) (xy 194.31 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12fe4c48-5925-472b-976e-f2ff6735a1b2")
+	)
+	(wire
+		(pts
+			(xy 177.8 161.29) (xy 177.8 173.99)
 		)
 		(stroke
 			(width 0)
@@ -1687,7 +1830,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 68.58) (xy 180.34 68.58)
+			(xy 287.02 92.71) (xy 279.4 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1697,7 +1840,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 175.26) (xy 76.2 184.15)
+			(xy 175.26 199.39) (xy 175.26 208.28)
 		)
 		(stroke
 			(width 0)
@@ -1707,7 +1850,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 55.88) (xy 71.12 55.88)
+			(xy 184.15 80.01) (xy 170.18 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1717,7 +1860,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 58.42) (xy 198.12 54.61)
+			(xy 297.18 82.55) (xy 297.18 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1727,7 +1870,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 157.48) (xy 58.42 157.48)
+			(xy 162.56 181.61) (xy 157.48 181.61)
 		)
 		(stroke
 			(width 0)
@@ -1737,7 +1880,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 68.58) (xy 217.17 68.58)
+			(xy 307.34 92.71) (xy 316.23 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1747,7 +1890,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 49.53) (xy 226.06 73.66)
+			(xy 325.12 73.66) (xy 325.12 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1757,7 +1900,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 48.26) (xy 195.58 49.53)
+			(xy 294.64 72.39) (xy 294.64 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1767,17 +1910,17 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 160.02) (xy 55.88 160.02)
+			(xy 194.31 80.01) (xy 194.31 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a81bb08-f167-4d0f-9e66-dfd30017ad7e")
+		(uuid "304a94f9-eb1e-4856-8430-a48410d0c8b9")
 	)
 	(wire
 		(pts
-			(xy 78.74 137.16) (xy 106.68 137.16)
+			(xy 177.8 161.29) (xy 205.74 161.29)
 		)
 		(stroke
 			(width 0)
@@ -1787,7 +1930,27 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 68.58) (xy 217.17 81.28)
+			(xy 184.15 80.01) (xy 194.31 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "385344ef-37f4-4096-b5e5-3d1aaba21675")
+	)
+	(wire
+		(pts
+			(xy 170.18 62.23) (xy 170.18 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ba9daeb-305f-4f55-9d2f-c5079e6b09dd")
+	)
+	(wire
+		(pts
+			(xy 316.23 92.71) (xy 316.23 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1797,7 +1960,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 82.55) (xy 71.12 82.55)
+			(xy 124.46 106.68) (xy 170.18 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1807,7 +1970,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 82.55) (xy 25.4 60.96)
+			(xy 124.46 106.68) (xy 124.46 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1817,7 +1980,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 54.61) (xy 195.58 58.42)
+			(xy 294.64 78.74) (xy 294.64 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1827,7 +1990,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 134.62) (xy 76.2 149.86)
+			(xy 175.26 158.75) (xy 175.26 173.99)
 		)
 		(stroke
 			(width 0)
@@ -1837,7 +2000,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 55.88) (xy 85.09 63.5)
+			(xy 184.15 80.01) (xy 184.15 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1847,7 +2010,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 71.12) (xy 60.96 71.12)
+			(xy 144.78 95.25) (xy 160.02 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1857,7 +2020,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 99.06) (xy 198.12 99.06)
+			(xy 312.42 123.19) (xy 297.18 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1867,7 +2030,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 140.97) (xy 27.94 140.97)
+			(xy 118.11 165.1) (xy 127 165.1)
 		)
 		(stroke
 			(width 0)
@@ -1877,7 +2040,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 160.02) (xy 31.75 160.02)
+			(xy 127 184.15) (xy 162.56 184.15)
 		)
 		(stroke
 			(width 0)
@@ -1887,7 +2050,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 93.98) (xy 198.12 99.06)
+			(xy 297.18 118.11) (xy 297.18 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1897,7 +2060,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 139.7) (xy 99.06 137.16)
+			(xy 198.12 163.83) (xy 198.12 161.29)
 		)
 		(stroke
 			(width 0)
@@ -1907,7 +2070,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 147.32) (xy 99.06 149.86)
+			(xy 198.12 171.45) (xy 198.12 173.99)
 		)
 		(stroke
 			(width 0)
@@ -1917,7 +2080,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 63.5) (xy 58.42 63.5)
+			(xy 160.02 87.63) (xy 157.48 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1927,7 +2090,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 165.1) (xy 58.42 165.1)
+			(xy 162.56 189.23) (xy 157.48 189.23)
 		)
 		(stroke
 			(width 0)
@@ -1937,7 +2100,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 91.44) (xy 71.12 82.55)
+			(xy 170.18 115.57) (xy 170.18 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1947,7 +2110,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 140.97) (xy 27.94 143.51)
+			(xy 127 165.1) (xy 127 167.64)
 		)
 		(stroke
 			(width 0)
@@ -1957,7 +2120,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 60.96) (xy 60.96 60.96)
+			(xy 124.46 85.09) (xy 160.02 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1967,7 +2130,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 49.53) (xy 226.06 49.53)
+			(xy 294.64 73.66) (xy 325.12 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1977,7 +2140,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 73.66) (xy 180.34 73.66)
+			(xy 287.02 97.79) (xy 279.4 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1987,7 +2150,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 54.61) (xy 195.58 54.61)
+			(xy 297.18 78.74) (xy 294.64 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1997,7 +2160,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 147.32) (xy 106.68 149.86)
+			(xy 205.74 171.45) (xy 205.74 173.99)
 		)
 		(stroke
 			(width 0)
@@ -2007,7 +2170,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 139.7) (xy 106.68 137.16)
+			(xy 205.74 163.83) (xy 205.74 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2017,7 +2180,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 99.06) (xy 232.41 99.06)
+			(xy 312.42 123.19) (xy 331.47 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2027,7 +2190,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 165.1) (xy 106.68 165.1)
+			(xy 199.39 189.23) (xy 205.74 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2037,7 +2200,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 137.16) (xy 76.2 137.16)
+			(xy 157.48 161.29) (xy 175.26 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2047,7 +2210,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 66.04) (xy 60.96 66.04)
+			(xy 144.78 90.17) (xy 160.02 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2057,7 +2220,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 49.53) (xy 195.58 54.61)
+			(xy 294.64 73.66) (xy 294.64 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2067,7 +2230,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 73.66) (xy 232.41 49.53)
+			(xy 331.47 97.79) (xy 331.47 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2077,7 +2240,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 82.55) (xy 71.12 82.55)
+			(xy 184.15 106.68) (xy 170.18 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2087,7 +2250,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 184.15) (xy 76.2 187.96)
+			(xy 175.26 208.28) (xy 175.26 212.09)
 		)
 		(stroke
 			(width 0)
@@ -2097,17 +2260,17 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 162.56) (xy 55.88 162.56)
+			(xy 205.74 83.82) (xy 205.74 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8f2d50f2-6198-4a53-86e5-b544e1073bf4")
+		(uuid "8c0e5b6c-1540-4a27-8aab-02dca99645d9")
 	)
 	(wire
 		(pts
-			(xy 232.41 49.53) (xy 226.06 49.53)
+			(xy 331.47 73.66) (xy 325.12 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2117,7 +2280,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 63.5) (xy 50.8 63.5)
+			(xy 144.78 87.63) (xy 149.86 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2127,7 +2290,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 81.28) (xy 180.34 81.28)
+			(xy 287.02 105.41) (xy 279.4 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2137,7 +2300,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 99.06) (xy 198.12 101.6)
+			(xy 297.18 123.19) (xy 297.18 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2147,7 +2310,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 71.12) (xy 85.09 82.55)
+			(xy 184.15 95.25) (xy 184.15 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2157,7 +2320,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 160.02) (xy 27.94 151.13)
+			(xy 127 184.15) (xy 127 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2167,17 +2330,17 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 49.53) (xy 71.12 55.88)
+			(xy 170.18 72.39) (xy 170.18 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c6b209f5-2983-43bb-a50c-7229f243c389")
+		(uuid "c4ebf0ea-e159-4ffe-b016-71d47ce27f38")
 	)
 	(wire
 		(pts
-			(xy 226.06 81.28) (xy 226.06 99.06)
+			(xy 325.12 105.41) (xy 325.12 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2187,7 +2350,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 162.56) (xy 19.05 151.13)
+			(xy 118.11 186.69) (xy 118.11 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2197,7 +2360,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 68.58) (xy 60.96 68.58)
+			(xy 144.78 92.71) (xy 160.02 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2207,7 +2370,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 71.12) (xy 213.36 71.12)
+			(xy 307.34 95.25) (xy 312.42 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2217,7 +2380,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 81.28) (xy 232.41 99.06)
+			(xy 331.47 105.41) (xy 331.47 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2227,7 +2390,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 184.15) (xy 76.2 184.15)
+			(xy 157.48 208.28) (xy 175.26 208.28)
 		)
 		(stroke
 			(width 0)
@@ -2237,7 +2400,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 76.2) (xy 180.34 76.2)
+			(xy 287.02 100.33) (xy 279.4 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2247,7 +2410,17 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 88.9) (xy 217.17 99.06)
+			(xy 194.31 95.25) (xy 194.31 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8cfd11b-5a38-4b96-9492-1c798f664cf5")
+	)
+	(wire
+		(pts
+			(xy 316.23 113.03) (xy 316.23 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2257,7 +2430,17 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 157.48) (xy 58.42 137.16)
+			(xy 205.74 95.25) (xy 205.74 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dad5120f-2cf4-45ab-a16b-ed803c69b0b4")
+	)
+	(wire
+		(pts
+			(xy 157.48 181.61) (xy 157.48 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2267,7 +2450,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 165.1) (xy 92.71 165.1)
+			(xy 187.96 189.23) (xy 191.77 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2277,7 +2460,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 165.1) (xy 58.42 171.45)
+			(xy 157.48 189.23) (xy 157.48 195.58)
 		)
 		(stroke
 			(width 0)
@@ -2287,7 +2470,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 82.55) (xy 71.12 76.2)
+			(xy 170.18 106.68) (xy 170.18 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2297,7 +2480,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 165.1) (xy 106.68 184.15)
+			(xy 205.74 189.23) (xy 205.74 208.28)
 		)
 		(stroke
 			(width 0)
@@ -2307,7 +2490,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 143.51) (xy 19.05 140.97)
+			(xy 118.11 167.64) (xy 118.11 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2317,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 149.86) (xy 106.68 149.86)
+			(xy 198.12 173.99) (xy 205.74 173.99)
 		)
 		(stroke
 			(width 0)
@@ -2327,7 +2510,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 149.86) (xy 106.68 165.1)
+			(xy 205.74 173.99) (xy 205.74 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2337,7 +2520,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 137.16) (xy 76.2 137.16)
+			(xy 177.8 161.29) (xy 175.26 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2345,9 +2528,29 @@
 		)
 		(uuid "f665bb0c-1057-4e19-9401-a348b7382ed4")
 	)
+	(label "BARO_VDD"
+		(at 171.45 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c284629-422e-4a0a-bfe7-7c892254b127")
+	)
+	(label "BARO_CS"
+		(at 205.74 99.06 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d9d2490c-6593-4131-a609-64b6665be1a5")
+	)
 	(hierarchical_label "BARO_CS"
 		(shape bidirectional)
-		(at 45.72 71.12 180)
+		(at 144.78 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2358,7 +2561,7 @@
 	)
 	(hierarchical_label "SENS_MOSI"
 		(shape bidirectional)
-		(at 45.72 66.04 180)
+		(at 144.78 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2369,7 +2572,7 @@
 	)
 	(hierarchical_label "SENS_MISO"
 		(shape bidirectional)
-		(at 45.72 63.5 180)
+		(at 144.78 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2380,7 +2583,7 @@
 	)
 	(hierarchical_label "SENS_MISO"
 		(shape bidirectional)
-		(at 180.34 71.12 180)
+		(at 279.4 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2391,7 +2594,7 @@
 	)
 	(hierarchical_label "IMU_CS"
 		(shape bidirectional)
-		(at 180.34 76.2 180)
+		(at 279.4 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2400,20 +2603,9 @@
 		)
 		(uuid "acb1c3b3-759d-4212-9f9e-0ebd31824634")
 	)
-	(hierarchical_label "I2C_SDA"
-		(shape bidirectional)
-		(at 31.75 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aea46aa6-7ebf-4702-b1c6-2f476e609729")
-	)
 	(hierarchical_label "SENS_SCK"
 		(shape bidirectional)
-		(at 45.72 68.58 180)
+		(at 144.78 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2422,20 +2614,9 @@
 		)
 		(uuid "bd464472-e201-484d-8713-f36fe9d269e9")
 	)
-	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
-		(at 31.75 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c28cd6f8-dd31-4ec1-a287-831da6151099")
-	)
 	(hierarchical_label "SENS_SCK"
 		(shape bidirectional)
-		(at 180.34 73.66 180)
+		(at 279.4 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2446,7 +2627,7 @@
 	)
 	(hierarchical_label "SENS_MOSI"
 		(shape bidirectional)
-		(at 180.34 68.58 180)
+		(at 279.4 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2457,7 +2638,7 @@
 	)
 	(hierarchical_label "IMU_INT1"
 		(shape bidirectional)
-		(at 180.34 81.28 180)
+		(at 279.4 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2468,18 +2649,18 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 55.88 160.02 180)
+		(at 148.59 184.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "fa956f73-4763-4341-a75f-47a869ef46ac")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 55.88 162.56 180)
+		(at 148.59 186.69 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2489,8 +2670,111 @@
 		(uuid "fabeb76d-e918-4fff-9e1b-bf8fb5fd1c2c")
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 205.74 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "001ecb2c-fb77-4ff5-9ab2-a036761b26ff")
+		(property "Reference" "R49"
+			(at 208.28 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 208.28 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 205.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com"
+			(at 205.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% 0603 BARO_CS pull-up: keeps MS5611 deselected while the nRF52840 is in reset/boot"
+			(at 205.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 205.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 205.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e0f836d-b6d8-4ac2-b658-1ed6f0345ffb")
+		)
+		(pin "2"
+			(uuid "da547a8c-afd4-4548-a7f2-7e3ae6a04d54")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Sensor_Magnetic:LIS3MDL")
-		(at 76.2 162.56 0)
+		(at 175.26 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2500,7 +2784,7 @@
 		(dnp no)
 		(uuid "00faf87a-2282-4e27-a596-c36139ce3a57")
 		(property "Reference" "U10"
-			(at 76.2 158.75 0)
+			(at 175.26 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2510,7 +2794,7 @@
 			)
 		)
 		(property "Value" "LIS3MDL"
-			(at 76.2 166.37 0)
+			(at 175.26 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2520,7 +2804,7 @@
 			)
 		)
 		(property "Footprint" "Package_LGA:LGA-12_2x2mm_P0.5mm"
-			(at 76.2 162.56 0)
+			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2531,7 +2815,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lis3mdl.pdf"
-			(at 76.2 162.56 0)
+			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,7 +2826,7 @@
 			)
 		)
 		(property "Description" "ST LIS3MDLTR Ultra-Low-Power 3-Axis Digital Magnetometer (I2C Compass), LGA-12"
-			(at 76.2 162.56 0)
+			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2837,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at 76.2 162.56 0)
+			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2564,7 +2848,7 @@
 			)
 		)
 		(property "MPN" "LIS3MDLTR"
-			(at 76.2 162.56 0)
+			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2905,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 187.96 0)
+		(at 175.26 212.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2631,7 +2915,7 @@
 		(dnp no)
 		(uuid "028f6006-8de2-450f-a9e0-4bc99cbff3ff")
 		(property "Reference" "#PWR144"
-			(at 76.2 187.96 0)
+			(at 175.26 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2642,7 +2926,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 191.77 0)
+			(at 175.26 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2652,7 +2936,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 187.96 0)
+			(at 175.26 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2663,7 +2947,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 187.96 0)
+			(at 175.26 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2674,7 +2958,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 187.96 0)
+			(at 175.26 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2697,7 +2981,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 58.42 175.26 0)
+		(at 157.48 199.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2707,7 +2991,7 @@
 		(dnp no)
 		(uuid "0b3847fc-6caf-49f1-b170-cb3f3a9de96a")
 		(property "Reference" "R30"
-			(at 58.42 171.45 0)
+			(at 157.48 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2717,7 +3001,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 58.42 179.07 0)
+			(at 157.48 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2727,7 +3011,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 58.42 175.26 0)
+			(at 157.48 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2738,7 +3022,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com"
-			(at 58.42 175.26 0)
+			(at 157.48 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2749,7 +3033,7 @@
 			)
 		)
 		(property "Description" "10k 1% 0.1W 0603 Resistor (LIS3MDL SDO/SA1 I2C Address 0x1C Select Pull-Down)"
-			(at 58.42 175.26 0)
+			(at 157.48 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2760,7 +3044,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 58.42 175.26 0)
+			(at 157.48 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,7 +3055,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710KL"
-			(at 58.42 175.26 0)
+			(at 157.48 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2798,7 +3082,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 99.06 143.51 0)
+		(at 198.12 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2808,7 +3092,7 @@
 		(dnp no)
 		(uuid "15b1d2f7-05da-4ab8-b806-003e7df95bbf")
 		(property "Reference" "C25"
-			(at 99.06 139.7 0)
+			(at 198.12 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2818,7 +3102,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 99.06 147.32 0)
+			(at 198.12 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2828,7 +3112,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 99.06 143.51 0)
+			(at 198.12 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2839,7 +3123,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 99.06 143.51 0)
+			(at 198.12 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2850,7 +3134,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (LIS3MDL Magnetometer +3V3 Decoupling)"
-			(at 99.06 143.51 0)
+			(at 198.12 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2861,7 +3145,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 99.06 143.51 0)
+			(at 198.12 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2872,7 +3156,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
-			(at 99.06 143.51 0)
+			(at 198.12 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2899,7 +3183,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 195.58 48.26 0)
+		(at 294.64 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2909,7 +3193,7 @@
 		(dnp no)
 		(uuid "22cea1eb-1982-4085-aca1-fb9283fd8944")
 		(property "Reference" "#PWR514"
-			(at 195.58 48.26 0)
+			(at 294.64 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2920,7 +3204,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 195.58 44.45 0)
+			(at 294.64 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2930,7 +3214,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 48.26 0)
+			(at 294.64 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2941,7 +3225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 48.26 0)
+			(at 294.64 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2952,7 +3236,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 48.26 0)
+			(at 294.64 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2975,7 +3259,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 232.41 77.47 0)
+		(at 331.47 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2985,7 +3269,7 @@
 		(dnp no)
 		(uuid "31871737-7b3d-4f7a-96c6-d426c709a254")
 		(property "Reference" "C24"
-			(at 232.41 73.66 0)
+			(at 331.47 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2995,7 +3279,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 232.41 81.28 0)
+			(at 331.47 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3005,7 +3289,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 232.41 77.47 0)
+			(at 331.47 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3016,7 +3300,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 232.41 77.47 0)
+			(at 331.47 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3027,7 +3311,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (ISM330DHCX IMU VDDIO +3V3 Decoupling)"
-			(at 232.41 77.47 0)
+			(at 331.47 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3038,7 +3322,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 232.41 77.47 0)
+			(at 331.47 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3049,7 +3333,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
-			(at 232.41 77.47 0)
+			(at 331.47 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3075,8 +3359,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 170.18 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4894eb5a-9996-4897-b92a-49a61ef91b13")
+		(property "Reference" "#PWR812"
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 170.18 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "603c0f70-a18a-4efd-a9a8-cb5f27fd83e5")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "#PWR812")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 54.61 63.5 90)
+		(at 153.67 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3086,7 +3446,7 @@
 		(dnp no)
 		(uuid "5bdadccd-42b7-4e79-a9ea-c454f980850f")
 		(property "Reference" "R27"
-			(at 54.61 59.69 0)
+			(at 153.67 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3096,7 +3456,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 54.61 67.31 0)
+			(at 153.67 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3106,7 +3466,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 54.61 63.5 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3477,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com"
-			(at 54.61 63.5 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3128,7 +3488,7 @@
 			)
 		)
 		(property "Description" "33 Ohm 1% 0.1W 0603 Resistor (MS5611 SDO/MISO SPI Bus Series Resistor)"
-			(at 54.61 63.5 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3139,7 +3499,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 54.61 63.5 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3150,7 +3510,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0733RL"
-			(at 54.61 63.5 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3177,7 +3537,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 71.12 91.44 0)
+		(at 170.18 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3187,7 +3547,7 @@
 		(dnp no)
 		(uuid "5f4f52d5-5b6c-4f55-afa3-a1b2f2618967")
 		(property "Reference" "#PWR129"
-			(at 71.12 91.44 0)
+			(at 170.18 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3198,7 +3558,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 71.12 95.25 0)
+			(at 170.18 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3208,7 +3568,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 91.44 0)
+			(at 170.18 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3219,7 +3579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 91.44 0)
+			(at 170.18 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3230,7 +3590,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 91.44 0)
+			(at 170.18 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3253,7 +3613,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 96.52 165.1 90)
+		(at 195.58 189.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3263,7 +3623,7 @@
 		(dnp no)
 		(uuid "65fbba82-57cf-4e6e-9998-550682db7719")
 		(property "Reference" "C27"
-			(at 96.774 161.544 90)
+			(at 195.834 185.674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3273,7 +3633,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 96.266 168.656 90)
+			(at 195.326 192.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3283,7 +3643,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 96.52 165.1 0)
+			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3294,7 +3654,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 96.52 165.1 0)
+			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3305,7 +3665,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (LIS3MDL Internal Charge Pump C1 Capacitor)"
-			(at 96.52 165.1 0)
+			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3316,7 +3676,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 96.52 165.1 0)
+			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3327,7 +3687,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
-			(at 96.52 165.1 0)
+			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3354,7 +3714,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 217.17 85.09 0)
+		(at 316.23 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3364,7 +3724,7 @@
 		(dnp no)
 		(uuid "67949293-adc7-4566-8909-a96908e21d6a")
 		(property "Reference" "R29"
-			(at 217.17 81.28 0)
+			(at 316.23 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3374,7 +3734,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 217.17 88.9 0)
+			(at 316.23 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3384,7 +3744,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 217.17 85.09 0)
+			(at 316.23 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3395,7 +3755,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com"
-			(at 217.17 85.09 0)
+			(at 316.23 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3406,7 +3766,7 @@
 			)
 		)
 		(property "Description" "10k 1% 0.1W 0603 Resistor (ISM330DHCX Auxiliary SDx/SCx Ground Strap)"
-			(at 217.17 85.09 0)
+			(at 316.23 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3417,7 +3777,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 217.17 85.09 0)
+			(at 316.23 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3428,7 +3788,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710KL"
-			(at 217.17 85.09 0)
+			(at 316.23 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3455,7 +3815,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 101.6 0)
+		(at 297.18 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3465,7 +3825,7 @@
 		(dnp no)
 		(uuid "6a7d4845-248c-4b4f-b424-4a2ee06fc7f0")
 		(property "Reference" "#PWR135"
-			(at 198.12 101.6 0)
+			(at 297.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +3836,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 105.41 0)
+			(at 297.18 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3486,7 +3846,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 101.6 0)
+			(at 297.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3497,7 +3857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 101.6 0)
+			(at 297.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3508,7 +3868,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 198.12 101.6 0)
+			(at 297.18 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3531,7 +3891,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 19.05 147.32 0)
+		(at 118.11 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3541,7 +3901,7 @@
 		(dnp no)
 		(uuid "7c8c8f11-4549-4c2e-9481-69882eff8d20")
 		(property "Reference" "R24"
-			(at 21.336 143.51 0)
+			(at 120.396 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3551,7 +3911,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 21.336 151.638 0)
+			(at 120.396 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3561,7 +3921,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 19.05 147.32 0)
+			(at 118.11 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3572,7 +3932,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com"
-			(at 19.05 147.32 0)
+			(at 118.11 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3583,7 +3943,7 @@
 			)
 		)
 		(property "Description" "4.7k 1% 0.1W 0603 Resistor (I2C0 SDA Bus Pull-Up to +3V3)"
-			(at 19.05 147.32 0)
+			(at 118.11 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3594,7 +3954,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 19.05 147.32 0)
+			(at 118.11 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,7 +3965,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-074K7L"
-			(at 19.05 147.32 0)
+			(at 118.11 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3632,7 +3992,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 226.06 77.47 0)
+		(at 325.12 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3642,7 +4002,7 @@
 		(dnp no)
 		(uuid "82470583-08f2-434f-80e0-24e137a9caf9")
 		(property "Reference" "C23"
-			(at 226.06 73.66 0)
+			(at 325.12 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3652,7 +4012,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 226.06 81.28 0)
+			(at 325.12 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3662,7 +4022,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 226.06 77.47 0)
+			(at 325.12 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3673,7 +4033,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 226.06 77.47 0)
+			(at 325.12 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,7 +4044,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (ISM330DHCX IMU VDD +3V3 Decoupling)"
-			(at 226.06 77.47 0)
+			(at 325.12 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3695,7 +4055,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 226.06 77.47 0)
+			(at 325.12 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +4066,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
-			(at 226.06 77.47 0)
+			(at 325.12 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,8 +4092,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 189.23 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bed17bd-2c94-4639-8e67-3cbc17e6b7c4")
+		(property "Reference" "#FLG903"
+			(at 189.23 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 189.23 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56e7a3e9-08d0-4c9c-990a-b2ce6517e1d2")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "#FLG903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Sensor_Pressure:MS5611-01BA")
-		(at 71.12 66.04 0)
+		(at 170.18 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3743,7 +4181,7 @@
 		(dnp no)
 		(uuid "9194a42d-0fdd-4e9b-8624-1f0caf473e1c")
 		(property "Reference" "U8"
-			(at 71.12 62.23 0)
+			(at 170.18 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3753,7 +4191,7 @@
 			)
 		)
 		(property "Value" "MS5611-01BA"
-			(at 62.23 76.2 0)
+			(at 161.29 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3763,7 +4201,7 @@
 			)
 		)
 		(property "Footprint" "Package_LGA:LGA-8_3x5mm_P1.25mm"
-			(at 71.12 66.04 0)
+			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3774,7 +4212,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data+Sheet&DocLang=English"
-			(at 71.12 66.04 0)
+			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3785,7 +4223,7 @@
 			)
 		)
 		(property "Description" "TE Connectivity MS5611-01BA03 High-Resolution Barometric Altimeter (10cm res, SPI), LGA-8"
-			(at 71.12 66.04 0)
+			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3796,7 +4234,7 @@
 			)
 		)
 		(property "Manufacturer" "TE Connectivity"
-			(at 71.12 66.04 0)
+			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3807,7 +4245,7 @@
 			)
 		)
 		(property "MPN" "MS561101BA03-50"
-			(at 71.12 66.04 0)
+			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3852,7 +4290,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 71.12 49.53 0)
+		(at 205.74 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3860,9 +4298,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9eddf47d-11f1-4fac-b174-521fbdb2107c")
-		(property "Reference" "#PWR127"
-			(at 71.12 49.53 0)
+		(uuid "a1c45753-c421-44f0-84b8-921e9882fc04")
+		(property "Reference" "#PWR813"
+			(at 205.74 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3873,7 +4311,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 71.12 45.72 0)
+			(at 205.74 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3883,7 +4321,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 49.53 0)
+			(at 205.74 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3894,7 +4332,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 49.53 0)
+			(at 205.74 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3905,7 +4343,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 49.53 0)
+			(at 205.74 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3915,12 +4353,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7992a1ff-4c02-43a7-b9f5-e66f90578caa")
+			(uuid "c8f1d6dd-319d-42f2-b7c4-37d5492322af")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "#PWR127")
+					(reference "#PWR813")
 					(unit 1)
 				)
 			)
@@ -3928,7 +4366,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 27.94 147.32 0)
+		(at 170.18 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3936,29 +4374,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b1d02ec8-7b5e-43d2-9a85-f947c9446408")
-		(property "Reference" "R23"
-			(at 30.48 143.51 0)
+		(uuid "a2ff7f76-735f-450e-ae82-3adaa0d6a1f4")
+		(property "Reference" "R50"
+			(at 172.72 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 30.226 151.638 0)
+		(property "Value" "10"
+			(at 172.72 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 27.94 147.32 0)
+			(at 170.18 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +4409,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com"
-			(at 27.94 147.32 0)
+			(at 170.18 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3979,8 +4419,8 @@
 				)
 			)
 		)
-		(property "Description" "4.7k 1% 0.1W 0603 Resistor (I2C0 SCL Bus Pull-Up to +3V3)"
-			(at 27.94 147.32 0)
+		(property "Description" "10R 1% 0603 MS5611 VDD filter resistor (with C72: ~16 kHz RC, keeps TPS63031 2.5 MHz ripple off the baro)"
+			(at 170.18 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3991,7 +4431,108 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 27.94 147.32 0)
+			(at 170.18 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710RL"
+			(at 170.18 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "152b49f0-3d80-4400-ba4a-6a0162ac8316")
+		)
+		(pin "2"
+			(uuid "80b97538-2eda-4c68-8ee3-a1c4c6b156d9")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1d02ec8-7b5e-43d2-9a85-f947c9446408")
+		(property "Reference" "R23"
+			(at 129.54 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 129.286 175.768 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 127 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com"
+			(at 127 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7k 1% 0.1W 0603 Resistor (I2C0 SCL Bus Pull-Up to +3V3)"
+			(at 127 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 127 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4002,7 +4543,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-074K7L"
-			(at 27.94 147.32 0)
+			(at 127 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4029,7 +4570,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 85.09 67.31 0)
+		(at 184.15 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4039,7 +4580,7 @@
 		(dnp no)
 		(uuid "cc0669c2-6e95-4b7e-bc23-e1e21b9e9077")
 		(property "Reference" "C22"
-			(at 85.09 63.5 0)
+			(at 184.15 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4049,7 +4590,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 85.09 71.12 0)
+			(at 184.15 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4059,7 +4600,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 85.09 67.31 0)
+			(at 184.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4070,7 +4611,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 85.09 67.31 0)
+			(at 184.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4081,7 +4622,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (MS5611-01BA03 Baro +3V3 Decoupling)"
-			(at 85.09 67.31 0)
+			(at 184.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4092,7 +4633,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 85.09 67.31 0)
+			(at 184.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +4644,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
-			(at 85.09 67.31 0)
+			(at 184.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4130,7 +4671,7 @@
 	)
 	(symbol
 		(lib_id "Sensor_Motion:ISM330DHCX")
-		(at 198.12 76.2 0)
+		(at 297.18 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4140,7 +4681,7 @@
 		(dnp no)
 		(uuid "ce8fd600-0ad6-4bb7-b5de-b6ce8c435426")
 		(property "Reference" "U9"
-			(at 198.12 72.39 0)
+			(at 296.926 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4150,7 +4691,7 @@
 			)
 		)
 		(property "Value" "ISM330DHCX"
-			(at 184.912 93.726 0)
+			(at 283.972 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4160,7 +4701,7 @@
 			)
 		)
 		(property "Footprint" "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
-			(at 198.12 76.2 0)
+			(at 297.18 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4171,7 +4712,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/ism330dhcx.pdf"
-			(at 198.12 76.2 0)
+			(at 297.18 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4182,7 +4723,7 @@
 			)
 		)
 		(property "Description" "ST ISM330DHCXTR 6-Axis Industrial IMU (3D Accel + 3D Gyro, MLC, SPI), LGA-14"
-			(at 198.12 76.2 0)
+			(at 297.18 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4193,7 +4734,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at 198.12 76.2 0)
+			(at 297.18 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,7 +4745,7 @@
 			)
 		)
 		(property "MPN" "ISM330DHCXTR"
-			(at 198.12 76.2 0)
+			(at 297.18 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4267,7 +4808,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 76.2 134.62 0)
+		(at 175.26 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4277,7 +4818,7 @@
 		(dnp no)
 		(uuid "eefd7549-8b56-43c5-87f5-414b21a5e73e")
 		(property "Reference" "#PWR517"
-			(at 76.2 134.62 0)
+			(at 175.26 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,7 +4829,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 76.2 130.81 0)
+			(at 175.26 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4298,7 +4839,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 134.62 0)
+			(at 175.26 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4309,7 +4850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 134.62 0)
+			(at 175.26 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4320,7 +4861,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 134.62 0)
+			(at 175.26 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4343,7 +4884,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 106.68 143.51 0)
+		(at 205.74 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4353,7 +4894,7 @@
 		(dnp no)
 		(uuid "f2412bb3-b0c4-4ec5-b31a-c36673003bcb")
 		(property "Reference" "C26"
-			(at 106.68 139.7 0)
+			(at 205.74 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4363,7 +4904,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 106.68 147.32 0)
+			(at 205.74 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4373,7 +4914,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 106.68 143.51 0)
+			(at 205.74 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4384,7 +4925,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 106.68 143.51 0)
+			(at 205.74 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4395,7 +4936,7 @@
 			)
 		)
 		(property "Description" "1uF 10V X7R 0603 MLCC Capacitor (LIS3MDL Magnetometer VDD Bulk Capacitor)"
-			(at 106.68 143.51 0)
+			(at 205.74 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4406,7 +4947,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 106.68 143.51 0)
+			(at 205.74 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4417,7 +4958,7 @@
 			)
 		)
 		(property "MPN" "GRM188R61E105KA12D"
-			(at 106.68 143.51 0)
+			(at 205.74 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4444,7 +4985,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 19.05 140.97 0)
+		(at 118.11 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4454,7 +4995,7 @@
 		(dnp no)
 		(uuid "f3f63c39-97bf-429f-a379-55e412776ebe")
 		(property "Reference" "#PWR150"
-			(at 19.05 140.97 0)
+			(at 118.11 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4465,7 +5006,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 19.05 137.16 0)
+			(at 118.11 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4475,7 +5016,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 19.05 140.97 0)
+			(at 118.11 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4486,7 +5027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 140.97 0)
+			(at 118.11 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +5038,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 19.05 140.97 0)
+			(at 118.11 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4513,6 +5054,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
 					(reference "#PWR150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 194.31 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5fc9fc0-7191-4cac-8ebf-0f04865b495c")
+		(property "Reference" "C72"
+			(at 196.85 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 196.85 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF 25V X5R 0603 MLCC: MS5611 VDD filter bulk capacitor (with R50)"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61E105KA12D"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "662e7de4-6cea-4065-90b4-4cda2ead5f08")
+		)
+		(pin "2"
+			(uuid "d91601e0-050b-484e-82fc-0899fd118ae4")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "C72")
 					(unit 1)
 				)
 			)
