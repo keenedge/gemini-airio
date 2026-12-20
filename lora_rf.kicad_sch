@@ -952,34 +952,36 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Oscillator:KT2520K-T"
+		(symbol "Oscillator:TG2520SMN-xx.xxxxxxMhz-xxxxNM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Y"
-				(at -4.064 6.096 0)
+				(at -5.08 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "KT2520K-T"
-				(at 4.318 6.096 0)
+			(property "Value" "TG2520SMN-xx.xxxxxxMhz-xxxxNM"
+				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm"
-				(at -2.54 -2.54 0)
+			(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_TG2520SMN-xxx-xxxxxx-4Pin_2.5x2.0mm"
+				(at 11.43 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -989,7 +991,18 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://global.kyocera.com/prdct/electro/product/pdf/kt2520_e.pdf"
+			(property "Datasheet" "https://support.epson.biz/td/api/doc_check.php?dl=app_TG2520SMN&lang=en"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Crystal Oscillator Low Profile / High Stability TCXO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1000,7 +1013,7 @@
 					)
 				)
 			)
-			(property "Description" "10-60MHz Temperature Compensated Crystal Oscillator, Kyocera 2520"
+			(property "ki_keywords" "Crystal Clock Oscillator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1011,7 +1024,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "tcxo"
+			(property "ki_fp_filters" "Oscillator*SMD*SeikoEpson*TG2520*2.5x2.0mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1022,18 +1035,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Oscillator*SMD*Kyocera*2.5x2.0mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "KT2520K-T_0_1"
+			(symbol "TG2520SMN-xx.xxxxxxMhz-xxxxNM_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -1047,8 +1049,8 @@
 				)
 				(polyline
 					(pts
-						(xy -4.572 -0.508) (xy -3.81 -0.508) (xy -3.81 0.762) (xy -3.048 0.762) (xy -3.048 -0.508) (xy -2.286 -0.508)
-						(xy -2.286 0.762) (xy -1.524 0.762) (xy -1.524 -0.508)
+						(xy -1.905 -0.635) (xy -1.27 -0.635) (xy -1.27 0.635) (xy -0.635 0.635) (xy -0.635 -0.635) (xy 0 -0.635)
+						(xy 0 0.635) (xy 0.635 0.635) (xy 0.635 -0.635)
 					)
 					(stroke
 						(width 0)
@@ -1059,11 +1061,12 @@
 					)
 				)
 			)
-			(symbol "KT2520K-T_1_1"
-				(pin power_in line
-					(at 0 -7.62 90)
+			(symbol "TG2520SMN-xx.xxxxxxMhz-xxxxNM_1_1"
+				(pin no_connect line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "GND"
+					(hide yes)
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1078,29 +1081,9 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
+				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -1108,7 +1091,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1126,26 +1109,7 @@
 							)
 						)
 					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1156,14 +1120,14 @@
 				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
-					(name "VCC"
+					(name "Vcc"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "6"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2556,7 +2520,7 @@
 	)
 	(text "SX1262 +22dBm + 32MHz TCXO + 0900FM15K0039 IPD + BGS12WN6 RF SWITCH"
 		(exclude_from_sim no)
-		(at 107.95 78.74 0)
+		(at 106.172 53.34 0)
 		(effects
 			(font
 				(size 2 2)
@@ -2609,10 +2573,22 @@
 		(uuid "72cac7b1-ea78-478b-af32-aec1c0d1e319")
 	)
 	(junction
+		(at 207.01 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77dcec29-9a3a-4c07-9a58-2f22de0e92e4")
+	)
+	(junction
 		(at 259.08 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7890a8ef-9f6a-4a34-b0fc-1eb2b0b10b45")
+	)
+	(junction
+		(at 185.42 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "796182f0-c270-4fd8-8bdd-4a93d8c1094a")
 	)
 	(junction
 		(at 259.08 157.48)
@@ -2621,7 +2597,7 @@
 		(uuid "9685e84b-3e6a-4b2d-8307-e869eb0ce2ee")
 	)
 	(junction
-		(at 298.45 106.68)
+		(at 207.01 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8722485-8715-4ea3-8749-91d7e3afda9c")
@@ -2637,6 +2613,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb78ddba-f1bd-4135-8ef4-90091b2ad434")
+	)
+	(junction
+		(at 207.01 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c25c8277-fb3a-4088-9c5d-40dc6ce3c8ac")
 	)
 	(junction
 		(at 219.71 138.43)
@@ -2657,16 +2639,18 @@
 		(uuid "ec15a861-f30a-44f1-855b-bff5bb2c55a7")
 	)
 	(no_connect
-		(at 130.81 152.4)
-		(uuid "9f1af0b2-8c1f-4296-a111-ddcaf987ef14")
-	)
-	(no_connect
-		(at 130.81 157.48)
-		(uuid "b50d2e81-63c7-4b8a-8702-e153808140d7")
-	)
-	(no_connect
 		(at 186.69 157.48)
 		(uuid "c30d1866-a472-41ef-8278-8d6dbe6466ce")
+	)
+	(wire
+		(pts
+			(xy 185.42 111.76) (xy 185.42 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0539554e-026a-4f76-8103-f307b48d78c5")
 	)
 	(wire
 		(pts
@@ -2720,7 +2704,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 106.68) (xy 349.25 149.86)
+			(xy 242.57 80.01) (xy 242.57 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2740,6 +2724,16 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 170.18) (xy 356.87 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b82a272-bc7f-4583-ad3d-334bf95c91e9")
+	)
+	(wire
+		(pts
 			(xy 207.01 142.24) (xy 207.01 138.43)
 		)
 		(stroke
@@ -2747,6 +2741,16 @@
 			(type default)
 		)
 		(uuid "25e7c23d-43b6-40a8-9991-584e6ea4c923")
+	)
+	(wire
+		(pts
+			(xy 166.37 101.6) (xy 171.45 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca95da4-bf81-4133-b182-7e0edd8852ba")
 	)
 	(wire
 		(pts
@@ -2760,6 +2764,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 172.72) (xy 356.87 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30fc2476-6612-4abf-9fe5-505e6fe4086c")
+	)
+	(wire
+		(pts
 			(xy 143.51 154.94) (xy 144.78 154.94)
 		)
 		(stroke
@@ -2767,6 +2781,16 @@
 			(type default)
 		)
 		(uuid "310a6a31-f25c-46b0-a92b-a706b9869ced")
+	)
+	(wire
+		(pts
+			(xy 179.07 101.6) (xy 194.31 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "318ded97-5b42-411e-81a3-9857c9bd870a")
 	)
 	(wire
 		(pts
@@ -2790,7 +2814,17 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 119.38) (xy 285.75 119.38)
+			(xy 185.42 101.6) (xy 185.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3adc9c7b-969e-40eb-89cb-f84151e0ddad")
+	)
+	(wire
+		(pts
+			(xy 191.77 96.52) (xy 194.31 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2810,7 +2844,17 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 102.87) (xy 271.78 102.87)
+			(xy 207.01 116.84) (xy 207.01 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43694b00-38cf-40de-a1c6-1632445c9ea5")
+	)
+	(wire
+		(pts
+			(xy 179.07 80.01) (xy 191.77 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2840,26 +2884,6 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 121.92) (xy 323.85 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bafe200-bec5-4a26-a440-6cb18a42f57d")
-	)
-	(wire
-		(pts
-			(xy 166.37 124.46) (xy 285.75 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e6e126e-4aae-461c-8881-99ff0826f6cb")
-	)
-	(wire
-		(pts
 			(xy 246.38 167.64) (xy 259.08 167.64)
 		)
 		(stroke
@@ -2870,7 +2894,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 170.18) (xy 166.37 124.46)
+			(xy 166.37 170.18) (xy 166.37 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2880,7 +2904,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 105.41) (xy 298.45 106.68)
+			(xy 207.01 76.2) (xy 207.01 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2900,23 +2924,13 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 170.18) (xy 323.85 170.18)
+			(xy 308.61 170.18) (xy 325.12 170.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "59eecfe7-0316-43d4-b46d-9ab401fff0a9")
-	)
-	(wire
-		(pts
-			(xy 336.55 116.84) (xy 336.55 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bd85e90-28e5-425b-8032-1557864a46fe")
 	)
 	(wire
 		(pts
@@ -2930,7 +2944,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 172.72) (xy 154.94 172.72)
+			(xy 152.4 172.72) (xy 186.69 172.72)
 		)
 		(stroke
 			(width 0)
@@ -2940,7 +2954,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 106.68) (xy 298.45 106.68)
+			(xy 242.57 80.01) (xy 207.01 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2990,6 +3004,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 116.84) (xy 207.01 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68ef69c8-9937-45e6-83cb-4f51f8a6a230")
+	)
+	(wire
+		(pts
 			(xy 217.17 154.94) (xy 227.33 154.94)
 		)
 		(stroke
@@ -3010,6 +3034,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 119.38) (xy 207.01 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d989b5b-4381-41e4-a26f-78972105a5ea")
+	)
+	(wire
+		(pts
 			(xy 219.71 146.05) (xy 229.87 146.05)
 		)
 		(stroke
@@ -3020,7 +3054,7 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 172.72) (xy 336.55 172.72)
+			(xy 308.61 172.72) (xy 340.36 172.72)
 		)
 		(stroke
 			(width 0)
@@ -3037,16 +3071,6 @@
 			(type default)
 		)
 		(uuid "7b4102ec-2b80-47b2-b149-1d82fb93a259")
-	)
-	(wire
-		(pts
-			(xy 152.4 168.91) (xy 152.4 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d5c62c8-624a-445a-844f-7286688a91d4")
 	)
 	(wire
 		(pts
@@ -3070,13 +3094,13 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 172.72) (xy 186.69 172.72)
+			(xy 242.57 99.06) (xy 242.57 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "83562630-5bc7-4dac-a67e-d0e63a3a90f6")
+		(uuid "8441aade-f78b-4b63-9ab3-35ff1f2729c3")
 	)
 	(wire
 		(pts
@@ -3110,6 +3134,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 168.91) (xy 152.4 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bdcd736-8eea-411f-8f1b-6ff882f917ae")
+	)
+	(wire
+		(pts
 			(xy 259.08 138.43) (xy 259.08 146.05)
 		)
 		(stroke
@@ -3117,16 +3151,6 @@
 			(type default)
 		)
 		(uuid "9c432848-d573-42eb-a480-e183bb42da0c")
-	)
-	(wire
-		(pts
-			(xy 336.55 172.72) (xy 336.55 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e476b00-d529-4921-a4f6-db29df721bd8")
 	)
 	(wire
 		(pts
@@ -3140,7 +3164,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 102.87) (xy 284.48 119.38)
+			(xy 191.77 80.01) (xy 191.77 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3157,26 +3181,6 @@
 			(type default)
 		)
 		(uuid "a546a4f2-d955-4018-9cc9-a051a26b490d")
-	)
-	(wire
-		(pts
-			(xy 349.25 157.48) (xy 349.25 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a61050e5-3438-4068-9369-943c6cd2fce4")
-	)
-	(wire
-		(pts
-			(xy 323.85 121.92) (xy 323.85 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9f6799f-d1b5-45ed-b154-bf594654b849")
 	)
 	(wire
 		(pts
@@ -3197,6 +3201,16 @@
 			(type default)
 		)
 		(uuid "adeb01cb-10f9-4a14-8329-7ced8a4074a8")
+	)
+	(wire
+		(pts
+			(xy 185.42 119.38) (xy 207.01 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afc1057e-94a5-4d28-a840-d84f8df2caa4")
 	)
 	(wire
 		(pts
@@ -3240,26 +3254,6 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 102.87) (xy 279.4 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c07dc2b1-bebc-4915-82de-2cf55585eb40")
-	)
-	(wire
-		(pts
-			(xy 298.45 106.68) (xy 298.45 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c452a13c-8d31-480c-a992-d241cf051794")
-	)
-	(wire
-		(pts
 			(xy 196.85 137.16) (xy 196.85 138.43)
 		)
 		(stroke
@@ -3267,16 +3261,6 @@
 			(type default)
 		)
 		(uuid "c8888cbf-0ce7-4397-b369-4e3004976675")
-	)
-	(wire
-		(pts
-			(xy 323.85 170.18) (xy 323.85 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce293a1a-eb49-4fd6-9f52-3da55e45456f")
 	)
 	(wire
 		(pts
@@ -3310,7 +3294,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 107.95) (xy 265.43 110.49)
+			(xy 173.99 85.09) (xy 173.99 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3320,7 +3304,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 148.59) (xy 298.45 134.62)
+			(xy 207.01 125.73) (xy 207.01 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3337,16 +3321,6 @@
 			(type default)
 		)
 		(uuid "f22c5d29-2743-4e20-bf54-8c18fea8e9c2")
-	)
-	(wire
-		(pts
-			(xy 311.15 116.84) (xy 336.55 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3d0a15d-bea3-4bb1-97fc-e0c4058db40c")
 	)
 	(wire
 		(pts
@@ -3408,15 +3382,45 @@
 		)
 		(uuid "ffff9057-d27b-4838-a0c4-92d57334feac")
 	)
-	(label "U12_VR_PA"
-		(at 219.71 162.56 0)
+	(label "SW_RX"
+		(at 219.71 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "49ef26f7-9002-457f-b1da-bb4bb9ad5cc5")
+		(uuid "330ef8b8-99dd-43b9-a9ab-8f80cb181d12")
+	)
+	(label "SW_RX"
+		(at 356.87 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "42277adc-c135-4581-87bc-911e445e7709")
+	)
+	(label "SW_TX"
+		(at 356.87 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9eb0f0d8-055a-48da-8e86-1c29be0729bf")
+	)
+	(label "SW_TX"
+		(at 219.71 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a157361c-71c4-4dff-84b3-aa085d02bbde")
 	)
 	(hierarchical_label "LORA_MISO"
 		(shape bidirectional)
@@ -3461,6 +3465,17 @@
 			(justify right)
 		)
 		(uuid "6fe7ffbd-14a9-4522-b822-a0825a142a39")
+	)
+	(hierarchical_label "RF_SW_PWR"
+		(shape input)
+		(at 207.01 76.2 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9f47cb41-1965-439c-b89f-5de2b47b9c28")
 	)
 	(hierarchical_label "LORA_SCK"
 		(shape bidirectional)
@@ -3559,6 +3574,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 242.57 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H4R7BA01D"
+			(at 242.57 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "89d31106-1393-4091-ab65-60b2fd9ed5a5")
 		)
@@ -3638,6 +3675,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Johanson Technology"
+			(at 298.45 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0900FM15K0039001E"
+			(at 298.45 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ad05bde2-c1ab-4c92-b599-0788aa1deeaf")
 		)
@@ -3679,7 +3738,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 265.43 102.87 0)
+		(at 173.99 80.01 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3690,7 +3749,7 @@
 		(dnp no)
 		(uuid "13b95607-d922-432b-a6e5-58c878548351")
 		(property "Reference" "J8"
-			(at 265.43 99.06 0)
+			(at 173.99 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3700,7 +3759,7 @@
 			)
 		)
 		(property "Value" "U.FL_FLARM"
-			(at 265.43 106.68 0)
+			(at 173.99 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3710,7 +3769,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 265.43 102.87 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3721,7 +3780,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.hirose.com/product/series/U.FL"
-			(at 265.43 102.87 0)
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,7 +3791,29 @@
 			)
 		)
 		(property "Description" "Hirose U.FL-R-SMT-1 50 Ohm Micro Coaxial Receptacle (868/915MHz FLARM Antenna, Top Edge)"
-			(at 265.43 102.87 0)
+			(at 173.99 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hirose Electric"
+			(at 173.99 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "U.FL-R-SMT-1(10)"
+			(at 173.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3821,6 +3902,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 233.68 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LQW15AN47NJ00D"
+			(at 233.68 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8901345f-026d-4692-b697-734a72961218")
 		)
@@ -3831,6 +3934,109 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
 					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 175.26 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2329e9e4-f56c-4016-badf-f44b5e7cd271")
+		(property "Reference" "R35"
+			(at 177.292 98.806 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 176.784 104.394 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100R 0402 RF-isolation filter resistor on SX1262 DIO2 -> BGS12WN6 CTRL"
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07100RL"
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42335d6d-af59-4e28-8dcb-a360190ee31c")
+		)
+		(pin "2"
+			(uuid "01a1d5e8-5850-4495-a77a-1adcf8b5d699")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -3914,7 +4120,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 349.25 153.67 0)
+		(at 242.57 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3924,7 +4130,7 @@
 		(dnp no)
 		(uuid "317b70e9-4bf9-4884-8090-238760cf35dd")
 		(property "Reference" "C41"
-			(at 349.25 149.86 0)
+			(at 242.57 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3934,7 +4140,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 349.25 157.48 0)
+			(at 242.57 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3944,7 +4150,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 349.25 153.67 0)
+			(at 242.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3955,7 +4161,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 349.25 153.67 0)
+			(at 242.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3966,7 +4172,29 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0402 MLCC Capacitor (BGS12WN6E6327 RF Switch +3V3 Decoupling)"
-			(at 349.25 153.67 0)
+			(at 242.57 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 242.57 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 242.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4055,6 +4283,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 144.78 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 144.78 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c11a277-9e8d-4cc3-8fe3-613b5a2371e6")
 		)
@@ -4072,7 +4322,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 265.43 110.49 0)
+		(at 173.99 87.63 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4083,7 +4333,7 @@
 		(dnp no)
 		(uuid "4544a94d-1993-4abb-ba26-c5e35f530f6c")
 		(property "Reference" "#PWR188"
-			(at 265.43 110.49 0)
+			(at 173.99 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +4344,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 265.43 114.3 0)
+			(at 173.99 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4104,7 +4354,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 110.49 0)
+			(at 173.99 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4115,7 +4365,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 110.49 0)
+			(at 173.99 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4126,7 +4376,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 110.49 0)
+			(at 173.99 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4149,7 +4399,7 @@
 	)
 	(symbol
 		(lib_id "RF_Switch:BGS12WN6E6327")
-		(at 298.45 121.92 0)
+		(at 207.01 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4159,7 +4409,7 @@
 		(dnp no)
 		(uuid "472bc878-2dd7-47a0-a8f7-ae89aabe9425")
 		(property "Reference" "U13"
-			(at 302.006 110.49 0)
+			(at 210.566 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4169,7 +4419,7 @@
 			)
 		)
 		(property "Value" "BGS12WN6E6327"
-			(at 307.594 133.858 0)
+			(at 216.154 110.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4179,7 +4429,7 @@
 			)
 		)
 		(property "Footprint" "Package_LGA:Infineon_PG-TSNP-6-10_0.7x1.1mm_0.7x1.1mm_P0.4mm"
-			(at 298.45 121.92 0)
+			(at 207.01 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4190,7 +4440,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BGS12WN6-DataSheet-v02_05-EN.pdf?fileId=5546d4626b2d8e69016b89d2b3334727"
-			(at 298.45 121.92 0)
+			(at 207.01 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,7 +4451,29 @@
 			)
 		)
 		(property "Description" "Infineon BGS12WN6E6327 SPDT RF Antenna Switch (TX/RX, DIO2-controlled), PG-TSNP-6-10"
-			(at 298.45 121.92 0)
+			(at 207.01 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
+			(at 207.01 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BGS12WN6E6327"
+			(at 207.01 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4239,6 +4511,115 @@
 		)
 	)
 	(symbol
+		(lib_id "Oscillator:TG2520SMN-xx.xxxxxxMhz-xxxxNM")
+		(at 135.89 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47c54303-ce51-49ce-ac53-8c6cd7ae6817")
+		(property "Reference" "Y2"
+			(at 127.762 148.844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "32MHz_TCXO"
+			(at 123.19 163.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_TG2520SMN-xxx-xxxxxx-4Pin_2.5x2.0mm"
+			(at 135.89 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Epson_TG2520SMN.pdf"
+			(at 135.89 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Epson TG2520SMN 32.000MHz 1.8V clipped-sine TCXO, +/-0.5ppm -40 to +85C, 2.5x2.0mm 4-pad; powered from SX1262 DIO3 (set 1.8V), output via R26/C36 to XTA"
+			(at 135.89 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Seiko Epson"
+			(at 135.89 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TG2520SMN 32.0000M-ECGNNM0"
+			(at 135.89 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e8d6725-15be-4503-b9e1-9ec484de98a0")
+		)
+		(pin "2"
+			(uuid "6e2bc459-26a6-46fa-aa7d-d3d2b9a174f3")
+		)
+		(pin "3"
+			(uuid "c60b8cbc-5ea3-484a-93bb-a636d19021f0")
+		)
+		(pin "4"
+			(uuid "a8006aef-c602-4fb4-b956-095a1b2211cf")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
+					(reference "Y2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RF:SX1262IMLTRT")
 		(at 201.93 170.18 0)
 		(unit 1)
@@ -4250,7 +4631,7 @@
 		(dnp no)
 		(uuid "4fb8caf1-b1a7-49b2-a394-3d125f4bb7c6")
 		(property "Reference" "U12"
-			(at 201.93 166.37 0)
+			(at 202.438 177.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4260,7 +4641,7 @@
 			)
 		)
 		(property "Value" "SX1262IMLTRT"
-			(at 200.406 177.038 0)
+			(at 202.438 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4292,6 +4673,28 @@
 			)
 		)
 		(property "Description" "Semtech SX1262IMLTRT Sub-GHz LoRa/FLARM/FANET Transceiver, +22dBm, QFN-24"
+			(at 201.93 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 201.93 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SX1262IMLTRT"
 			(at 201.93 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -4450,6 +4853,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 242.57 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71E473KA88D"
+			(at 242.57 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91aaf2f7-19f0-4599-9d9c-596602a3c1c1")
 		)
@@ -4519,6 +4944,28 @@
 			)
 		)
 		(property "Description" "10pF 50V C0G/NP0 0402 MLCC Capacitor (TCXO Y2 Output to SX1262 XTA AC Coupling)"
+			(at 148.59 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 148.59 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H100JA01D"
 			(at 148.59 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -4608,6 +5055,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 233.68 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A106KE69D"
+			(at 233.68 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ba1c4187-c423-4ed1-bae7-5454049a0488")
 		)
@@ -4625,7 +5094,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 298.45 148.59 0)
+		(at 207.01 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4635,7 +5104,7 @@
 		(dnp no)
 		(uuid "662c1fd7-d6a5-49ff-82f9-65b7e030a684")
 		(property "Reference" "#PWR185"
-			(at 298.45 148.59 0)
+			(at 207.01 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4646,7 +5115,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 298.45 152.4 0)
+			(at 207.01 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4656,7 +5125,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 298.45 148.59 0)
+			(at 207.01 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,7 +5136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 298.45 148.59 0)
+			(at 207.01 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4678,7 +5147,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 298.45 148.59 0)
+			(at 207.01 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4753,6 +5222,28 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (SX1262 LoRa VBAT +3V3 Decoupling)"
+			(at 233.68 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 233.68 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C104KA01D"
 			(at 233.68 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -4994,6 +5485,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TDK"
+			(at 223.52 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "VLS252012HBU-150M"
+			(at 223.52 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "00d5edda-d75e-4063-8d87-c69845298e0c")
 		)
@@ -5086,6 +5599,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 185.42 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f15bcc8-f912-4987-a7c2-2abd628fbe08")
+		(property "Reference" "C66"
+			(at 187.45 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nF"
+			(at 187.45 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1nF 0402 X7R RF-bypass capacitor on BGS12WN6 CTRL per SX1262 Fig. 14-2"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71H102KA01D"
+			(at 185.42 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d144f72-519e-4ab0-8548-d2b2ad107193")
+		)
+		(pin "2"
+			(uuid "c02c35da-bffa-43de-803a-4eec6c844447")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
+					(reference "C66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 158.75 154.94 90)
 		(unit 1)
@@ -5139,6 +5755,28 @@
 			)
 		)
 		(property "Description" "220 Ohm 1% 0.1W 0603 Resistor (TCXO Y2 Output Series Damping to SX1262 XTA)"
+			(at 158.75 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 158.75 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07220RL"
 			(at 158.75 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5241,329 +5879,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 298.45 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bf29ce5b-2a4e-42e9-ae19-6cec8dbc462d")
-		(property "Reference" "#PWR186"
-			(at 298.45 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 298.45 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 298.45 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 298.45 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47b5685b-9c89-4e4a-9756-bee3cfa52a12")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
-					(reference "#PWR186")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 275.59 102.87 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c185271e-38fd-44bc-bb4b-b23f9402789c")
-		(property "Reference" "C42"
-			(at 275.59 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100pF"
-			(at 275.59 99.06 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 275.59 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 275.59 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100pF 50V C0G/NP0 0402 MLCC Capacitor (FLARM U.FL J8 Antenna Port DC Block)"
-			(at 275.59 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b690033-d1a0-42cc-bd75-cf4e37926d08")
-		)
-		(pin "2"
-			(uuid "46b03312-7385-42f9-b1ec-8d6507da8d52")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 349.25 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c37baefd-d453-49e8-b05d-4970019e6232")
-		(property "Reference" "#PWR187"
-			(at 349.25 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 349.25 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 349.25 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 349.25 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 349.25 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cdc0c6a-f7e3-4d0c-8654-bd6264b7f1d4")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
-					(reference "#PWR187")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Oscillator:KT2520K-T")
-		(at 135.89 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c91304e9-6156-4672-94b5-0164ac2a4d6f")
-		(property "Reference" "Y2"
-			(at 138.938 146.304 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "32MHz_TCXO"
-			(at 126.746 147.574 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm"
-			(at 135.89 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://global.kyocera.com/prdct/electro/product/pdf/kt2520_e.pdf"
-			(at 135.89 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Kyocera KT2520K / Epson TG2520 32.000MHz 1.8V TCXO (SX1262 FLARM Reference), SMD 2520"
-			(at 135.89 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "731ef58a-1412-4135-8fe9-6a7990ec1fdc")
-		)
-		(pin "2"
-			(uuid "6fe8afb6-a5ab-4014-a00c-bcfd35a55013")
-		)
-		(pin "3"
-			(uuid "5c1c0550-4b89-45b3-a9f3-ae666cf1c9a1")
-		)
-		(pin "4"
-			(uuid "0564fd6e-258a-4603-b5b4-052a338166b5")
-		)
-		(pin "5"
-			(uuid "51b80ef5-46d5-497d-89b8-04021c353cfa")
-		)
-		(pin "6"
-			(uuid "87982dea-bef4-42b3-922f-0f8c743bece8")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
-					(reference "Y2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 242.57 157.48 90)
 		(unit 1)
@@ -5627,6 +5942,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 242.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71C474KA88D"
+			(at 242.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0e8f61f9-c99c-48a3-a941-1066cc85c100")
 		)
@@ -5637,85 +5974,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
 					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 158.75 172.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9cd36d4-6796-42d2-85f8-7c935b7548b1")
-		(property "Reference" "R28"
-			(at 158.75 170.434 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10"
-			(at 158.75 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 158.75 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 158.75 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 Ohm 1% 0.1W 0603 Resistor (SX1262 DIO3 1.8V TCXO Supply RC Filter Resistor)"
-			(at 158.75 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7934aa2-059a-44ee-b595-6b2f3cb90ec3")
-		)
-		(pin "2"
-			(uuid "248f2d9a-7714-44a4-9d9d-d406c3f67b5b")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -5799,7 +6057,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 323.85 153.67 180)
+		(at 328.93 170.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5809,7 +6067,7 @@
 		(dnp no)
 		(uuid "fac25bdf-5952-4002-ac41-1a5b41feba46")
 		(property "Reference" "C39"
-			(at 320.04 153.67 0)
+			(at 325.882 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5819,7 +6077,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 327.66 153.67 0)
+			(at 328.676 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5829,7 +6087,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 323.85 153.67 0)
+			(at 328.93 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +6098,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 323.85 153.67 0)
+			(at 328.93 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +6109,29 @@
 			)
 		)
 		(property "Description" "100pF 50V C0G/NP0 0402 MLCC Capacitor (LoRa TX Path DC Block between FL1 & U13)"
-			(at 323.85 153.67 0)
+			(at 328.93 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 328.93 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H101JA01D"
+			(at 328.93 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5877,8 +6157,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 242.57 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd63ada1-8ab0-4384-8a02-67bafd80bdf2")
+		(property "Reference" "#FLG177"
+			(at 242.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 242.57 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 242.57 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d0c2f1a-27c9-498a-a375-5621cd128c45")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f415c31a-7385-4c58-885e-f4651cadd8ff"
+					(reference "#FLG177")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 336.55 153.67 0)
+		(at 344.17 172.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5888,7 +6244,7 @@
 		(dnp no)
 		(uuid "ff0f00ac-e33c-42cd-9ca9-ea70d04465ca")
 		(property "Reference" "C40"
-			(at 340.36 153.67 0)
+			(at 347.218 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5898,7 +6254,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 332.74 153.67 90)
+			(at 344.17 176.022 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5908,7 +6264,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 336.55 153.67 0)
+			(at 344.17 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5919,7 +6275,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 336.55 153.67 0)
+			(at 344.17 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5930,7 +6286,29 @@
 			)
 		)
 		(property "Description" "100pF 50V C0G/NP0 0402 MLCC Capacitor (LoRa RX Path DC Block between FL1 & U13)"
-			(at 336.55 153.67 0)
+			(at 344.17 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 344.17 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1555C1H101JA01D"
+			(at 344.17 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
