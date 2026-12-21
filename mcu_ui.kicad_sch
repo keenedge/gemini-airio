@@ -11027,7 +11027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Horizontal"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11038,7 +11038,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://suddendocs.samtec.com/prints/ftsh-1xx-xx-xxx-dv-xx-mkt.pdf"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/GRPB052MWCN-RC/1786482"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11049,7 +11049,7 @@
 				)
 			)
 		)
-		(property "Description" "Samtec FTSH-105 2x05 1.27mm Pitch ARM Cortex SWD Debug Header, Vertical SMD"
+		(property "Description" "Sullins GRPB052MWCN-RC 2x05 1.27mm right-angle through-hole ARM Cortex SWD debug header, F.Cu, pins point at the bottom edge (tips stay inside the board)"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11060,7 +11060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samtec"
+		(property "Manufacturer" "Sullins Connector Solutions"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11071,7 +11071,7 @@
 				)
 			)
 		)
-		(property "MPN" "FTSH-105-01-L-DV-K"
+		(property "MPN" "GRPB052MWCN-RC"
 			(at 191.77 173.99 0)
 			(hide yes)
 			(show_name no)

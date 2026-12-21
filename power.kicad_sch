@@ -8412,7 +8412,7 @@
 				)
 			)
 		)
-		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, right solar panel, B.Cu, opening faces the bottom edge"
+		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, right solar panel, B.Cu, opening faces the board centre (away from the bottom edge)"
 			(at 96.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9125,7 +9125,7 @@
 				)
 			)
 		)
-		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, left solar panel, B.Cu, opening faces the top edge"
+		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, left solar panel, B.Cu, opening faces the board centre (away from the top edge)"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13110,7 +13110,7 @@
 				)
 			)
 		)
-		(property "Description" "JST S3B-PH-K-S 3-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery: 1 = BAT+ (via Q5), 2 = GND, 3 = pack 10k NTC to GND (leave open on 2-wire packs and fit RT1)"
+		(property "Description" "JST S3B-PH-K-S 3-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery along the long board edge (+X): 1 = BAT+ (via Q5), 2 = GND, 3 = pack 10k NTC to GND (leave open on 2-wire packs and fit RT1)"
 			(at 330.2 162.56 0)
 			(hide yes)
 			(show_name no)
