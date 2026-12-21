@@ -8390,7 +8390,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 96.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8401,7 +8401,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/datasheets/Prototyping/PH-connector.pdf"
+		(property "Datasheet" "datasheets/JST_PH.pdf"
 			(at 96.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8412,7 +8412,7 @@
 				)
 			)
 		)
-		(property "Description" "JST B2B-PH-K-S 2-Pin 2.0mm Pitch Through-Hole Header (Right Top Solar Panel, B.Cu)"
+		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, right solar panel, B.Cu, opening faces the bottom edge"
 			(at 96.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8434,7 +8434,7 @@
 				)
 			)
 		)
-		(property "MPN" "B2B-PH-K-S"
+		(property "MPN" "S2B-PH-K-S"
 			(at 96.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9103,7 +9103,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9114,7 +9114,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/datasheets/Prototyping/PH-connector.pdf"
+		(property "Datasheet" "datasheets/JST_PH.pdf"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9125,7 +9125,7 @@
 				)
 			)
 		)
-		(property "Description" "JST B2B-PH-K-S 2-Pin 2.0mm Pitch Through-Hole Header (Left Top Solar Panel, B.Cu)"
+		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, left solar panel, B.Cu, opening faces the top edge"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9147,7 +9147,7 @@
 				)
 			)
 		)
-		(property "MPN" "B2B-PH-K-S"
+		(property "MPN" "S2B-PH-K-S"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13088,7 +13088,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
 			(at 330.2 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13110,7 +13110,7 @@
 				)
 			)
 		)
-		(property "Description" "JST B3B-PH-K-S 3-pin 2.0mm LiPo pack header: 1 = BAT+ (via Q5), 2 = GND, 3 = pack 10k NTC to GND (leave open on 2-wire packs and fit RT1)"
+		(property "Description" "JST S3B-PH-K-S 3-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery: 1 = BAT+ (via Q5), 2 = GND, 3 = pack 10k NTC to GND (leave open on 2-wire packs and fit RT1)"
 			(at 330.2 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13132,7 +13132,7 @@
 				)
 			)
 		)
-		(property "MPN" "B3B-PH-K-S"
+		(property "MPN" "S3B-PH-K-S"
 			(at 330.2 162.56 0)
 			(hide yes)
 			(show_name no)
