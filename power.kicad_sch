@@ -7418,7 +7418,7 @@
 		(uuid "75864c48-9943-4a2e-87d6-ad72552edb6d")
 	)
 	(label "VSYS"
-		(at 274.32 55.88 90)
+		(at 273.05 58.42 90)
 		(effects
 			(font
 				(size 1.27 1.27)

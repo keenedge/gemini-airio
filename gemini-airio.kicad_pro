@@ -543,6 +543,21 @@
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RF_50R",
+        "pcb_color": "rgba(255, 0, 255, 0.800)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.35,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2
       }
     ],
     "meta": {
@@ -554,6 +569,54 @@
       {
         "netclass": "3v3",
         "pattern": "+3V3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*AE1-FEED*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*C53-Pad1*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*NRF_ANT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*AE2-FEED*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*R31_P2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*U11-RF_IN*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*J7-In*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*J8-In*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*SW_TX"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*SW_RX"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*FL1-SW_RFI*"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "*FL1-SW_RFO*"
       }
     ]
   },

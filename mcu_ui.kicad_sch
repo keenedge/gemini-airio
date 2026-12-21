@@ -8936,16 +8936,6 @@
 		)
 		(uuid "8fa8eedf-d5b8-4271-9070-ad7b8e856970")
 	)
-	(label "BTN_DN"
-		(at 300.99 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "91ba8a8c-8c0a-4dc7-99a3-8e5085e1e48a")
-	)
 	(label "NRF_DEC1"
 		(at 120.65 241.3 90)
 		(effects
@@ -8977,7 +8967,7 @@
 		(uuid "a704e2c0-d705-4cbe-9a9c-6cf931510e05")
 	)
 	(label "LCD_SCK"
-		(at 421.64 194.31 180)
+		(at 421.64 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8985,6 +8975,16 @@
 			(justify right bottom)
 		)
 		(uuid "ad8dee70-1d60-4f78-ba2a-fd5b7eaa2940")
+	)
+	(label "BTN_OK"
+		(at 300.99 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1b6b0b3-b8ce-4670-8191-076442733382")
 	)
 	(label "NRF_DECUSB"
 		(at 262.89 82.55 90)
@@ -9106,6 +9106,16 @@
 		)
 		(uuid "c57d19ea-b132-4987-ac1e-4a37b04477c3")
 	)
+	(label "BTN_DN"
+		(at 300.99 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c83b28d5-5d03-41a2-8fd8-ae3c9ea67a71")
+	)
 	(label "AUDIO_BOOST"
 		(at 308.61 130.81 0)
 		(effects
@@ -9205,16 +9215,6 @@
 			(justify right bottom)
 		)
 		(uuid "e8b44b4a-db25-4fc2-a554-7bf7601b1075")
-	)
-	(label "BTN_OK"
-		(at 300.99 176.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9177b0a-9aac-4830-8a95-1a73ce1b17a0")
 	)
 	(label "FLASH_WP"
 		(at 410.21 260.35 180)
