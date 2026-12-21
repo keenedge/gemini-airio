@@ -12,3 +12,6 @@ fp-info-cache
 # OS / editor artifacts
 .DS_Store
 Thumbs.db
+
+# Manual PCB snapshots taken before scripted edits
+*.bak-pre-*

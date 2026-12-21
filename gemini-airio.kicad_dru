@@ -1,0 +1,16 @@
+(version 1)
+
+# 50 ohm microstrip on F.Cu over the In1.Cu GND plane, JLCPCB JLC04161H-7628
+# (7628 prepreg ~0.21 mm, er ~4.4, 1 oz outer copper): 0.35 mm ~= 50-51 ohm with solder mask.
+# Short tapers down to pad width are allowed inside the courtyards of the fine-pitch parts.
+(rule "RF_50R width"
+	(condition "A.Type == 'Track' && A.hasNetclass('RF_50R') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U13') && !A.intersectsCourtyard('FL1')")
+	(constraint track_width (min 0.33mm) (opt 0.35mm) (max 0.40mm)))
+
+(rule "RF_50R no vias"
+	(condition "A.hasNetclass('RF_50R')")
+	(constraint disallow via))
+
+(rule "RF_50R only on F.Cu"
+	(condition "A.Type == 'Track' && A.hasNetclass('RF_50R') && A.Layer != 'F.Cu'")
+	(constraint disallow track))
