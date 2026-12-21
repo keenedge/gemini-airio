@@ -24,7 +24,7 @@ Connectors,J4,1,"Sullins GRPB052MWCN-RC 2x05 1.27mm right-angle TH header (SWD)"
 Connectors,J5,1,Amphenol F32Q 24-pin 0.5mm FPC (ST7305),0.4500,0.45,Not found at LCSC; old estimate kept,1.050,1.05,In stock ~$0.90-1.20,,,searched 2026-12-19
 Connectors,"J7,J8",2,U.FL-R-SMT-1 (J7 optional ext. GNSS; J8 radio antenna - required),0.2088,0.42,In stock; min order 5,1.500,3.00,~$1.33-2.54,C88373,44615,LCSC copy 2026-12-12
 Switches,SW3-SW6,4,APEM MJTP1250 6x3.5mm THT tactile (5.0mm actuator; front),0.3600,1.44,est. (not found at LCSC; use DigiKey price),0.360,1.44,"DigiKey ~4.9k in stock, $0.36 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
-Switches,SW2,1,APEM MJTP1243 6x3.5mm THT tactile (4.3mm actuator; back-mounted reset),0.3600,0.36,est. (not found at LCSC; use DigiKey price),0.360,0.36,est. (same family as MJTP1250),,,not re-checked 2026-12-21
+Switches,SW2,1,C&K PTS645VL39-2 LFS 6x6mm THT right-angle tactile (side-press reset; back; bottom edge),0.3500,0.35,est. (exact part not found at LCSC; use DigiKey price),0.350,0.35,"DigiKey CKN9103-ND, ~13k-34k in stock, ~$0.35 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
 Discretes,"Q4,Q5",2,AO3401A (P-MOSFET: GNSS switch + reverse-battery),0.0795,0.16,In stock; min order 5,0.480,0.96,~$0.35-0.60,C15127,1211945,live 2026-12-19
 Discretes,"D1,D2,D8",3,ROHM RB160M-40TR (40V 1A Low-Leakage Schottky SOD-123F),0.0954,0.29,In stock; min order 5; ROHM lists RB160M-40 as NRND (suggests RBR1MM40ATR),0.550,1.65,~$0.45-0.65,C123003,73580,live 2026-12-19
 Discretes,"D7,D9",2,STMicro BAT54ZFILM (30V 200mA Schottky SOD-123),0.0300,0.06,BAT54ZFILM not listed at LCSC; DigiKey shows it obsolete. Old estimate kept,0.250,0.50,~$0.18-0.35,,,searched 2026-12-19

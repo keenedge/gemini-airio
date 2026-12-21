@@ -15396,7 +15396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15407,7 +15407,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.apem.com/idec-apem/en_US/PCB-switches/Tactile-Switches/MJTP-6mm-through-hole/c/MJTP_6mm_through%20hole"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/c-k/PTS645VL39-2-LFS/1146765"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15418,7 +15418,7 @@
 				)
 			)
 		)
-		(property "Description" "APEM MJTP1243 6x3.5mm through-hole tactile switch, 4.3 mm actuator, MCU hardware reset, mounted on B.Cu (back), pressed with a pin through the case back"
+		(property "Description" "C&K PTS645VL39-2 LFS 6x6mm right-angle (side-press) through-hole tactile switch, 130 gf, MCU hardware reset, mounted on B.Cu (back) at the bottom edge, actuator pointing out past the edge"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15429,7 +15429,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "APEM"
+		(property "Manufacturer" "C&K"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15440,7 +15440,7 @@
 				)
 			)
 		)
-		(property "MPN" "MJTP1243"
+		(property "MPN" "PTS645VL39-2 LFS"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
