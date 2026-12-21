@@ -10570,7 +10570,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H5.0_APEM_MJTP1250"
 			(at 274.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -10581,7 +10581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.in/en/products/detail/c-k/PTS636-SM25-SMTR-LFS/4176652"
+		(property "Datasheet" "https://www.apem.com/idec-apem/en_US/PCB-switches/Tactile-Switches/MJTP-6mm-through-hole/c/MJTP_6mm_through%20hole"
 			(at 274.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -10592,7 +10592,7 @@
 				)
 			)
 		)
-		(property "Description" "C&K PTS636Sx25SMTRLFS Tactile Navigation Button DOWN (Bottom Edge), 6.0x3.5mm SMT"
+		(property "Description" "APEM MJTP1250 6x3.5mm through-hole tactile switch, 5.0 mm actuator, navigation button DOWN, mounted on F.Cu (front), bottom edge"
 			(at 274.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -10603,7 +10603,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "C&K"
+		(property "Manufacturer" "APEM"
 			(at 274.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -10614,7 +10614,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS636 SM25 SMTR LFS"
+		(property "MPN" "MJTP1250"
 			(at 274.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -12997,7 +12997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H5.0_APEM_MJTP1250"
 			(at 274.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -13008,7 +13008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.in/en/products/detail/c-k/PTS636-SM25-SMTR-LFS/4176652"
+		(property "Datasheet" "https://www.apem.com/idec-apem/en_US/PCB-switches/Tactile-Switches/MJTP-6mm-through-hole/c/MJTP_6mm_through%20hole"
 			(at 274.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -13019,7 +13019,7 @@
 				)
 			)
 		)
-		(property "Description" "C&K PTS636Sx25SMTRLFS Tactile Navigation Button UP (Bottom Edge), 6.0x3.5mm SMT"
+		(property "Description" "APEM MJTP1250 6x3.5mm through-hole tactile switch, 5.0 mm actuator, navigation button UP, mounted on F.Cu (front), bottom edge"
 			(at 274.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -13030,7 +13030,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "C&K"
+		(property "Manufacturer" "APEM"
 			(at 274.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -13041,7 +13041,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS636 SM25 SMTR LFS"
+		(property "MPN" "MJTP1250"
 			(at 274.32 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -13302,7 +13302,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H5.0_APEM_MJTP1250"
 			(at 274.32 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13313,7 +13313,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.in/en/products/detail/c-k/PTS636-SM25-SMTR-LFS/4176652"
+		(property "Datasheet" "https://www.apem.com/idec-apem/en_US/PCB-switches/Tactile-Switches/MJTP-6mm-through-hole/c/MJTP_6mm_through%20hole"
 			(at 274.32 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13324,7 +13324,7 @@
 				)
 			)
 		)
-		(property "Description" "C&K PTS636Sx25SMTRLFS Tactile Navigation Button OK (Bottom Edge), 6.0x3.5mm SMT"
+		(property "Description" "APEM MJTP1250 6x3.5mm through-hole tactile switch, 5.0 mm actuator, navigation button OK, mounted on F.Cu (front), bottom edge"
 			(at 274.32 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13335,7 +13335,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "C&K"
+		(property "Manufacturer" "APEM"
 			(at 274.32 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -13346,7 +13346,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS636 SM25 SMTR LFS"
+		(property "MPN" "MJTP1250"
 			(at 274.32 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -15396,7 +15396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15407,7 +15407,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.in/en/products/detail/c-k/PTS636-SM25-SMTR-LFS/4176652"
+		(property "Datasheet" "https://www.apem.com/idec-apem/en_US/PCB-switches/Tactile-Switches/MJTP-6mm-through-hole/c/MJTP_6mm_through%20hole"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15418,7 +15418,7 @@
 				)
 			)
 		)
-		(property "Description" "C&K PTS636Sx25SMTRLFS Tactile Push Switch (MCU Hardware Reset), 6.0x3.5mm SMT"
+		(property "Description" "APEM MJTP1243 6x3.5mm through-hole tactile switch, 4.3 mm actuator, MCU hardware reset, mounted on B.Cu (back), pressed with a pin through the case back"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15429,7 +15429,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "C&K"
+		(property "Manufacturer" "APEM"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -15440,7 +15440,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS636 SM25 SMTR LFS"
+		(property "MPN" "MJTP1243"
 			(at 222.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -20108,7 +20108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H5.0_APEM_MJTP1250"
 			(at 274.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -20119,7 +20119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.in/en/products/detail/c-k/PTS636-SM25-SMTR-LFS/4176652"
+		(property "Datasheet" "https://www.apem.com/idec-apem/en_US/PCB-switches/Tactile-Switches/MJTP-6mm-through-hole/c/MJTP_6mm_through%20hole"
 			(at 274.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -20130,7 +20130,7 @@
 				)
 			)
 		)
-		(property "Description" "C&K PTS636Sx25SMTRLFS Tactile Navigation Button BACK (Bottom Edge), 6.0x3.5mm SMT"
+		(property "Description" "APEM MJTP1250 6x3.5mm through-hole tactile switch, 5.0 mm actuator, navigation button BACK, mounted on F.Cu (front), bottom edge"
 			(at 274.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -20141,7 +20141,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "C&K"
+		(property "Manufacturer" "APEM"
 			(at 274.32 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -20152,7 +20152,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS636 SM25 SMTR LFS"
+		(property "MPN" "MJTP1250"
 			(at 274.32 322.58 0)
 			(hide yes)
 			(show_name no)
