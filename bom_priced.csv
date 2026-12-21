@@ -20,7 +20,7 @@ Audio,BZ1,1,PKLCS1212E4001-R1 (Piezo),1.0423,1.04,OUT OF STOCK at LCSC (ref pric
 Connectors,J1,1,USB4105 (USB-C 16P),1.2948,1.29,OUT OF STOCK at LCSC (ref price),1.150,1.15,In stock,C3020560,0,LCSC copy 2026-12-14
 Connectors,"J2,J9",2,JST S2B-PH-K-S (2-pin right-angle TH Solar L/R),0.0300,0.06,est. (not re-quoted; LCSC part number to confirm),0.180,0.36,est. (not re-quoted),,,not re-checked 2026-12-21
 Connectors,J3,1,JST S3B-PH-K-S (3-pin right-angle TH LiPo: BAT+/GND/NTC),0.0300,0.03,est. (not re-quoted; LCSC part number to confirm),0.200,0.20,est. (not re-quoted),,,not re-checked 2026-12-21
-Connectors,J4,1,2x05 1.27mm SMD Header,1.6631,1.66,In stock; $1.41 at 10+,0.900,0.90,~$0.40-1.50,C5155080,5120,LCSC copy 2026-12-14
+Connectors,J4,1,"Sullins GRPB052MWCN-RC 2x05 1.27mm right-angle TH header (SWD)",,,"not on LCSC as far as checked; DigiKey part",,,"est. (not re-quoted)",,,not re-checked 2026-12-21
 Connectors,J5,1,Amphenol F32Q 24-pin 0.5mm FPC (ST7305),0.4500,0.45,Not found at LCSC; old estimate kept,1.050,1.05,In stock ~$0.90-1.20,,,searched 2026-12-19
 Connectors,"J7,J8",2,U.FL-R-SMT-1 (J7 optional ext. GNSS; J8 radio antenna - required),0.2088,0.42,In stock; min order 5,1.500,3.00,~$1.33-2.54,C88373,44615,LCSC copy 2026-12-12
 Switches,SW3-SW6,4,APEM MJTP1250 6x3.5mm THT tactile (5.0mm actuator; front),0.3600,1.44,est. (not found at LCSC; use DigiKey price),0.360,1.44,"DigiKey ~4.9k in stock, $0.36 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
