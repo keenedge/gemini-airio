@@ -60,6 +60,16 @@ Pins are assigned so each bus leaves the side of `U6` that faces its device, in 
 | `H23`, `F23` | `ANT`, `VSS_PA` | `NRF_ANT`, `GND` | 4-component 2.4 GHz RF match → `2450AT18A100` (`AE1`) |
 | `AC24`, `AA24`, `AC13` | `SWDIO`, `SWDCLK`, `~{RESET}` | `SWDIO`, `SWDCLK`, `MCU_RST` | SWD debug & Reset button (`J4` pins 2, 4, 10; `SWO` on pin 6) |
 
+## Automated Schematic Check
+
+Every PR and push to `main` runs [`.github/workflows/schematic-check.yml`](.github/workflows/schematic-check.yml) in the `kicad/kicad:10.0` container:
+
+1. **ERC:** `kicad-cli sch erc --severity-error --exit-code-violations`. Any ERC error fails the build (warnings are allowed).
+2. **Pin map:** [`tools/check_design.py`](tools/check_design.py) exports the netlist and checks every nRF52840 (`U6`) GPIO against [`tools/pinmap.json`](tools/pinmap.json). Each assigned ball must reach exactly the listed device pins (for example, `SPI3_MOSI` must reach `J5.14` and `U14.5`). Spare balls must stay unconnected, and no connected ball may be missing from the map.
+3. **Peripheral budget:** the `peripherals` list in `pinmap.json` is checked against the nRF52840's shared peripheral IDs (`SPIM0`/`TWIM0`, `SPIM1`/`TWIM1`, `SPIM2`/`SPIS2`, `UARTE0`). Two instances of one hardware block fail the build.
+
+**Changing a pin:** update `tools/pinmap.json` in the same PR. Run it locally with `kicad-cli sch export netlist --format kicadsexpr -o net.net gemini-airio.kicad_sch && python3 tools/check_design.py net.net`.
+
 ## Project Files & Verification Status
 
 - Top-level schematic: [gemini-airio.kicad_sch](gemini-airio.kicad_sch) (`kicad-cli sch erc`: **0 Errors, 0 Warnings**)
