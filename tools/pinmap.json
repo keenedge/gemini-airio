@@ -1,0 +1,390 @@
+{
+  "_comment": "nRF52840 (U6) pin map. Each GPIO ball lists its net and every other device pin that net must reach, exactly. Change this file in the same PR as any pin change; CI fails on a mismatch. 'peripherals' lists the hardware instances firmware uses; instances that share a peripheral ID cannot both be used.",
+  "mcu_ref": "U6",
+  "fixed_balls": [
+    "A18",
+    "A22",
+    "A23",
+    "AA24",
+    "AB2",
+    "AC24",
+    "AC5",
+    "AD14",
+    "AD2",
+    "AD23",
+    "AD4",
+    "AD6",
+    "B1",
+    "B24",
+    "B3",
+    "B5",
+    "B7",
+    "C1",
+    "D23",
+    "E24",
+    "EP",
+    "F23",
+    "H23",
+    "N24",
+    "W1",
+    "Y2"
+  ],
+  "peripherals": {
+    "SPIM3": "fast bus: ST7305 LCD + W25Q128 flash",
+    "SPIM1": "SX1262 + ISM330DHCX + LIS3MDL",
+    "UARTE0": "MAX-M10S GNSS",
+    "SAADC": "BAT_ADC",
+    "PWM0": "AUDIO_PWM",
+    "USBD": "native USB",
+    "RADIO": "BLE",
+    "SPIM2": "MS5611 barometer alone (quiet bus during conversions)"
+  },
+  "pins": {
+    "D2": {
+      "gpio": "P0.00",
+      "net": "XL1",
+      "nodes": [
+        "C14.1",
+        "Y1.1"
+      ]
+    },
+    "F2": {
+      "gpio": "P0.01",
+      "net": "XL2",
+      "nodes": [
+        "C15.1",
+        "Y1.2"
+      ]
+    },
+    "A12": {
+      "gpio": "P0.02",
+      "net": "BAT_ADC",
+      "nodes": [
+        "C69.1",
+        "R41.2",
+        "R42.1"
+      ]
+    },
+    "B13": {
+      "gpio": "P0.03",
+      "net": "GPS_RX_MCU",
+      "nodes": [
+        "U11.2"
+      ]
+    },
+    "J1": {
+      "gpio": "P0.04",
+      "net": "SPI1_MISO",
+      "nodes": [
+        "U10.9",
+        "U12.16",
+        "U9.1"
+      ]
+    },
+    "K2": {
+      "gpio": "P0.05",
+      "net": "LORA_DIO1",
+      "nodes": [
+        "U12.13"
+      ]
+    },
+    "L1": {
+      "gpio": "P0.06",
+      "net": "LCD_TE",
+      "nodes": [
+        "J5.9"
+      ]
+    },
+    "M2": {
+      "gpio": "P0.07",
+      "net": "LCD_RST",
+      "nodes": [
+        "J5.10"
+      ]
+    },
+    "N1": {
+      "gpio": "P0.08",
+      "net": "LCD_DC",
+      "nodes": [
+        "J5.11"
+      ]
+    },
+    "L24": {
+      "gpio": "P0.09",
+      "spare": true
+    },
+    "J24": {
+      "gpio": "P0.10",
+      "spare": true
+    },
+    "T2": {
+      "gpio": "P0.11",
+      "net": "SPI3_MOSI",
+      "nodes": [
+        "J5.14",
+        "U14.5"
+      ]
+    },
+    "U1": {
+      "gpio": "P0.12",
+      "net": "CHG_CE",
+      "nodes": [
+        "R43.1",
+        "U1.4"
+      ]
+    },
+    "AD8": {
+      "gpio": "P0.13",
+      "net": "CHG_PGOOD",
+      "nodes": [
+        "R44.2",
+        "U1.7"
+      ]
+    },
+    "AC9": {
+      "gpio": "P0.14",
+      "net": "CHG_STAT",
+      "nodes": [
+        "D9.2"
+      ]
+    },
+    "AD10": {
+      "gpio": "P0.15",
+      "net": "AUDIO_PWM",
+      "nodes": [
+        "R18.1",
+        "U7.3"
+      ]
+    },
+    "AC11": {
+      "gpio": "P0.16",
+      "net": "AUDIO_BOOST",
+      "nodes": [
+        "U7.1"
+      ]
+    },
+    "AD12": {
+      "gpio": "P0.17",
+      "net": "BTN_UP",
+      "nodes": [
+        "SW3.1"
+      ]
+    },
+    "AC13": {
+      "gpio": "P0.18",
+      "net": "MCU_RST",
+      "nodes": [
+        "J4.10",
+        "SW2.1"
+      ]
+    },
+    "AC15": {
+      "gpio": "P0.19",
+      "net": "SPI3_MISO",
+      "nodes": [
+        "U14.2"
+      ]
+    },
+    "AD16": {
+      "gpio": "P0.20",
+      "spare": true
+    },
+    "AC17": {
+      "gpio": "P0.21",
+      "spare": true
+    },
+    "AD18": {
+      "gpio": "P0.22",
+      "net": "MAG_CS",
+      "nodes": [
+        "R23.2",
+        "U10.10"
+      ]
+    },
+    "AC19": {
+      "gpio": "P0.23",
+      "net": "SPI2_SCK",
+      "nodes": [
+        "U8.8"
+      ]
+    },
+    "AD20": {
+      "gpio": "P0.24",
+      "net": "SPI2_MISO",
+      "nodes": [
+        "R27.1"
+      ]
+    },
+    "AC21": {
+      "gpio": "P0.25",
+      "net": "SPI2_MOSI",
+      "nodes": [
+        "U8.7"
+      ]
+    },
+    "G1": {
+      "gpio": "P0.26",
+      "net": "SPI1_SCK",
+      "nodes": [
+        "U10.1",
+        "U12.18",
+        "U9.13"
+      ]
+    },
+    "H2": {
+      "gpio": "P0.27",
+      "net": "SPI1_MOSI",
+      "nodes": [
+        "U10.11",
+        "U12.17",
+        "U9.14"
+      ]
+    },
+    "B11": {
+      "gpio": "P0.28",
+      "net": "RF_SW_PWR",
+      "nodes": [
+        "C41.1",
+        "U13.4"
+      ]
+    },
+    "A10": {
+      "gpio": "P0.29",
+      "net": "LORA_NSS",
+      "nodes": [
+        "R56.2",
+        "U12.19"
+      ]
+    },
+    "B9": {
+      "gpio": "P0.30",
+      "net": "LORA_RST",
+      "nodes": [
+        "U12.15"
+      ]
+    },
+    "A8": {
+      "gpio": "P0.31",
+      "net": "LORA_BUSY",
+      "nodes": [
+        "U12.14"
+      ]
+    },
+    "AD22": {
+      "gpio": "P1.00",
+      "net": "SWO",
+      "nodes": [
+        "J4.6"
+      ]
+    },
+    "Y23": {
+      "gpio": "P1.01",
+      "spare": true
+    },
+    "W24": {
+      "gpio": "P1.02",
+      "net": "BTN_DN",
+      "nodes": [
+        "SW5.1"
+      ]
+    },
+    "V23": {
+      "gpio": "P1.03",
+      "net": "BTN_OK",
+      "nodes": [
+        "SW4.1"
+      ]
+    },
+    "U24": {
+      "gpio": "P1.04",
+      "net": "BTN_BACK",
+      "nodes": [
+        "SW6.1"
+      ]
+    },
+    "T23": {
+      "gpio": "P1.05",
+      "net": "FLASH_CS",
+      "nodes": [
+        "R51.2",
+        "U14.1"
+      ]
+    },
+    "R24": {
+      "gpio": "P1.06",
+      "net": "GPS_PWR_EN",
+      "nodes": [
+        "R25.2",
+        "R57.1"
+      ]
+    },
+    "P23": {
+      "gpio": "P1.07",
+      "net": "IMU_INT1",
+      "nodes": [
+        "U9.4"
+      ]
+    },
+    "P2": {
+      "gpio": "P1.08",
+      "net": "LCD_CS",
+      "nodes": [
+        "J5.12",
+        "R54.2"
+      ]
+    },
+    "R1": {
+      "gpio": "P1.09",
+      "net": "SPI3_SCK",
+      "nodes": [
+        "J5.13",
+        "U14.6"
+      ]
+    },
+    "A20": {
+      "gpio": "P1.10",
+      "net": "IMU_CS",
+      "nodes": [
+        "R55.2",
+        "U9.12"
+      ]
+    },
+    "B19": {
+      "gpio": "P1.11",
+      "net": "BARO_CS",
+      "nodes": [
+        "R49.2",
+        "U8.4",
+        "U8.5"
+      ]
+    },
+    "B17": {
+      "gpio": "P1.12",
+      "net": "LED_STAT",
+      "nodes": [
+        "D6.2"
+      ]
+    },
+    "A16": {
+      "gpio": "P1.13",
+      "net": "GPS_RST",
+      "nodes": [
+        "U11.9"
+      ]
+    },
+    "B15": {
+      "gpio": "P1.14",
+      "net": "GPS_PPS",
+      "nodes": [
+        "U11.4"
+      ]
+    },
+    "A14": {
+      "gpio": "P1.15",
+      "net": "GPS_TX_MCU",
+      "nodes": [
+        "U11.3"
+      ]
+    }
+  }
+}

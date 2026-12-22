@@ -1,0 +1,38 @@
+name: Schematic check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  erc-and-pinmap:
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0
+      options: --user root
+    env:
+      HOME: /tmp
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ERC (fails on any error)
+        run: |
+          kicad-cli sch erc --severity-error --exit-code-violations \
+            --format report -o erc-errors.rpt gemini-airio.kicad_sch \
+            || { cat erc-errors.rpt; exit 1; }
+
+      - name: Export netlist
+        run: kicad-cli sch export netlist --format kicadsexpr -o netlist.net gemini-airio.kicad_sch
+
+      - name: Check nRF52840 pin map and peripheral budget
+        run: python3 tools/check_design.py netlist.net tools/pinmap.json
+
+      - name: Keep reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: schematic-check
+          path: |
+            erc-errors.rpt
+            netlist.net

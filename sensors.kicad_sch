@@ -1631,12 +1631,6 @@
 		(uuid "088c94ef-eced-4aec-9fab-163e304aebce")
 	)
 	(junction
-		(at 118.11 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ce58602-080c-4c30-91b8-59081a93194e")
-	)
-	(junction
 		(at 175.26 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1760,16 +1754,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 203.2) (xy 157.48 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00181144-b5ed-4ef3-a4dd-00d1031965ce")
-	)
-	(wire
-		(pts
 			(xy 287.02 95.25) (xy 279.4 95.25)
 		)
 		(stroke
@@ -1797,16 +1781,6 @@
 			(type default)
 		)
 		(uuid "0cca1f40-310c-4e50-9e8e-8feb889bf1e4")
-	)
-	(wire
-		(pts
-			(xy 118.11 186.69) (xy 162.56 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0db9a39b-59ac-4375-96ca-dbff0d1514d5")
 	)
 	(wire
 		(pts
@@ -1867,16 +1841,6 @@
 			(type default)
 		)
 		(uuid "1be45d99-64d3-442f-9156-c39f1940e9f3")
-	)
-	(wire
-		(pts
-			(xy 162.56 181.61) (xy 157.48 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1eb8050b-cb64-4793-a02e-fc9377fb671b")
 	)
 	(wire
 		(pts
@@ -2040,16 +2004,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 184.15) (xy 162.56 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59930029-f2bd-4ac7-b14f-42d4488752cd")
-	)
-	(wire
-		(pts
 			(xy 297.18 118.11) (xy 297.18 123.19)
 		)
 		(stroke
@@ -2087,16 +2041,6 @@
 			(type default)
 		)
 		(uuid "5e0da83c-bf84-41a8-8977-8688f8acb02f")
-	)
-	(wire
-		(pts
-			(xy 162.56 189.23) (xy 157.48 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61e75567-03f2-486f-9832-d919b2af6346")
 	)
 	(wire
 		(pts
@@ -2197,16 +2141,6 @@
 			(type default)
 		)
 		(uuid "7de74912-e7df-4397-90ac-5878e2288765")
-	)
-	(wire
-		(pts
-			(xy 157.48 161.29) (xy 175.26 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ed5c254-ba72-4e1f-87ea-bc6ab347e02a")
 	)
 	(wire
 		(pts
@@ -2320,16 +2254,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 184.15) (xy 127 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3cd72b9-6661-48db-bb1d-371ebbc02593")
-	)
-	(wire
-		(pts
 			(xy 170.18 72.39) (xy 170.18 80.01)
 		)
 		(stroke
@@ -2347,16 +2271,6 @@
 			(type default)
 		)
 		(uuid "c8075b09-6bb9-4fec-aef8-d934b120508e")
-	)
-	(wire
-		(pts
-			(xy 118.11 186.69) (xy 118.11 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbc588ea-af4f-4662-b06f-adddb5ebdb26")
 	)
 	(wire
 		(pts
@@ -2387,16 +2301,6 @@
 			(type default)
 		)
 		(uuid "d31b33eb-0648-4a29-ac78-1d497781e712")
-	)
-	(wire
-		(pts
-			(xy 157.48 208.28) (xy 175.26 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6527f08-4837-485b-b029-86e0baf8911b")
 	)
 	(wire
 		(pts
@@ -2440,16 +2344,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 181.61) (xy 157.48 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e23a8e00-c68d-40bd-b3af-e839bd70bbc0")
-	)
-	(wire
-		(pts
 			(xy 187.96 189.23) (xy 191.77 189.23)
 		)
 		(stroke
@@ -2457,16 +2351,6 @@
 			(type default)
 		)
 		(uuid "e4da12e2-521b-4597-8746-f4a95cb68fbc")
-	)
-	(wire
-		(pts
-			(xy 157.48 189.23) (xy 157.48 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8205e95-1788-43c4-ba99-30204d6f09ec")
 	)
 	(wire
 		(pts
@@ -2487,16 +2371,6 @@
 			(type default)
 		)
 		(uuid "eb26e369-cff3-45c3-a391-4326d0c893fe")
-	)
-	(wire
-		(pts
-			(xy 118.11 167.64) (xy 118.11 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed050319-8ca8-4264-a5c4-1851d06a17fb")
 	)
 	(wire
 		(pts
@@ -2559,7 +2433,7 @@
 		)
 		(uuid "3a04d416-9daf-4886-882e-0576bde6720f")
 	)
-	(hierarchical_label "SENS_MOSI"
+	(hierarchical_label "SPI2_MOSI"
 		(shape bidirectional)
 		(at 144.78 90.17 180)
 		(effects
@@ -2570,7 +2444,7 @@
 		)
 		(uuid "72ed5087-7f4f-47fb-880d-c0e8ed431afe")
 	)
-	(hierarchical_label "SENS_MISO"
+	(hierarchical_label "SPI2_MISO"
 		(shape bidirectional)
 		(at 144.78 87.63 180)
 		(effects
@@ -2581,7 +2455,7 @@
 		)
 		(uuid "7e9951f0-19ff-455d-b735-5e202f4c5690")
 	)
-	(hierarchical_label "SENS_MISO"
+	(hierarchical_label "SPI1_MISO"
 		(shape bidirectional)
 		(at 279.4 95.25 180)
 		(effects
@@ -2603,7 +2477,7 @@
 		)
 		(uuid "acb1c3b3-759d-4212-9f9e-0ebd31824634")
 	)
-	(hierarchical_label "SENS_SCK"
+	(hierarchical_label "SPI2_SCK"
 		(shape bidirectional)
 		(at 144.78 92.71 180)
 		(effects
@@ -2614,7 +2488,7 @@
 		)
 		(uuid "bd464472-e201-484d-8713-f36fe9d269e9")
 	)
-	(hierarchical_label "SENS_SCK"
+	(hierarchical_label "SPI1_SCK"
 		(shape bidirectional)
 		(at 279.4 97.79 180)
 		(effects
@@ -2625,7 +2499,7 @@
 		)
 		(uuid "c5a0b04d-4a06-4cd5-a60b-3c2a256b586c")
 	)
-	(hierarchical_label "SENS_MOSI"
+	(hierarchical_label "SPI1_MOSI"
 		(shape bidirectional)
 		(at 279.4 92.71 180)
 		(effects
@@ -2647,7 +2521,7 @@
 		)
 		(uuid "e00c6c79-1bc1-4fa5-9d57-221d6fdf171c")
 	)
-	(hierarchical_label "I2C_SCL"
+	(hierarchical_label "SPI1_SCK"
 		(shape bidirectional)
 		(at 148.59 184.15 90)
 		(effects
@@ -2658,7 +2532,7 @@
 		)
 		(uuid "fa956f73-4763-4341-a75f-47a869ef46ac")
 	)
-	(hierarchical_label "I2C_SDA"
+	(hierarchical_label "SPI1_MOSI"
 		(shape bidirectional)
 		(at 148.59 186.69 270)
 		(effects
@@ -2974,107 +2848,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
 					(reference "#PWR144")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 157.48 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0b3847fc-6caf-49f1-b170-cb3f3a9de96a")
-		(property "Reference" "R30"
-			(at 157.48 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 157.48 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 157.48 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 157.48 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k 1% 0.1W 0603 Resistor (LIS3MDL SDO/SA1 I2C Address 0x1C Select Pull-Down)"
-			(at 157.48 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 157.48 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 157.48 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "26009a12-e6aa-4a6e-bc57-020c5991e1ca")
-		)
-		(pin "2"
-			(uuid "58ed30cc-49d1-4f1e-8db5-83972b3b1883")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -3890,107 +3663,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 118.11 171.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7c8c8f11-4549-4c2e-9481-69882eff8d20")
-		(property "Reference" "R24"
-			(at 120.396 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 120.396 175.768 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 118.11 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 118.11 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4.7k 1% 0.1W 0603 Resistor (I2C0 SDA Bus Pull-Up to +3V3)"
-			(at 118.11 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 118.11 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-074K7L"
-			(at 118.11 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5c3d5974-88e5-46da-bcb0-729d52f615af")
-		)
-		(pin "2"
-			(uuid "06cae3c7-b38d-466b-9b4c-0269d5d0a187")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 325.12 101.6 0)
 		(unit 1)
@@ -4488,7 +4160,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "100k"
 			(at 129.286 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5161,5 +4833,77 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 148.59 186.69) (xy 162.56 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65fa00f-9b04-4476-8bc8-22f3c91f5377")
+	)
+	(wire
+		(pts
+			(xy 148.59 189.23) (xy 162.56 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f0385fb-e350-47ed-a161-3e6f9d6a3e9b")
+	)
+	(hierarchical_label "SPI1_MISO"
+		(shape bidirectional)
+		(at 148.59 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f6ac86d-1967-49b1-872c-d8633a3c5f3f")
+	)
+	(wire
+		(pts
+			(xy 148.59 184.15) (xy 162.56 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edd544fb-32bf-426d-b391-807cd1eddcdc")
+	)
+	(wire
+		(pts
+			(xy 127.0 175.26) (xy 127.0 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "894d2fba-7959-46b3-a2cf-496d5e811352")
+	)
+	(wire
+		(pts
+			(xy 127.0 181.61) (xy 162.56 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19c0a5db-7fb4-4ce1-9801-880853bea197")
+	)
+	(hierarchical_label "MAG_CS"
+		(shape input)
+		(at 148.59 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "09813f88-e43c-4490-b11b-a856b015211e")
 	)
 )
