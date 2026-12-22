@@ -20248,18 +20248,6 @@
 		)
 	)
 	(no_connect
-		(at 300.99 151.13)
-		(uuid "66b607db-dd0a-4002-bd6b-6a5abee7c907")
-	)
-	(no_connect
-		(at 300.99 148.59)
-		(uuid "1f1f3691-1b71-4ebe-9914-33bc08109252")
-	)
-	(no_connect
-		(at 300.99 146.05)
-		(uuid "b818ac86-88ed-45e3-b3a9-d8efde606f2d")
-	)
-	(no_connect
 		(at 300.99 138.43)
 		(uuid "68e694de-70b7-4e68-84f4-4d3cbe52c749")
 	)
@@ -20913,5 +20901,68 @@
 			(justify right)
 		)
 		(uuid "1fa1f934-364f-46f0-9634-8c52a41bc8a1")
+	)
+	(wire
+		(pts
+			(xy 300.99 146.05) (xy 308.61 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49d9f02-dc79-45ae-a14d-7a181a31301a")
+	)
+	(hierarchical_label "SPI2_SCK"
+		(shape output)
+		(at 308.61 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aedebad6-1174-4af7-96a8-0f9cd597abde")
+	)
+	(wire
+		(pts
+			(xy 300.99 148.59) (xy 308.61 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76a6df12-97c1-45c3-80f2-1f43c60559bc")
+	)
+	(hierarchical_label "SPI2_MISO"
+		(shape input)
+		(at 308.61 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2b84e9f2-4d5a-42a7-ba22-e6d219e23a3d")
+	)
+	(wire
+		(pts
+			(xy 300.99 151.13) (xy 308.61 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da2c5259-00d3-4728-8c46-1484ce476244")
+	)
+	(hierarchical_label "SPI2_MOSI"
+		(shape output)
+		(at 308.61 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "017973bb-82b3-45bb-ae65-26f8fd3ce32f")
 	)
 )

@@ -57,6 +57,6 @@ Flash (`R51`), baro (`R49`) and mag (`R23`) chip selects already had pull-ups. T
 - `AUDIO_PWM`: PAM8904 VIH = 0.5 × VIN.
 - All SPI clocks are within every device's limit: SPIM3 ≤ 32 MHz against the ST7305 at ≥ 30 ns; SPIM1 ≤ 8 MHz against the slowest device at 10 MHz.
 
-## Open: barometer noise on the shared bus
+## Barometer on its own bus
 
-MS5611 datasheet: "The best noise performance from the module is obtained when the SPI bus is idle and without communication to other devices during the ADC conversion." A vario converts almost continuously: 2 × 8.2 ms per reading at OSR 4096. With the radio, IMU and mag on the same bus, firmware would have to squeeze all their traffic into the gaps between conversions, or the baro takes the noise. See the decision in the project thread.
+MS5611 datasheet: "The best noise performance from the module is obtained when the SPI bus is idle and without communication to other devices during the ADC conversion." A vario converts almost continuously (2 × 8.2 ms per reading at OSR 4096). The MS5611 now has `SPIM2` to itself (`SPI2_SCK` P0.23, `SPI2_MOSI` P0.25, `SPI2_MISO` P0.24 via `R27`; `BARO_CS` stays on P1.11), so radio, IMU and mag traffic can never land during a conversion, and radio commands never wait for the baro.

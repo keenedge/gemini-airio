@@ -31,12 +31,13 @@
   ],
   "peripherals": {
     "SPIM3": "fast bus: ST7305 LCD + W25Q128 flash",
-    "SPIM1": "SX1262 + MS5611 + ISM330DHCX + LIS3MDL",
+    "SPIM1": "SX1262 + ISM330DHCX + LIS3MDL",
     "UARTE0": "MAX-M10S GNSS",
     "SAADC": "BAT_ADC",
     "PWM0": "AUDIO_PWM",
     "USBD": "native USB",
-    "RADIO": "BLE"
+    "RADIO": "BLE",
+    "SPIM2": "MS5611 barometer alone (quiet bus during conversions)"
   },
   "pins": {
     "D2": {
@@ -75,7 +76,6 @@
       "gpio": "P0.04",
       "net": "SPI1_MISO",
       "nodes": [
-        "R27.1",
         "U10.9",
         "U12.16",
         "U9.1"
@@ -203,15 +203,24 @@
     },
     "AC19": {
       "gpio": "P0.23",
-      "spare": true
+      "net": "SPI2_SCK",
+      "nodes": [
+        "U8.8"
+      ]
     },
     "AD20": {
       "gpio": "P0.24",
-      "spare": true
+      "net": "SPI2_MISO",
+      "nodes": [
+        "R27.1"
+      ]
     },
     "AC21": {
       "gpio": "P0.25",
-      "spare": true
+      "net": "SPI2_MOSI",
+      "nodes": [
+        "U8.7"
+      ]
     },
     "G1": {
       "gpio": "P0.26",
@@ -219,7 +228,6 @@
       "nodes": [
         "U10.1",
         "U12.18",
-        "U8.8",
         "U9.13"
       ]
     },
@@ -229,7 +237,6 @@
       "nodes": [
         "U10.11",
         "U12.17",
-        "U8.7",
         "U9.14"
       ]
     },
