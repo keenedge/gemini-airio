@@ -7088,16 +7088,6 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 171.45) (xy 308.61 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "267389ca-4cbc-4d3d-a665-b3889be1db71")
-	)
-	(wire
-		(pts
 			(xy 137.16 292.1) (xy 137.16 290.83)
 		)
 		(stroke
@@ -7638,16 +7628,6 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 151.13) (xy 308.61 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87ef53f2-4a8d-48c8-850d-87d1a89591e3")
-	)
-	(wire
-		(pts
 			(xy 300.99 214.63) (xy 326.39 214.63)
 		)
 		(stroke
@@ -7825,16 +7805,6 @@
 			(type default)
 		)
 		(uuid "a39180cd-ea8d-4823-9bf3-00ddc714663f")
-	)
-	(wire
-		(pts
-			(xy 300.99 148.59) (xy 308.61 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3db3629-0e99-420e-a2f1-d5e2905ac446")
 	)
 	(wire
 		(pts
@@ -8358,16 +8328,6 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 146.05) (xy 308.61 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eee5eeed-b432-4a65-8123-be1e75724427")
-	)
-	(wire
-		(pts
 			(xy 393.7 138.43) (xy 396.24 138.43)
 		)
 		(stroke
@@ -8536,7 +8496,7 @@
 		)
 		(uuid "1f37971f-a5e8-4901-94e0-fae06a379afc")
 	)
-	(label "FLASH_SCK"
+	(label "SPI3_SCK"
 		(at 410.21 252.73 180)
 		(effects
 			(font
@@ -8605,16 +8565,6 @@
 			(justify right)
 		)
 		(uuid "34f08d66-ce88-4936-9a30-f1dfb38f89e2")
-	)
-	(label "FLASH_SCK"
-		(at 300.99 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3815be2e-9158-44f4-93e6-86c96abe500e")
 	)
 	(label "XL2"
 		(at 300.99 92.71 0)
@@ -8706,7 +8656,7 @@
 		)
 		(uuid "4fe8fcde-3776-4085-b87a-95d4c7a3a521")
 	)
-	(label "FLASH_MISO"
+	(label "SPI3_MISO"
 		(at 410.21 257.81 180)
 		(effects
 			(font
@@ -8816,7 +8766,7 @@
 		)
 		(uuid "6efe9c10-75d2-48e8-8eb7-183c84426e88")
 	)
-	(label "LCD_SCK"
+	(label "SPI3_SCK"
 		(at 300.99 194.31 0)
 		(effects
 			(font
@@ -8866,8 +8816,8 @@
 		)
 		(uuid "804994d0-3630-4291-afff-b9aa411ab3c2")
 	)
-	(label "LCD_MOSI"
-		(at 421.64 118.11 180)
+	(label "SPI3_MOSI"
+		(at 421.64 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8966,7 +8916,7 @@
 		)
 		(uuid "a704e2c0-d705-4cbe-9a9c-6cf931510e05")
 	)
-	(label "LCD_SCK"
+	(label "SPI3_SCK"
 		(at 421.64 100.33 180)
 		(effects
 			(font
@@ -9006,16 +8956,6 @@
 		)
 		(uuid "b21aee85-098c-481e-a88d-5ebbf83bbdb4")
 	)
-	(label "FLASH_MOSI"
-		(at 300.99 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b4a68f80-616c-4e12-8a3a-088710683df9")
-	)
 	(label "NRF_DEC2"
 		(at 250.19 82.55 90)
 		(effects
@@ -9026,7 +8966,7 @@
 		)
 		(uuid "b58492ec-0373-4b3a-89e8-dedc3f2f09e5")
 	)
-	(label "FLASH_MISO"
+	(label "SPI3_MISO"
 		(at 300.99 135.89 0)
 		(effects
 			(font
@@ -9076,7 +9016,7 @@
 		)
 		(uuid "c0d0673e-bfa6-4834-b0df-66f78c221e87")
 	)
-	(label "FLASH_MOSI"
+	(label "SPI3_MOSI"
 		(at 410.21 255.27 180)
 		(effects
 			(font
@@ -9166,7 +9106,7 @@
 		)
 		(uuid "da841a66-cf41-4e04-b0b5-4a3afa142cce")
 	)
-	(label "LCD_MOSI"
+	(label "SPI3_MOSI"
 		(at 300.99 118.11 0)
 		(effects
 			(font
@@ -9416,8 +9356,8 @@
 		)
 		(uuid "685f90f6-4273-4971-b390-6eefd8917966")
 	)
-	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
+	(hierarchical_label "MAG_CS"
+		(shape output)
 		(at 308.61 143.51 0)
 		(effects
 			(font
@@ -9448,17 +9388,6 @@
 			(justify left)
 		)
 		(uuid "7bc15c4b-dd1a-450d-a42a-b2f860d6a967")
-	)
-	(hierarchical_label "SENS_SCK"
-		(shape bidirectional)
-		(at 308.61 171.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7c22eef2-d964-402d-949d-629f19c3c8cd")
 	)
 	(hierarchical_label "IMU_CS"
 		(shape bidirectional)
@@ -9515,17 +9444,6 @@
 		)
 		(uuid "a2410a7b-c375-4461-a325-6b316ee35648")
 	)
-	(hierarchical_label "I2C_SDA"
-		(shape bidirectional)
-		(at 308.61 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "acbda9a8-90f4-457d-98a5-a4b5ba5c2482")
-	)
 	(hierarchical_label "USB_D+"
 		(shape bidirectional)
 		(at 342.9 217.17 0)
@@ -9548,7 +9466,7 @@
 		)
 		(uuid "b290d03c-ad74-4a19-944b-8bab6a8526cc")
 	)
-	(hierarchical_label "LORA_MISO"
+	(hierarchical_label "SPI1_MISO"
 		(shape bidirectional)
 		(at 308.61 100.33 0)
 		(effects
@@ -9559,29 +9477,7 @@
 		)
 		(uuid "c6cd1775-6a2b-4abc-98f5-5e7b6778b949")
 	)
-	(hierarchical_label "SENS_MOSI"
-		(shape bidirectional)
-		(at 308.61 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cb3fbae7-e0bd-40ea-b855-c18766dc8076")
-	)
-	(hierarchical_label "SENS_MISO"
-		(shape bidirectional)
-		(at 308.61 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d66144d0-f861-4978-92bf-dac5da59ef46")
-	)
-	(hierarchical_label "LORA_SCK"
+	(hierarchical_label "SPI1_SCK"
 		(shape bidirectional)
 		(at 308.61 153.67 0)
 		(effects
@@ -9592,7 +9488,7 @@
 		)
 		(uuid "f0b15bc2-9d45-4231-bf98-6d5be28cd196")
 	)
-	(hierarchical_label "LORA_MOSI"
+	(hierarchical_label "SPI1_MOSI"
 		(shape bidirectional)
 		(at 308.61 156.21 0)
 		(effects
@@ -20354,5 +20250,29 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 300.99 171.45)
+		(uuid "ea69eb4e-44a8-46a0-ae85-f4a1177a57af")
+	)
+	(no_connect
+		(at 300.99 151.13)
+		(uuid "66b607db-dd0a-4002-bd6b-6a5abee7c907")
+	)
+	(no_connect
+		(at 300.99 148.59)
+		(uuid "1f1f3691-1b71-4ebe-9914-33bc08109252")
+	)
+	(no_connect
+		(at 300.99 146.05)
+		(uuid "b818ac86-88ed-45e3-b3a9-d8efde606f2d")
+	)
+	(no_connect
+		(at 300.99 138.43)
+		(uuid "68e694de-70b7-4e68-84f4-4d3cbe52c749")
+	)
+	(no_connect
+		(at 300.99 140.97)
+		(uuid "b88d070e-a59e-4213-a540-4b41d29d9085")
 	)
 )
