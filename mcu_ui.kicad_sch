@@ -20287,4 +20287,631 @@
 		)
 		(uuid "10339d3c-75d3-4e05-bb59-357cc5ec9241")
 	)
+	(symbol
+		(lib_id "Device:R")
+		(at 340.36 289.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "870bae8f-4eeb-4949-a673-ec145a281298")
+		(property "Reference" "R54"
+			(at 342.9 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 342.9 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 340.36 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 340.36 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% 0603 ST7305 LCD_CS pull-up: LCD deselected while the nRF is in reset, so flash traffic on the shared SPIM3 bus cannot reach it"
+			(at 340.36 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 340.36 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 340.36 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "adff5036-1fb2-42de-909e-69efe0680d69")
+		)
+		(pin "2"
+			(uuid "bc32146f-4a79-4ac8-843f-70a183278bf5")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 340.36 283.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd76412d-7621-4654-acd4-025f0da50c4d")
+		(property "Reference" "#PWR952"
+			(at 340.36 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 340.36 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 283.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db7249af-50df-4760-a46f-21c32d188fc0")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR952")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 340.36 283.21) (xy 340.36 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88589ad-3024-4a97-a7d4-79770929bca6")
+	)
+	(wire
+		(pts
+			(xy 340.36 293.37) (xy 340.36 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f769f52-bbce-4ff8-8495-f6c26e0f6167")
+	)
+	(label "LCD_CS"
+		(at 340.36 295.91 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0a71ef28-e6c6-415e-b267-417bef95355e")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 350.52 289.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43e5bef9-5403-44b4-9cd9-fc9fe7d9aae3")
+		(property "Reference" "R55"
+			(at 353.06 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 353.06 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 350.52 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 350.52 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% 0603 ISM330DHCX IMU_CS pull-up: the chip drops its internal CS pull-up once I2C_disable/DEVICE_CONF are set, so this keeps it off the shared SPI1 bus while the nRF is in reset"
+			(at 350.52 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 350.52 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 350.52 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7143962-9b38-4779-93c2-ac045f04160a")
+		)
+		(pin "2"
+			(uuid "d10ad984-7691-408f-aea7-84642d92937b")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 350.52 283.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d335dd0-2ddf-490e-b917-0862f5a33d5c")
+		(property "Reference" "#PWR953"
+			(at 350.52 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 350.52 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 350.52 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 350.52 283.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "728b1968-1b12-4440-9c08-d14eb9f5f41e")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR953")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 350.52000000000004 283.21) (xy 350.52000000000004 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb23b710-89c4-4d22-b024-d3eb739aa6e7")
+	)
+	(wire
+		(pts
+			(xy 350.52000000000004 293.37) (xy 350.52000000000004 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c207f54d-b705-4804-97d4-41acfadf26b1")
+	)
+	(label "IMU_CS"
+		(at 350.52000000000004 295.91 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90a71c3d-9431-41a2-993f-99058b92654c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 360.68 289.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f4356a6-71c5-4394-a467-4ae620736262")
+		(property "Reference" "R56"
+			(at 363.22 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 363.22 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 360.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "datasheets/Vishay_CRCW_Resistors.pdf"
+			(at 360.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% 0603 SX1262 NSS pull-up: NSS has no internal pull; keeps the radio deselected and asleep (a falling NSS wakes it) while the nRF is in reset"
+			(at 360.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 360.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 360.68 289.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f2be986-5cc2-426c-9acb-904eb7236272")
+		)
+		(pin "2"
+			(uuid "cd550952-4ed2-42b7-a810-a2f2eaad8a87")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 360.68 283.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4589049d-1d52-44b4-b26a-4e4a2ada9caf")
+		(property "Reference" "#PWR954"
+			(at 360.68 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 360.68 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 283.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e3cdbd1-2358-4c00-8660-9dd02612641a")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/53cfc106-8955-4719-82f4-a5f002acee25"
+					(reference "#PWR954")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 360.68000000000006 283.21) (xy 360.68000000000006 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28b34926-4fa2-4acd-ad55-cd8c95af7f1d")
+	)
+	(wire
+		(pts
+			(xy 360.68000000000006 293.37) (xy 360.68000000000006 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9bc9c6-1efb-4ee7-83f7-d821aec03326")
+	)
+	(label "LORA_NSS"
+		(at 360.68000000000006 295.91 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fa1f934-364f-46f0-9634-8c52a41bc8a1")
+	)
 )
