@@ -1,5 +1,6 @@
 Category,Refs,Qty,Part/Value,LCSC_Unit_USD,LCSC_Ext_USD,LCSC_Notes,DigiKey_Unit_USD,DigiKey_Ext_USD,DigiKey_Notes,LCSC_Part,LCSC_Stock,LCSC_Checked
-MCU & RF,U6,1,nRF52840-QIAA-R (aQFN-73),6.7665,6.77,In stock; $6.09 at 10+,8.310,8.31,In stock; $4.40 at 3k,C190794,34627,live 2026-12-19
+MCU & RF,U6,1,NRF52840-QFAA-F-R (QFN-48),8.6403,8.64,In stock; $6.57 at 100+,,,not checked,C3606918,1982,live 2026-12-22
+MCU & RF,U15,1,TCA9535PWR (TSSOP-24 I2C GPIO expander),1.2867,1.29,In stock; $0.76 at 500+ (UMW clone C22396388 $0.51),,,not checked,C130204,13446,live 2026-12-22
 MCU & RF,AE1,1,2450AT18A100 (2.4GHz Chip Ant),0.6157,0.62,OUT OF STOCK at LCSC (ref price only),0.950,0.95,In stock ~$0.70-1.20,C89334,0,LCSC copy 2026-10-30
 MCU & RF,AE2,1,Pulse W3011 (1.575GHz GPS Chip Ant),1.0294,1.03,In stock but only ~554; $0.82 at 10+,1.450,1.45,In stock ~$1.30-1.60,C6604735,554,LCSC copy 2026-11-02
 MCU & RF,Y3,1,Epson FA-128 32MHz 8pF Crystal (2016 4-pin / ABM11W alt),0.3023,0.30,OUT OF STOCK at LCSC; min order 5,0.350,0.35,~$0.25-0.50,C17184529,0,live 2026-12-19
@@ -33,5 +34,5 @@ Discretes,D10,1,"Littelfuse SMF5.0A (5V TVS SOD-123FL, VBUS)",0.1894,0.19,In sto
 Discretes,RT1,0,SEMITEC 103AT-2 10k B3435 THT NTC (DNP: fit only for 2-wire packs),0.300,0.00,est.; not in default build,0.900,0.00,est.; not in default build,,,not re-checked 2026-12-19 (earlier estimate)
 Discretes,"D4,D6",2,Lite-On LTST-C190 0603 LEDs (Amber/Blue),0.0172,0.03,D4 LTST-C190KFKT C157740 $0.0172 @50+; D6 LTST-C190TBKT C125096 not re-priced; min order 50,0.150,0.30,~$0.10-0.25,C157740 / C125096,,"search snippets, undated"
 Passives,"L1,L3-L9 (8)",8,Inductors (Murata DFE252012F + TDK VLS252012HBU-150M + Murata LQW15AN + 0R),0.080,0.64,~$0.03-0.15,0.400,3.20,~$0.25-0.75,,,not re-checked 2026-12-19 (earlier estimate)
-Passives,C1-C3 C7-C9 C11-C17 C22-C33 C35-C41 C43-C64 C66 C69 C71-C77 (59 pop; C9/C45/C59/C64 DNP),59,Murata GRM MLCC Capacitors (0805/0603/0402 incl. 6x 1uF/25V),0.010,0.59,~$0.002-0.01,0.150,8.85,~$0.10-0.30,,,not re-checked 2026-12-19 (earlier estimate)
-Passives,R1-R7 R16-R18 R20 R22-R27 R29-R32 R35 R41-R44 R49-R53 (29 pop; R3/R32 DNP),29,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.29,~$0.001-0.005,0.100,2.90,~$0.08-0.12,,,not re-checked 2026-12-19 (earlier estimate)
+Passives,C1-C3 C7-C9 C11-C17 C22-C33 C35-C41 C43-C44 C46-C47 C50-C64 C66 C69 C71-C77 C79 (57 pop; C9/C59/C64 DNP),57,Murata GRM MLCC Capacitors (0805/0603/0402 incl. 6x 1uF/25V),0.010,0.57,~$0.002-0.01,0.150,8.55,~$0.10-0.30,,,not re-checked 2026-12-19 (earlier estimate)
+Passives,R1-R7 R18 R20 R22-R27 R29-R32 R35 R41-R44 R49-R53 R58-R65 (35 pop; R3/R32 DNP),35,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.35,~$0.001-0.005,0.100,3.50,~$0.08-0.12,,,not re-checked 2026-12-19 (earlier estimate)

@@ -63,26 +63,8 @@
 		)
 		(uuid "08a8df3e-99e9-42ce-81c2-f34fcc5edccf")
 	)
-	(wire
-		(pts
-			(xy 86.36 40.64) (xy 93.98 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09d69caf-9c91-4095-94f1-645d59f61406")
-	)
-	(wire
-		(pts
-			(xy 86.36 43.18) (xy 93.98 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "122f8848-94f0-4c3c-8f41-c145f497d225")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 254 40.64) (xy 246.38 40.64)
@@ -213,16 +195,7 @@
 		)
 		(uuid "520b16bf-e19b-44e1-b1b3-91397bef5fc0")
 	)
-	(wire
-		(pts
-			(xy 132.08 43.18) (xy 124.46 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5516cc68-608c-4b67-abae-8cdb0d797402")
-	)
+	
 	(wire
 		(pts
 			(xy 254 137.16) (xy 246.38 137.16)
@@ -343,16 +316,7 @@
 		)
 		(uuid "98ba077b-abae-4734-bca3-3c20e872370f")
 	)
-	(wire
-		(pts
-			(xy 132.08 40.64) (xy 124.46 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99d8b010-bf65-408c-b518-fb44c3844697")
-	)
+	
 	(wire
 		(pts
 			(xy 203.2 83.82) (xy 210.82 83.82)
@@ -573,16 +537,7 @@
 		)
 		(uuid "18b1ff1d-8848-4800-ae8d-a5e259c779b5")
 	)
-	(label "USB_D-"
-		(at 124.46 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1b4dc06b-780f-4cb4-8955-b7219bd4d7dc")
-	)
+	
 	(label "SPI1_MISO"
 		(at 246.38 127 180)
 		(effects
@@ -773,16 +728,7 @@
 		)
 		(uuid "86f4e258-274c-4172-be6f-0f8faf9b87d2")
 	)
-	(label "USB_D+"
-		(at 93.98 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8dcc452a-deda-4cc9-bb53-a8c95d8c1c22")
-	)
+	
 	(label "LORA_BUSY"
 		(at 210.82 78.74 0)
 		(effects
@@ -893,16 +839,7 @@
 		)
 		(uuid "bc0601ea-c179-4f8d-acba-b40b28c6dbb6")
 	)
-	(label "USB_D+"
-		(at 124.46 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bd6bb08f-25a2-428f-b7ac-c32fbca2713b")
-	)
+	
 	(label "BAT_ADC"
 		(at 93.98 50.8 0)
 		(effects
@@ -943,16 +880,7 @@
 		)
 		(uuid "dde80436-26f2-40d0-9c02-c996b6d64d3b")
 	)
-	(label "USB_D-"
-		(at 93.98 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e63c50da-5a93-4788-a212-db242c500f6c")
-	)
+	
 	(label "GPS_PWR_EN"
 		(at 210.82 66.04 0)
 		(effects
@@ -1187,26 +1115,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "USB_D+" bidirectional
-			(at 132.08 40.64 180)
-			(uuid "afdf3c50-bfec-4b46-9d28-029e0d6d2dc0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "USB_D-" bidirectional
-			(at 132.08 43.18 180)
-			(uuid "79e2cb5e-c058-4fef-9358-d09147bd598a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "CHG_STAT" input
@@ -1718,26 +1626,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "USB_D+" bidirectional
-			(at 86.36 40.64 0)
-			(uuid "a43e9287-5393-45f7-8159-2695b2fce9d0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "USB_D-" bidirectional
-			(at 86.36 43.18 0)
-			(uuid "3008b698-b8ae-4d3d-a8d9-70b635b098bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "CHG_STAT" output

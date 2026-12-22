@@ -8,6 +8,8 @@ Fails (exit 1) when:
     the listed device pins (catches wrong-pin labels, swapped or missing nets);
   * a GPIO ball not listed in the pin map is connected to anything (catches
     stray connections; spares must be listed with "spare": true);
+  * a port of the I2C GPIO expander ("expander_ref", ports in "expander") is
+    not on a net with exactly the listed device pins, or a spare port connects;
   * two peripherals in "peripherals" share one nRF52840 peripheral ID
     (e.g. SPIM0 and TWIM0 are the same hardware block).
 Export the netlist with:
@@ -90,6 +92,19 @@ def main():
             if ref == mcu and ball not in pm["pins"] and ball not in pm.get("fixed_balls", []) and len(nodes) > 1:
                 errors.append(f"{n} is connected (net '{name}') but not listed in pinmap.json")
 
+    exp_ref = pm.get("expander_ref")
+    for port, want in pm.get("expander", {}).items():
+        node = f"{exp_ref}.{want['pin']}"
+        name, nodes = by_node.get(node, (None, {node}))
+        others = nodes - {node}
+        if want.get("spare"):
+            if others:
+                errors.append(f"{exp_ref} {port} should be spare but connects to {sorted(others)} on {name}")
+            continue
+        exp = set(want["nodes"])
+        if others != exp or name.split("/")[-1] != want["net"]:
+            errors.append(f"{exp_ref} {port} {want['net']}: net '{name}' has {sorted(others)}, expected {sorted(exp)}")
+
     used = pm.get("peripherals", {})
     for pid, group in SHARED_IDS.items():
         clash = sorted(set(used) & group)
@@ -100,7 +115,8 @@ def main():
     for e in errors:
         print("FAIL:", e)
     n_ok = len(pm["pins"])
-    print(f"{n_ok} MCU pins checked, {len(used)} peripherals checked, {len(errors)} problem(s)")
+    n_exp = len(pm.get("expander", {}))
+    print(f"{n_ok} MCU pins checked, {n_exp} expander ports checked, {len(used)} peripherals checked, {len(errors)} problem(s)")
     sys.exit(1 if errors else 0)
 
 

@@ -7557,14 +7557,13 @@
 		)
 		(uuid "ff7637d6-8b1a-4997-8ed3-506fcc3b027f")
 	)
-	(hierarchical_label "USB_D-"
-		(shape bidirectional)
+	(label "USB_D-"
 		(at 144.78 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "0d7c4a3e-7bde-4885-b4cc-9ee9202ff3f3")
 	)
@@ -7579,14 +7578,13 @@
 		)
 		(uuid "119e5e54-c07d-445b-b541-d5dccaea6132")
 	)
-	(hierarchical_label "USB_D+"
-		(shape bidirectional)
+	(label "USB_D+"
 		(at 144.78 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "194a04f2-c663-4eef-a4e2-551a34d77f7f")
 	)
