@@ -14,3 +14,9 @@
 (rule "RF_50R only on F.Cu"
 	(condition "A.Type == 'Track' && A.hasNetclass('RF_50R') && A.Layer != 'F.Cu'")
 	(constraint disallow track))
+
+# Top-layer GND pour stays >= 3x the 0.21 mm dielectric away from the 50 ohm lines,
+# so they keep behaving as microstrip (not coplanar) and the 0.35 mm width still holds.
+(rule "RF_50R pour clearance"
+	(condition "A.hasNetclass('RF_50R') && B.Type == 'Zone' && B.Layer == 'F.Cu'")
+	(constraint clearance (min 0.6mm)))

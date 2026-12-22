@@ -50668,6 +50668,27 @@
 	)
 	(zone
 		(net "GND")
+		(layer "F.Cu")
+		(uuid "075d2197-2b77-4bec-be6c-a722b3ca095e")
+		(name "GND_top_pour")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0.18)
+		)
+		(min_thickness 0.15)
+		(fill yes
+			(thermal_gap 0.25)
+			(thermal_bridge_width 0.3)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 73.4 50.6) (xy 161.6 50.6) (xy 161.6 103.4) (xy 73.4 103.4)
+			)
+		)
+	)
+	(zone
+		(net "GND")
 		(layer "B.Cu")
 		(uuid "9de2d7d3-f40f-406f-bf76-2293b15f454b")
 		(hatch edge 0.5)
