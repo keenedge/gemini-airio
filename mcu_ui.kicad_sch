@@ -6872,10 +6872,6 @@
 		(at 425.45 85.09)
 		(uuid "eb1ace11-69d5-41f8-a0f6-1f88e4951149")
 	)
-	(no_connect
-		(at 199.39 173.99)
-		(uuid "f84cccbe-f2a7-42f8-993b-927a75db0100")
-	)
 	(wire
 		(pts
 			(xy 279.4 309.88) (xy 284.48 309.88)
@@ -20252,10 +20248,6 @@
 		)
 	)
 	(no_connect
-		(at 300.99 171.45)
-		(uuid "ea69eb4e-44a8-46a0-ae85-f4a1177a57af")
-	)
-	(no_connect
 		(at 300.99 151.13)
 		(uuid "66b607db-dd0a-4002-bd6b-6a5abee7c907")
 	)
@@ -20274,5 +20266,25 @@
 	(no_connect
 		(at 300.99 140.97)
 		(uuid "b88d070e-a59e-4213-a540-4b41d29d9085")
+	)
+	(label "SWO"
+		(at 199.39 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28448f1a-db63-491d-812c-aab344c9db95")
+	)
+	(label "SWO"
+		(at 300.99 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10339d3c-75d3-4e05-bb59-357cc5ec9241")
 	)
 )

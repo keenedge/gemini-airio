@@ -52,12 +52,13 @@ Pins are assigned so each bus leaves the side of `U6` that faces its device, in 
 | `AD12` | `P0.17` | `BTN_UP` | Navigation button (active low; wake from `System OFF`) |
 | `AC11`, `AD10` | `P0.16`, `P0.15` | `AUDIO_BOOST`, `AUDIO_PWM` | `PAM8904` `EN1` (high = 3x loud, low = 1x quiet) & `DIN` tone square wave |
 | `U1`, `AD8`, `AC9` | `P0.12`, `P0.13`, `P0.14` | `CHG_CE`, `CHG_PGOOD`, `CHG_STAT` | `BQ24074` charge disable (high = stop charging; `R43` keeps charging on at reset), input-present status (low = USB or solar present) & charge status (`D9` isolated) |
-| `AD22`, `AC21`, `AD20`, `AC19`, `AD16`, `AC17` | `P1.00`, `P0.25`, `P0.24`, `P0.23`, `P0.20`, `P0.21` | — | **Spare** (freed by the two-bus change; all full-speed pins, `P1.00` is also SWO). |
+| `AD22` | `P1.00` | `SWO` | Serial Wire Output trace to `J4` pin 6 (standard Cortex 10-pin SWO/TDO position); enable with the TPIU/ITM in firmware or the debugger |
+| `AC21`, `AD20`, `AC19`, `AD16`, `AC17` | `P0.25`, `P0.24`, `P0.23`, `P0.20`, `P0.21` | — | **Spare** (freed by the two-bus change; all full-speed pins). |
 | `J24`, `L24`, `Y23` | `P0.10`, `P0.09`, `P1.01` | — | **Spare.** `P0.09`/`P0.10` are the NFC pins next to `ANT`; leaving them unused means no UICR `NFCPINS` change is needed |
 | `AD2`, `AD4`, `AD6`, `AC5` | `VBUS`, `D-`, `D+`, `DECUSB` | `VBUS`, `NRF_DM`, `NRF_DP`, `NRF_DECUSB` | Native USB-FS (`0 Ω` series jumpers `R16`/`R17` + 4.7 µF `DECUSB`) |
 | `B24`, `A23`, `D2`, `F2` | `XC1`, `XC2`, `XL1`, `XL2` | `XC1`, `XC2`, `XL1`, `XL2` | 32 MHz HFXO (`Y3`) & 32.768 kHz LFXO (`Y1`) |
 | `H23`, `F23` | `ANT`, `VSS_PA` | `NRF_ANT`, `GND` | 4-component 2.4 GHz RF match → `2450AT18A100` (`AE1`) |
-| `AC24`, `AA24`, `AC13` | `SWDIO`, `SWDCLK`, `~{RESET}` | `SWDIO`, `SWDCLK`, `MCU_RST` | SWD debug & Reset button |
+| `AC24`, `AA24`, `AC13` | `SWDIO`, `SWDCLK`, `~{RESET}` | `SWDIO`, `SWDCLK`, `MCU_RST` | SWD debug & Reset button (`J4` pins 2, 4, 10; `SWO` on pin 6) |
 
 ## Project Files & Verification Status
 
