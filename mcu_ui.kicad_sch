@@ -19985,7 +19985,7 @@
 		)
 	)
 	(label "BTN_UP"
-		(at 438.15 339.09 0)
+		(at 438.15 354.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19995,7 +19995,7 @@
 		(uuid "4c7cc841-8b45-47d6-8875-f02e79998140")
 	)
 	(label "BTN_DN"
-		(at 438.15 341.63 0)
+		(at 438.15 356.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20005,7 +20005,7 @@
 		(uuid "18ba07e0-d590-45f1-9d4f-95f7f1d18f0b")
 	)
 	(label "BTN_OK"
-		(at 438.15 344.17 0)
+		(at 438.15 374.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20015,7 +20015,7 @@
 		(uuid "9d12eafd-9797-48ef-8d30-c5efbaf51e27")
 	)
 	(label "BTN_BACK"
-		(at 438.15 346.71 0)
+		(at 438.15 377.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20026,7 +20026,7 @@
 	)
 	(hierarchical_label "CHG_PGOOD"
 		(shape input)
-		(at 438.15 349.25 0)
+		(at 438.15 369.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20037,7 +20037,7 @@
 	)
 	(hierarchical_label "CHG_STAT"
 		(shape bidirectional)
-		(at 438.15 351.79 0)
+		(at 438.15 367.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20048,7 +20048,7 @@
 	)
 	(hierarchical_label "CHG_CE"
 		(shape output)
-		(at 438.15 354.33 0)
+		(at 438.15 364.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20058,7 +20058,7 @@
 		(uuid "5dca39bd-8d83-44c7-8dfc-22c74e82cdc0")
 	)
 	(label "LED_STAT"
-		(at 438.15 356.87 0)
+		(at 438.15 379.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20069,7 +20069,7 @@
 	)
 	(hierarchical_label "GPS_PWR_EN"
 		(shape bidirectional)
-		(at 438.15 361.95 0)
+		(at 438.15 346.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20080,7 +20080,7 @@
 	)
 	(hierarchical_label "GPS_RST"
 		(shape bidirectional)
-		(at 438.15 364.49 0)
+		(at 438.15 344.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20091,7 +20091,7 @@
 	)
 	(hierarchical_label "LORA_RST"
 		(shape bidirectional)
-		(at 438.15 367.03 0)
+		(at 438.15 341.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20102,7 +20102,7 @@
 	)
 	(hierarchical_label "RF_SW_PWR"
 		(shape output)
-		(at 438.15 369.57 0)
+		(at 438.15 339.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20112,7 +20112,7 @@
 		(uuid "ffdc8d12-1bf0-4e7f-b3b4-7c10a5547683")
 	)
 	(label "LCD_RST"
-		(at 438.15 372.11 0)
+		(at 438.15 349.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20122,7 +20122,7 @@
 		(uuid "369e8fa3-8c69-44f1-ace0-43e94547384d")
 	)
 	(label "AUDIO_BOOST"
-		(at 438.15 374.65 0)
+		(at 438.15 361.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20132,11 +20132,11 @@
 		(uuid "1bdf240d-3d39-46e7-9f6d-cfe5ca56f91e")
 	)
 	(no_connect
-		(at 438.15 377.19)
+		(at 438.15 351.79)
 		(uuid "1e00825a-547c-4862-8f78-55761b82d3cf")
 	)
 	(no_connect
-		(at 438.15 379.73)
+		(at 438.15 372.11)
 		(uuid "ea0e1eed-fa8a-4808-a8e9-af515785bdb1")
 	)
 	(label "I2C_SDA"
