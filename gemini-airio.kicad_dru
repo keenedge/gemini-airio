@@ -20,3 +20,12 @@
 (rule "RF_50R pour clearance"
 	(condition "A.hasNetclass('RF_50R') && B.Type == 'Zone' && B.Layer == 'F.Cu'")
 	(constraint clearance (min 0.6mm)))
+
+# Via-in-pad on the nRF52840 aQFN-73 (U6) inner ring: 0.35 mm via / 0.2 mm drill, 0.075 mm annular ring.
+# Adjacent inner-ring pads are on a 0.5 mm pitch, so a 0.4 mm via would leave only 0.1 mm between vias.
+# These vias sit inside SMD pads and MUST be ordered with JLCPCB "Via-in-pad / POFV" (epoxy filled + copper capped);
+# JLCPCB's POFV range is 0.2-0.5 mm drill with >= 0.05 mm (0.075 mm preferred) annular ring.
+(rule "U6 via-in-pad (JLCPCB POFV)"
+	(condition "A.Type == 'Via' && A.intersectsCourtyard('U6')")
+	(constraint via_diameter (min 0.35mm))
+	(constraint annular_width (min 0.075mm)))
