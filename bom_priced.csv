@@ -6,25 +6,23 @@ Sensors,U8,1,MS5611-01BA03 (Baro),6.1944,6.19,In stock; $5.56 at 10+,12.250,12.2
 Sensors,U9,1,ISM330DHCXTR (6-Axis IMU),5.5086,5.51,In stock; $4.72 at 10+,8.850,8.85,In stock,C2655101,4200,live 2026-12-19
 Sensors,U10,1,LIS3MDLTR (3-Axis Mag),3.7973,3.80,In stock (~1.6k); ST lists LIS3MDL as NRND,3.100,3.10,In stock,C478483,1637,LCSC copy 2026-10-27
 Storage,U14,1,W25Q128JVSIQ (16 MB SPI NOR flash; SOIC-8 208 mil),2.1041,2.10,In stock; $1.83 at 10+,5.990,5.99,$5.44 cut tape; $4.69 at 100 (T&R),C97521,2660,LCSC copy 2026-12-17
-Power,U1,1,BQ24074RGTR (Solar/USB Charger),2.2794,2.28,In stock; $2.00 at 10+,4.450,4.45,~$3.85-5.05,C54313,6247,LCSC copy 2026-12-09
+Power,U1,1,BQ24074RGTR (USB Charger),2.2794,2.28,In stock; $2.00 at 10+,4.450,4.45,~$3.85-5.05,C54313,6247,LCSC copy 2026-12-09
 Power,U4,1,TPS63031DSKR (3.3V Buck-Boost),1.1767,1.18,In stock; $0.95 at 10+,3.850,3.85,~$3.85-6.18,C15516,7627,LCSC copy 2026-11-06
 Audio,U7,1,PAM8904JER (Piezo Driver; 3x charge pump; U-QFN3030-16),0.8497,0.85,In stock; $0.69 at 10+,0.900,0.90,est. (not quoted),C531140,5800,live 2026-12-19
 Audio,BZ1,1,PKLCS1212E4001-R1 (Piezo),1.0423,1.04,OUT OF STOCK at LCSC (ref price); DigiKey shows Last Time Buy,1.600,1.60,In stock ~$1.24-1.99,C113159,0,LCSC copy 2026-12-08
 Connectors,J1,1,USB4105 (USB-C 16P),1.2948,1.29,OUT OF STOCK at LCSC (ref price),1.150,1.15,In stock,C3020560,0,LCSC copy 2026-12-14
-Connectors,"J2,J9",2,JST S2B-PH-K-S (2-pin right-angle TH Solar L/R),0.0300,0.06,est. (not re-quoted; LCSC part number to confirm),0.180,0.36,est. (not re-quoted),,,not re-checked 2026-12-21
-Connectors,J3,1,JST S3B-PH-K-S (3-pin right-angle TH LiPo: BAT+/GND/NTC),0.0300,0.03,est. (not re-quoted; LCSC part number to confirm),0.200,0.20,est. (not re-quoted),,,not re-checked 2026-12-21
+Connectors,J3,1,JST S2B-PH-K-S (2-pin right-angle TH LiPo: BAT+/GND),0.0300,0.03,est. (not re-quoted; LCSC part number to confirm),0.180,0.18,est. (not re-quoted),,,not re-checked 2026-12-24
 Connectors,J4,1,"Sullins GRPB052MWCN-RC 2x05 1.27mm right-angle TH header (SWD)",,,"not on LCSC as far as checked; DigiKey part",,,"est. (not re-quoted)",,,not re-checked 2026-12-21
 Connectors,J5,1,Amphenol F32Q 24-pin 0.5mm FPC (ST7305),0.4500,0.45,Not found at LCSC; old estimate kept,1.050,1.05,In stock ~$0.90-1.20,,,searched 2026-12-19
 Connectors,J7,1,U.FL-R-SMT-1 (J7 optional ext. GNSS),0.2088,0.21,In stock; min order 5,1.500,1.50,~$1.33-2.54,C88373,44615,LCSC copy 2026-12-12
 Switches,SW3-SW6,4,APEM MJTP1250 6x3.5mm THT tactile (5.0mm actuator; front),0.3600,1.44,est. (not found at LCSC; use DigiKey price),0.360,1.44,"DigiKey ~4.9k in stock, $0.36 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
 Switches,SW2,1,C&K PTS645VL39-2 LFS 6x6mm THT right-angle tactile (side-press reset; back; bottom edge),0.3500,0.35,est. (exact part not found at LCSC; use DigiKey price),0.350,0.35,"DigiKey CKN9103-ND, ~13k-34k in stock, ~$0.35 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
 Discretes,"Q4,Q5",2,AO3401A (P-MOSFET: GNSS switch + reverse-battery),0.0795,0.16,In stock; min order 5,0.480,0.96,~$0.35-0.60,C15127,1211945,live 2026-12-19
-Discretes,"D1,D2,D8",3,ROHM RB160M-40TR (40V 1A Low-Leakage Schottky SOD-123F),0.0954,0.29,In stock; min order 5; ROHM lists RB160M-40 as NRND (suggests RBR1MM40ATR),0.550,1.65,~$0.45-0.65,C123003,73580,live 2026-12-19
 Discretes,"D7,D9",2,STMicro BAT54ZFILM (30V 200mA Schottky SOD-123),0.0300,0.06,BAT54ZFILM not listed at LCSC; DigiKey shows it obsolete. Old estimate kept,0.250,0.50,~$0.18-0.35,,,searched 2026-12-19
 Discretes,D3,1,"PRTR5V0U2X,215 (USB ESD)",0.2711,0.27,In stock; min order 5,0.600,0.60,~$0.40-0.80,C12333,76430,LCSC copy 2026-11-09
 Discretes,D10,1,"Littelfuse SMF5.0A (5V TVS SOD-123FL, VBUS)",0.1894,0.19,In stock; min order 5,0.400,0.40,est. (not re-quoted),C151296,5635,LCSC copy 2026-11-19
-Discretes,RT1,0,SEMITEC 103AT-2 10k B3435 THT NTC (DNP: fit only for 2-wire packs),0.300,0.00,est.; not in default build,0.900,0.00,est.; not in default build,,,not re-checked 2026-12-19 (earlier estimate)
+Discretes,RT1,1,Murata NCP18XH103F03RB 10k 1% B3380 0603 NTC (onboard battery temp),0.0200,0.02,est. (not re-quoted; LCSC part number to confirm),0.100,0.10,est. (not re-quoted),,,not re-checked 2026-12-24
 Discretes,"D4,D6",2,Lite-On LTST-C190 0603 LEDs (Amber/Blue),0.0172,0.03,D4 LTST-C190KFKT C157740 $0.0172 @50+; D6 LTST-C190TBKT C125096 not re-priced; min order 50,0.150,0.30,~$0.10-0.25,C157740 / C125096,,"search snippets, undated"
 Passives,"L1,L9",2,Inductors (Murata DFE252012F + 0R),0.080,0.16,~$0.03-0.15,0.400,0.80,~$0.25-0.75,,,not re-checked 2026-12-19 (earlier estimate)
 Passives,C1 C2 C3 C7 C8 C9 C11 C12 C16 C17 C22 C23 C24 C25 C26 C27 C28 C29 C30 C32 C43 C54 C55 C56 C57 C58 C59 C60 C61 C69 C71 C72 C73 C74 C75 C76 C77 (35 pop; C9/C59 DNP),35,Murata GRM MLCC Capacitors (0805/0603/0402 incl. 6x 1uF/25V),0.010,0.35,~$0.002-0.01,0.150,5.25,~$0.10-0.30,,,not re-checked 2026-12-19 (earlier estimate)
-Passives,R1-R7 R16-R18 R20 R22-R25 R27 R29-R32 R41-R44 R49-R53 R59-R62 (31 pop; R3/R32 DNP),31,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.31,~$0.001-0.005,0.100,3.10,~$0.08-0.12,,,not re-checked 2026-12-19 (earlier estimate)
+Passives,R1 R2 R4-R7 R16-R18 R20 R22-R25 R27 R29-R32 R41-R44 R49-R53 R59-R62 (31 pop; R32 DNP),31,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.31,~$0.001-0.005,0.100,3.10,~$0.08-0.12,,,not re-checked 2026-12-19 (earlier estimate)

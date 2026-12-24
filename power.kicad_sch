@@ -5,7 +5,7 @@
 	(uuid "f74b5c1f-79ea-43b7-9176-034e557feb37")
 	(paper "A3")
 	(title_block
-		(title "Gemini AirIO - Power, Solar, USB-C, LiPo & Regulators")
+		(title "Gemini AirIO - Power, USB-C, LiPo & Regulators")
 		(date "2026-12-13")
 		(rev "v2.0")
 		(company "Gemini AirIO")
@@ -1992,193 +1992,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5978,7 +5791,7 @@
 		)
 		(uuid "2576c771-b9b8-4ae0-bc34-7d0f5ea8b81b")
 	)
-	(text "J3 pack options (BQ24074 TS sees ONE 10k NTC):\nDEFAULT BUILD (RT1 DNP) NEEDS A 3-WIRE NTC PACK OR IT WILL NOT CHARGE\na) 3-wire pack with NTC: J3 pin 3 = NTC, RT1 DNP\nb) 2-wire pack: plugs into J3 pins 1-2, fit RT1 (under the cell)\nNever fit RT1 with an NTC pack: 2 NTCs in parallel move the\ncold cut-off to about -15 C. With no NTC at all (TS open) charging never starts.\nQ5: reversed pack is blocked. D10: VBUS clamp, place at J1."
+	(text "Battery: 2-wire 1S protected pack on J3 (1 = BAT+, 2 = GND), no pack NTC.\nRT1 (10k NTC, always fitted) is the only thermistor on BQ24074 TS.\nThe TS pin sources ~75 uA itself, so there is no bias resistor:\nkeep the U1_TS trace short and away from switching nodes.\nRT1 layout: F.Cu island + tented thermal vias to a B.Cu pad under the pouch,\nall-layer keep-out ring, single 0.15 mm neck to GND.\nQ5: reversed pack is blocked. D10: VBUS clamp, place at J1."
 		(exclude_from_sim no)
 		(at 304.546 214.376 0)
 		(effects
@@ -5989,7 +5802,7 @@
 		)
 		(uuid "4637b54a-c3e9-435f-9e4c-658333623a30")
 	)
-	(text "1S PROTECTED LIPO CONNECTOR + BATTERY ADC DIVIDER"
+	(text "1S LIPO CONNECTOR (2-PIN) + RT1 NTC + BATTERY ADC"
 		(exclude_from_sim no)
 		(at 299.212 115.316 0)
 		(effects
@@ -6001,7 +5814,7 @@
 		)
 		(uuid "4dcc236f-6477-49f9-8e3e-629da721e086")
 	)
-	(text "USB-C + SOLAR INPUT & OR-ING"
+	(text "USB-C INPUT"
 		(exclude_from_sim no)
 		(at 31.75 31.75 0)
 		(effects
@@ -6013,7 +5826,7 @@
 		)
 		(uuid "8910f135-ced5-4fe7-87e5-4d76d274f51f")
 	)
-	(text "BQ24074 SOLAR/USB POWER-PATH LIPO CHARGER"
+	(text "BQ24074 USB POWER-PATH LIPO CHARGER"
 		(exclude_from_sim no)
 		(at 156.21 100.33 0)
 		(effects
@@ -6056,12 +5869,6 @@
 		(uuid "7bfb84da-7369-4190-97cc-132c4988d1dc")
 	)
 	(junction
-		(at 129.54 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f4f63c6-b946-4158-9eb8-1790255fe9a1")
-	)
-	(junction
 		(at 140.97 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6090,12 +5897,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ad3ac111-c372-42e4-bbc5-de094f907b50")
-	)
-	(junction
-		(at 129.54 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b64938d1-8258-49f2-ad97-63363c37f396")
 	)
 	(junction
 		(at 67.31 67.31)
@@ -6190,16 +5991,6 @@
 			(type default)
 		)
 		(uuid "00ecb2c5-b5f6-4e3e-9bc1-3c9b77dd005a")
-	)
-	(wire
-		(pts
-			(xy 101.6 129.54) (xy 115.57 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04624a8c-28e8-49f7-af65-cdcf4cfd8fc3")
 	)
 	(wire
 		(pts
@@ -6333,16 +6124,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 129.54) (xy 129.54 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "274cfd0a-27b9-4bfe-b752-ae3ada586443")
-	)
-	(wire
-		(pts
 			(xy 241.3 172.72) (xy 243.84 172.72)
 		)
 		(stroke
@@ -6463,16 +6244,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 144.78) (xy 115.57 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "444c93ec-0a3e-419d-9773-9583c92d2a17")
-	)
-	(wire
-		(pts
 			(xy 295.91 67.31) (xy 295.91 72.39)
 		)
 		(stroke
@@ -6510,16 +6281,6 @@
 			(type default)
 		)
 		(uuid "49c8fcda-8858-492f-a000-ca623c6ea7e2")
-	)
-	(wire
-		(pts
-			(xy 129.54 129.54) (xy 129.54 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d244ee8-5b1a-45ab-8b6e-4186ac085486")
 	)
 	(wire
 		(pts
@@ -6943,16 +6704,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 144.78) (xy 129.54 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "942dae12-bf24-49a6-9df1-4022c38f1519")
-	)
-	(wire
-		(pts
 			(xy 342.9 133.35) (xy 342.9 146.05)
 		)
 		(stroke
@@ -7063,16 +6814,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 129.54) (xy 129.54 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f03ae77-11d7-41f1-aa6d-fab886d8cc6e")
-	)
-	(wire
-		(pts
 			(xy 320.04 143.51) (xy 320.04 138.43)
 		)
 		(stroke
@@ -7080,16 +6821,6 @@
 			(type default)
 		)
 		(uuid "a5e52dc0-f94f-494b-bb23-cb8116a0b4f3")
-	)
-	(wire
-		(pts
-			(xy 101.6 132.08) (xy 105.41 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a84249b9-d5e6-429a-9c1d-fda7c45308b1")
 	)
 	(wire
 		(pts
@@ -7153,16 +6884,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 153.67) (xy 226.06 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b93132de-fd99-4df7-a084-6f5c0b45b328")
-	)
-	(wire
-		(pts
 			(xy 379.73 52.07) (xy 369.57 52.07)
 		)
 		(stroke
@@ -7170,16 +6891,6 @@
 			(type default)
 		)
 		(uuid "bb884450-204b-4293-860a-740b393caebd")
-	)
-	(wire
-		(pts
-			(xy 325.12 165.1) (xy 322.58 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf2812af-59e9-4998-84be-d502a8ed2823")
 	)
 	(wire
 		(pts
@@ -7253,16 +6964,6 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 162.56) (xy 325.12 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc004706-52ff-4fb0-b931-56ee31dfb12c")
-	)
-	(wire
-		(pts
 			(xy 220.98 182.88) (xy 213.36 182.88)
 		)
 		(stroke
@@ -7333,16 +7034,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 113.03) (xy 140.97 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc9e4a66-d91d-4158-919f-85d856dbb19c")
-	)
-	(wire
-		(pts
 			(xy 191.77 135.89) (xy 191.77 116.84)
 		)
 		(stroke
@@ -7383,16 +7074,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 153.67) (xy 215.9 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7832783-a4fb-4b0a-bdff-eb2a596cadef")
-	)
-	(wire
-		(pts
 			(xy 331.47 80.01) (xy 334.01 80.01)
 		)
 		(stroke
@@ -7400,16 +7081,6 @@
 			(type default)
 		)
 		(uuid "e7b5da94-0884-47b2-a8fc-b4a6af8fa42e")
-	)
-	(wire
-		(pts
-			(xy 101.6 147.32) (xy 105.41 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e88db6a6-644e-442a-94a7-606c4ad2484f")
 	)
 	(wire
 		(pts
@@ -7501,26 +7172,6 @@
 		)
 		(uuid "fceba19f-02a6-4510-89f7-8ba854cb1da4")
 	)
-	(label "J2_PIN1"
-		(at 102.87 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1310ad1b-3b62-412c-9e02-06176863c5c6")
-	)
-	(label "VIN_CHG"
-		(at 144.78 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "36dde339-e60e-4d11-81f7-76e7842a5d5c")
-	)
 	(label "J1_CC2"
 		(at 90.17 44.45 90)
 		(effects
@@ -7551,16 +7202,6 @@
 		)
 		(uuid "564850b0-3d8f-4b8b-bcf7-e2f8909f2647")
 	)
-	(label "U1_TS"
-		(at 207.01 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "57e9cfe3-bf5b-4e95-9f47-f8f3a4c43f6d")
-	)
 	(label "U4_L1"
 		(at 323.85 62.23 180)
 		(effects
@@ -7570,16 +7211,6 @@
 			(justify right bottom)
 		)
 		(uuid "6c27f6b4-c8ce-4672-b8d6-acc3d51bc428")
-	)
-	(label "U1_TS"
-		(at 321.31 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "75864c48-9943-4a2e-87d6-ad72552edb6d")
 	)
 	(label "VSYS"
 		(at 273.05 58.42 90)
@@ -7600,16 +7231,6 @@
 			(justify left bottom)
 		)
 		(uuid "a64b7ee2-787d-472a-9a96-01f79b4a7fa6")
-	)
-	(label "J9_PIN1"
-		(at 102.87 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "adb8be25-d0e8-47ca-8948-ba4a3af2323e")
 	)
 	(label "J1_CC2"
 		(at 67.31 59.69 0)
@@ -8006,184 +7627,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 114.3 116.84 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "134b5320-3bf1-47d0-a504-260e9bcbbeae")
-		(property "Reference" "D1"
-			(at 114.3 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB160M-40TR"
-			(at 114.3 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/RB160M-40.pdf"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ROHM RB160M-40TR 40V 1A Low-Leakage Schottky Diode (PMDU / SOD-123FL)"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ROHM Semiconductor"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RB160M-40TR"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "587fa3e3-ac2d-4530-ace9-961bae631d37")
-		)
-		(pin "2"
-			(uuid "a95efb1c-ea4d-44aa-9ad6-3b0f8c52fa3f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 105.41 147.32 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "147add4b-4ce2-4bc3-b562-1b67000d0f89")
-		(property "Reference" "#PWR013"
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1da336e-bb2d-4e66-a46f-412d597a3f62")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VBUS")
 		(at 72.39 52.07 0)
 		(unit 1)
@@ -8507,108 +7950,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 96.52 144.78 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bdf68a6-97c7-4e2f-817a-c45415361a3d")
-		(property "Reference" "J9"
-			(at 96.52 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SOLAR_RIGHT"
-			(at 87.122 146.558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/JST_PH.pdf"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, right solar panel, B.Cu, opening faces the board centre (away from the bottom edge)"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "S2B-PH-K-S"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4400dc8-da9a-451c-8d05-c01bc72c3ed4")
-		)
-		(pin "2"
-			(uuid "b979fd65-dde6-4dc0-89fe-d1671b6b415f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -8946,82 +8287,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 140.97 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2201daa2-4d81-408e-80c9-523bc7b1b95f")
-		(property "Reference" "#FLG015"
-			(at 140.97 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 140.97 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 140.97 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 140.97 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b482845-f6d8-49b0-a544-c1cf2bf902c0")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#FLG015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 359.41 63.5 0)
 		(unit 1)
@@ -9220,108 +8485,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 96.52 129.54 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cc38e0f-d3db-492a-bf0e-a965ab6a6b74")
-		(property "Reference" "J2"
-			(at 96.52 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SOLAR_LEFT"
-			(at 88.392 130.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/JST_PH.pdf"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, left solar panel, B.Cu, opening faces the board centre (away from the top edge)"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "S2B-PH-K-S"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b436b07c-b02f-46b6-8db8-f5a33567aa46")
-		)
-		(pin "2"
-			(uuid "ebdb3c72-36f0-47ef-b8f6-1c28e283538f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -9794,7 +8957,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "40a051a5-8b70-44cf-b2da-fac4c9c70a7f")
 		(property "Reference" "RT1"
 			(at 299.974 171.45 0)
@@ -9807,7 +8970,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k B3435"
+		(property "Value" "10k B3380"
 			(at 295.148 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9818,7 +8981,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "airio_local:NTC_Bead_D1.8mm_L4.0mm_P2.54mm_Horizontal"
+		(property "Footprint" "airio_local:NTC_0603_ThermalIsland"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9829,7 +8992,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semitec-global.com/"
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=NCP18XH103F03RB"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9840,7 +9003,7 @@
 				)
 			)
 		)
-		(property "Description" "10k B3435 NTC bead thermistor, through-hole on B.Cu under the LiPo pouch, bead touching the cell. Fit ONLY when the pack has no NTC (never both)."
+		(property "Description" "10k 1% B3380 0603 NTC (always fitted) for BQ24074 TS, on F.Cu on a GND copper island tied by tented thermal vias to a B.Cu pad under the LiPo pouch. Island is isolated from the pours by an all-layer keep-out ring and joins GND only through one 0.15 mm (6 mil) neck."
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9851,7 +9014,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SEMITEC"
+		(property "Manufacturer" "Murata"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9862,7 +9025,7 @@
 				)
 			)
 		)
-		(property "MPN" "103AT-2"
+		(property "MPN" "NCP18XH103F03RB"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10552,7 +9715,7 @@
 				)
 			)
 		)
-		(property "Description" "TI BQ24074RGTR 1.5A USB/Solar 1S Li-Ion Charger with VIN-DPM & Power-Path, VQFN-16"
+		(property "Description" "TI BQ24074RGTR 1.5A USB 1S Li-Ion Charger with VIN-DPM & Power-Path, VQFN-16"
 			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11456,107 +10619,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 119.38 144.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8bee8360-d47b-4ead-9071-ca8d8f6c6165")
-		(property "Reference" "D8"
-			(at 119.38 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB160M-40TR"
-			(at 119.38 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 119.38 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/RB160M-40.pdf"
-			(at 119.38 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ROHM RB160M-40TR 40V 1A Low-Leakage Schottky Diode (PMDU / SOD-123FL)"
-			(at 119.38 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ROHM Semiconductor"
-			(at 119.38 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RB160M-40TR"
-			(at 119.38 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d611a0b1-4ce5-43a8-99bd-38deae19c7ac")
-		)
-		(pin "2"
-			(uuid "8311048e-ada3-43d8-8ac5-a7f66bda5ec2")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 168.91 176.53 0)
 		(unit 1)
@@ -11989,284 +11051,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 226.06 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9fe565aa-5d66-4876-a011-14e243c30f55")
-		(property "Reference" "#PWR021"
-			(at 226.06 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eacbb0f4-80c6-499c-bc6d-81454ff187bb")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 219.71 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a24cc64f-f9b4-4b10-a3dd-d74310a18d16")
-		(property "Reference" "R3"
-			(at 215.9 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k DNP"
-			(at 223.52 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Optional 10k through-hole (axial 0204, top side) DNP bypass on U1 TS: fit only to charge with no NTC at all (bench testing)"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "DNP"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a90d7f1-df93-43fa-b8f7-a75abc502af7")
-		)
-		(pin "2"
-			(uuid "fe2f8062-796d-42a5-b7d7-a1c2dcaa986e")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 119.38 129.54 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a37b0a9a-345d-40c8-861e-3bd5349d0a8f")
-		(property "Reference" "D2"
-			(at 119.38 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB160M-40TR"
-			(at 119.38 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/RB160M-40.pdf"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ROHM RB160M-40TR 40V 1A Low-Leakage Schottky Diode (PMDU / SOD-123FL)"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ROHM Semiconductor"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RB160M-40TR"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c0721b4-357b-40ad-9164-83c97a00c11f")
-		)
-		(pin "2"
-			(uuid "9605e277-29c1-4195-b25c-c9261e071241")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 355.6 166.37 0)
 		(unit 1)
@@ -12691,83 +11475,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR806")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 105.41 132.08 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b1dac96e-6a31-4622-97a7-45bd82d65de9")
-		(property "Reference" "#PWR012"
-			(at 105.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da135f70-8304-4e64-ab81-3b6875c52e50")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -13210,8 +11917,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 330.2 162.56 0)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 330.2 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13231,8 +11938,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LIPO_1S_NTC"
-			(at 326.39 170.18 0)
+		(property "Value" "LIPO_1S"
+			(at 326.39 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13242,8 +11949,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
-			(at 330.2 162.56 0)
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13254,7 +11961,7 @@
 			)
 		)
 		(property "Datasheet" "datasheets/JST_PH.pdf"
-			(at 330.2 162.56 0)
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13264,8 +11971,8 @@
 				)
 			)
 		)
-		(property "Description" "JST S3B-PH-K-S 3-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery along the long board edge (+X): 1 = BAT+ (via Q5), 2 = GND, 3 = pack 10k NTC to GND (leave open on 2-wire packs and fit RT1)"
-			(at 330.2 162.56 0)
+		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery along the long board edge (+X): 1 = BAT+ (via Q5), 2 = GND. No NTC pin: battery temperature comes from the onboard RT1."
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13276,7 +11983,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 330.2 162.56 0)
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13286,8 +11993,8 @@
 				)
 			)
 		)
-		(property "MPN" "S3B-PH-K-S"
-			(at 330.2 162.56 0)
+		(property "MPN" "S2B-PH-K-S"
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13302,9 +12009,6 @@
 		)
 		(pin "2"
 			(uuid "60802e4c-01b6-4f29-b4da-0061cfd41473")
-		)
-		(pin "3"
-			(uuid "d4777cfc-4af1-4dca-b112-b9333e24b3ae")
 		)
 		(instances
 			(project "gemini-airio"
@@ -14876,5 +13580,65 @@
 			(justify left)
 		)
 		(uuid "c85861cd-0801-474a-91f9-e26bbda391b6")
+	)
+	(wire
+		(pts
+			(xy 110.49 116.84) (xy 118.11 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91bb35ef-4390-4f4d-9a91-74ddd8832e45")
+	)
+	(wire
+		(pts
+			(xy 204.47 153.67) (xy 210.82 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7813b89-77aa-4e4e-b944-41691d2c87f5")
+	)
+	(label "U1_TS"
+		(at 210.82 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d817f60c-0a1f-4d3b-bf5d-41026d4abed0")
+	)
+	(wire
+		(pts
+			(xy 325.12 162.56) (xy 322.58 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3586da73-b239-4143-903e-f3dfce3d0d9c")
+	)
+	(wire
+		(pts
+			(xy 322.58 162.56) (xy 322.58 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0bd5f38-4a72-499a-9e77-b68158e323ce")
+	)
+	(label "U1_TS"
+		(at 308.61 162.56 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "557561f3-025e-4a67-b502-2214083d8d6d")
 	)
 )
