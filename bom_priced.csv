@@ -1,14 +1,7 @@
 Category,Refs,Qty,Part/Value,LCSC_Unit_USD,LCSC_Ext_USD,LCSC_Notes,DigiKey_Unit_USD,DigiKey_Ext_USD,DigiKey_Notes,LCSC_Part,LCSC_Stock,LCSC_Checked
-MCU & RF,U6,1,nRF52840-QIAA-R (aQFN-73),6.7665,6.77,In stock; $6.09 at 10+,8.310,8.31,In stock; $4.40 at 3k,C190794,34627,live 2026-12-19
-MCU & RF,AE1,1,2450AT18A100 (2.4GHz Chip Ant),0.6157,0.62,OUT OF STOCK at LCSC (ref price only),0.950,0.95,In stock ~$0.70-1.20,C89334,0,LCSC copy 2026-10-30
+MCU & RF,U6,1,Heltec HT-N5262M-HF (nRF52840 + SX1262 module),,,not checked at LCSC,,,Heltec store $14.90 (seen 2026-12-24; before shipping),,,
 MCU & RF,AE2,1,Pulse W3011 (1.575GHz GPS Chip Ant),1.0294,1.03,In stock but only ~554; $0.82 at 10+,1.450,1.45,In stock ~$1.30-1.60,C6604735,554,LCSC copy 2026-11-02
-MCU & RF,Y3,1,Epson FA-128 32MHz 8pF Crystal (2016 4-pin / ABM11W alt),0.3023,0.30,OUT OF STOCK at LCSC; min order 5,0.350,0.35,~$0.25-0.50,C17184529,0,live 2026-12-19
-MCU & RF,U15,1,TCA9535PWR (TSSOP-24 I2C GPIO expander),1.2867,1.29,In stock; $0.76 at 500+ (UMW clone C22396388 $0.51),,,not checked,C130204,13446,live 2026-12-22
-MCU & RF,U12,1,SX1262IMLTRT (LoRa),3.2161,3.22,In stock; $2.76 at 10+,9.040,9.04,In stock,C191341,20155,live 2026-12-19
 MCU & RF,U11,1,MAX-M10S-00B (GNSS),10.9624,10.96,In stock (~1.3k); $10.71 at 10+,11.150,11.15,In stock,C4153167,1258,LCSC copy 2026-12-09
-MCU & RF,FL1,1,0900FM15K0039001E (868/915 IPD),0.9977,1.00,Only 5 in stock at LCSC; $0.82 at 10+,1.100,1.10,In stock ~$0.70-1.50,C7434807,5,LCSC copy 2026-11-25
-MCU & RF,U13,1,BGS12WN6E6327 (RF Switch),0.2924,0.29,In stock; min order 5,0.650,0.65,In stock ~$0.50-0.80,C534203,27575,live 2026-12-19
-MCU & RF,Y2,1,Epson TG2520SMN 32.0000M-ECGNNM0 (32MHz 1.8V TCXO; +/-0.5ppm -40 to +85C; 2520 4-pad),0.7600,0.76,Not stocked at LCSC (only the -TCGNNMB variant is listed); est. from DigiKey,0.760,0.76,DigiKey 3826 in stock,,,searched 2026-12-19
 Sensors,U8,1,MS5611-01BA03 (Baro),6.1944,6.19,In stock; $5.56 at 10+,12.250,12.25,In stock ~$12.25-19.66,C15639,3152,LCSC copy 2026-12-14
 Sensors,U9,1,ISM330DHCXTR (6-Axis IMU),5.5086,5.51,In stock; $4.72 at 10+,8.850,8.85,In stock,C2655101,4200,live 2026-12-19
 Sensors,U10,1,LIS3MDLTR (3-Axis Mag),3.7973,3.80,In stock (~1.6k); ST lists LIS3MDL as NRND,3.100,3.10,In stock,C478483,1637,LCSC copy 2026-10-27
@@ -22,7 +15,7 @@ Connectors,"J2,J9",2,JST S2B-PH-K-S (2-pin right-angle TH Solar L/R),0.0300,0.06
 Connectors,J3,1,JST S3B-PH-K-S (3-pin right-angle TH LiPo: BAT+/GND/NTC),0.0300,0.03,est. (not re-quoted; LCSC part number to confirm),0.200,0.20,est. (not re-quoted),,,not re-checked 2026-12-21
 Connectors,J4,1,"Sullins GRPB052MWCN-RC 2x05 1.27mm right-angle TH header (SWD)",,,"not on LCSC as far as checked; DigiKey part",,,"est. (not re-quoted)",,,not re-checked 2026-12-21
 Connectors,J5,1,Amphenol F32Q 24-pin 0.5mm FPC (ST7305),0.4500,0.45,Not found at LCSC; old estimate kept,1.050,1.05,In stock ~$0.90-1.20,,,searched 2026-12-19
-Connectors,"J7,J8",2,U.FL-R-SMT-1 (J7 optional ext. GNSS; J8 radio antenna - required),0.2088,0.42,In stock; min order 5,1.500,3.00,~$1.33-2.54,C88373,44615,LCSC copy 2026-12-12
+Connectors,J7,1,U.FL-R-SMT-1 (J7 optional ext. GNSS),0.2088,0.21,In stock; min order 5,1.500,1.50,~$1.33-2.54,C88373,44615,LCSC copy 2026-12-12
 Switches,SW3-SW6,4,APEM MJTP1250 6x3.5mm THT tactile (5.0mm actuator; front),0.3600,1.44,est. (not found at LCSC; use DigiKey price),0.360,1.44,"DigiKey ~4.9k in stock, $0.36 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
 Switches,SW2,1,C&K PTS645VL39-2 LFS 6x6mm THT right-angle tactile (side-press reset; back; bottom edge),0.3500,0.35,est. (exact part not found at LCSC; use DigiKey price),0.350,0.35,"DigiKey CKN9103-ND, ~13k-34k in stock, ~$0.35 @1 (search snippet 2026-12-21)",,,search snippet 2026-12-21
 Discretes,"Q4,Q5",2,AO3401A (P-MOSFET: GNSS switch + reverse-battery),0.0795,0.16,In stock; min order 5,0.480,0.96,~$0.35-0.60,C15127,1211945,live 2026-12-19
@@ -32,6 +25,6 @@ Discretes,D3,1,"PRTR5V0U2X,215 (USB ESD)",0.2711,0.27,In stock; min order 5,0.60
 Discretes,D10,1,"Littelfuse SMF5.0A (5V TVS SOD-123FL, VBUS)",0.1894,0.19,In stock; min order 5,0.400,0.40,est. (not re-quoted),C151296,5635,LCSC copy 2026-11-19
 Discretes,RT1,0,SEMITEC 103AT-2 10k B3435 THT NTC (DNP: fit only for 2-wire packs),0.300,0.00,est.; not in default build,0.900,0.00,est.; not in default build,,,not re-checked 2026-12-19 (earlier estimate)
 Discretes,"D4,D6",2,Lite-On LTST-C190 0603 LEDs (Amber/Blue),0.0172,0.03,D4 LTST-C190KFKT C157740 $0.0172 @50+; D6 LTST-C190TBKT C125096 not re-priced; min order 50,0.150,0.30,~$0.10-0.25,C157740 / C125096,,"search snippets, undated"
-Passives,"L1,L3-L9 (8)",8,Inductors (Murata DFE252012F + TDK VLS252012HBU-150M + Murata LQW15AN + 0R),0.080,0.64,~$0.03-0.15,0.400,3.20,~$0.25-0.75,,,not re-checked 2026-12-19 (earlier estimate)
-Passives,C1-C3 C7-C9 C11-C13 C16 C17 C22-C33 C35-C41 C43-C64 C66 C69 C71-C78 (58 pop; C9/C45/C59/C64 DNP),58,Murata GRM MLCC Capacitors (0805/0603/0402 incl. 6x 1uF/25V),0.010,0.58,~$0.002-0.01,0.150,8.70,~$0.10-0.30,,,not re-checked 2026-12-19 (earlier estimate)
-Passives,R1-R7 R16-R18 R20 R22-R27 R29-R32 R35 R41-R44 R49-R62 (38 pop; R3/R32 DNP),38,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.38,~$0.001-0.005,0.100,3.80,~$0.08-0.12,,,not re-checked 2026-12-19 (earlier estimate)
+Passives,"L1,L9",2,Inductors (Murata DFE252012F + 0R),0.080,0.16,~$0.03-0.15,0.400,0.80,~$0.25-0.75,,,not re-checked 2026-12-19 (earlier estimate)
+Passives,C1 C2 C3 C7 C8 C9 C11 C12 C16 C17 C22 C23 C24 C25 C26 C27 C28 C29 C30 C32 C43 C54 C55 C56 C57 C58 C59 C60 C61 C69 C71 C72 C73 C74 C75 C76 C77 (35 pop; C9/C59 DNP),35,Murata GRM MLCC Capacitors (0805/0603/0402 incl. 6x 1uF/25V),0.010,0.35,~$0.002-0.01,0.150,5.25,~$0.10-0.30,,,not re-checked 2026-12-19 (earlier estimate)
+Passives,R1-R7 R16-R18 R20 R22-R25 R27 R29-R32 R41-R44 R49-R53 R59-R62 (31 pop; R3/R32 DNP),31,Yageo RC Resistors (0603/0402 incl. 1M 1% ADC divider),0.010,0.31,~$0.001-0.005,0.100,3.10,~$0.08-0.12,,,not re-checked 2026-12-19 (earlier estimate)

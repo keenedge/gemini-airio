@@ -1600,7 +1600,7 @@
 		)
 		(uuid "1d37199c-c81f-424f-b134-8126fb23ba4b")
 	)
-	(text "LIS3MDL 3-AXIS MAGNETOMETER & I2C PULL-UPS (BUS: U9 IMU 0x6A, U10 MAG 0x1C, U15 EXPANDER 0x20)"
+	(text "LIS3MDL 3-AXIS MAGNETOMETER & I2C PULL-UPS (BUS: U9 IMU 0x6A, U10 MAG 0x1C)"
 		(exclude_from_sim no)
 		(at 129.54 151.13 0)
 		(effects
