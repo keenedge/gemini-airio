@@ -1200,7 +1200,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "f74b5c1f-79ea-43b7-9176-034e557feb37")
-		(property "Sheetname" "Power & Solar"
+		(property "Sheetname" "Power"
 			(at 30.48 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1286,7 +1286,7 @@
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
-					(page "Power&Solar")
+					(page "Power")
 				)
 			)
 		)
