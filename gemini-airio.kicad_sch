@@ -105,16 +105,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 50.8) (xy 246.38 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16730451-eda3-4309-946c-db005f8cefaf")
-	)
-	(wire
-		(pts
 			(xy 132.08 50.8) (xy 124.46 50.8)
 		)
 		(stroke
@@ -332,16 +322,6 @@
 			(type default)
 		)
 		(uuid "8834cc08-b426-435e-8b28-462ca84aa94d")
-	)
-	(wire
-		(pts
-			(xy 203.2 50.8) (xy 210.82 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dc3f549-7ec1-4c04-802b-fd28b8623bbf")
 	)
 	(wire
 		(pts
@@ -633,7 +613,7 @@
 		)
 		(uuid "1b4dc06b-780f-4cb4-8955-b7219bd4d7dc")
 	)
-	(label "LORA_MISO"
+	(label "SPI_MISO"
 		(at 246.38 127 180)
 		(effects
 			(font
@@ -703,16 +683,6 @@
 		)
 		(uuid "470a99f2-b3fd-4736-ba47-2698960914cb")
 	)
-	(label "IMU_CS"
-		(at 210.82 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "48fdc585-058c-4abe-8082-ce1c344041e0")
-	)
 	(label "LORA_BUSY"
 		(at 246.38 132.08 180)
 		(effects
@@ -773,7 +743,7 @@
 		)
 		(uuid "5edf820a-8581-404e-9c21-9614beb9b926")
 	)
-	(label "LORA_SCK"
+	(label "SPI_SCK"
 		(at 210.82 68.58 0)
 		(effects
 			(font
@@ -833,17 +803,7 @@
 		)
 		(uuid "7fdac6bd-9091-49d2-8117-a9dda49a6ae0")
 	)
-	(label "IMU_CS"
-		(at 246.38 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "868a06aa-3815-4171-9362-d7cbe05c9b59")
-	)
-	(label "LORA_MOSI"
+	(label "SPI_MOSI"
 		(at 210.82 71.12 0)
 		(effects
 			(font
@@ -913,7 +873,7 @@
 		)
 		(uuid "a42b624f-ca65-4ecf-ac5d-997a10c00f53")
 	)
-	(label "LORA_MOSI"
+	(label "SPI_MOSI"
 		(at 246.38 124.46 180)
 		(effects
 			(font
@@ -1063,7 +1023,7 @@
 		)
 		(uuid "e832a470-be1e-4ade-bf82-b1ac41473591")
 	)
-	(label "LORA_MISO"
+	(label "SPI_MISO"
 		(at 210.82 73.66 0)
 		(effects
 			(font
@@ -1073,7 +1033,7 @@
 		)
 		(uuid "e8e5c410-ec9d-407e-9bac-0a9063bc1a37")
 	)
-	(label "LORA_SCK"
+	(label "SPI_SCK"
 		(at 246.38 121.92 180)
 		(effects
 			(font
@@ -1175,16 +1135,6 @@
 		(pin "BARO_CS" input
 			(at 254 48.26 180)
 			(uuid "18505cc4-9e8d-409b-9225-957ccfcdbfee")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IMU_CS" input
-			(at 254 50.8 180)
-			(uuid "3af4a03b-20c7-4221-8a15-5940ce328e90")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1389,16 +1339,6 @@
 				(justify right)
 			)
 		)
-		(pin "IMU_CS" output
-			(at 203.2 50.8 0)
-			(uuid "88a8593a-2c71-4b29-b845-95673c5c8ded")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "IMU_INT1" input
 			(at 203.2 53.34 0)
 			(uuid "e834ebf9-7b8d-4508-9638-4d0837791210")
@@ -1459,7 +1399,7 @@
 				(justify right)
 			)
 		)
-		(pin "LORA_SCK" output
+		(pin "SPI_SCK" output
 			(at 203.2 68.58 0)
 			(uuid "1c9dffa3-200f-4570-8bf0-ce1dea32628c")
 			(effects
@@ -1469,7 +1409,7 @@
 				(justify right)
 			)
 		)
-		(pin "LORA_MOSI" output
+		(pin "SPI_MOSI" output
 			(at 203.2 71.12 0)
 			(uuid "4f9fa926-c72d-40a9-a14f-51fde0ab3954")
 			(effects
@@ -1479,7 +1419,7 @@
 				(justify right)
 			)
 		)
-		(pin "LORA_MISO" input
+		(pin "SPI_MISO" input
 			(at 203.2 73.66 0)
 			(uuid "15a21b1d-be7d-4de2-ae2e-14fb1516dcca")
 			(effects
@@ -1683,7 +1623,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LORA_SCK" input
+		(pin "SPI_SCK" input
 			(at 254 121.92 180)
 			(uuid "ed408c01-08f1-4d14-82dd-077eab332d1a")
 			(effects
@@ -1693,7 +1633,7 @@
 				(justify left)
 			)
 		)
-		(pin "LORA_MOSI" input
+		(pin "SPI_MOSI" input
 			(at 254 124.46 180)
 			(uuid "ea8842eb-9505-476c-96b4-476710ab10dd")
 			(effects
@@ -1703,7 +1643,7 @@
 				(justify left)
 			)
 		)
-		(pin "LORA_MISO" output
+		(pin "SPI_MISO" output
 			(at 254 127 180)
 			(uuid "693ec74f-7f51-4f11-9777-96f33c9b792f")
 			(effects

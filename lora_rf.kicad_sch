@@ -3422,7 +3422,7 @@
 		)
 		(uuid "a157361c-71c4-4dff-84b3-aa085d02bbde")
 	)
-	(hierarchical_label "LORA_MISO"
+	(hierarchical_label "SPI_MISO"
 		(shape bidirectional)
 		(at 181.61 185.42 180)
 		(effects
@@ -3455,7 +3455,7 @@
 		)
 		(uuid "43636eac-5fcd-4109-934f-36785c2e601a")
 	)
-	(hierarchical_label "LORA_MOSI"
+	(hierarchical_label "SPI_MOSI"
 		(shape bidirectional)
 		(at 181.61 187.96 180)
 		(effects
@@ -3477,7 +3477,7 @@
 		)
 		(uuid "9f47cb41-1965-439c-b89f-5de2b47b9c28")
 	)
-	(hierarchical_label "LORA_SCK"
+	(hierarchical_label "SPI_SCK"
 		(shape bidirectional)
 		(at 181.61 182.88 180)
 		(effects
