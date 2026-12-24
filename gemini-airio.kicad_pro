@@ -774,10 +774,6 @@
       "Baro, IMU & Mag"
     ],
     [
-      "f415c31a-7385-4c58-885e-f4651cadd8ff",
-      "radio"
-    ],
-    [
       "78a20fd5-e063-4e33-930f-83fc32c055ea",
       "GNSS (MAX-M10S)"
     ],
