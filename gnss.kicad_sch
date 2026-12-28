@@ -11,6 +11,129 @@
 		(company "Gemini AirIO")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_Coaxial"
 			(pin_names
 				(offset 1.016)
@@ -3117,6 +3240,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C6604735"
+			(at 289.56 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "18681da2-6ab7-423f-8910-3fee065f2941")
 		)
@@ -3675,6 +3809,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C77046"
+			(at 238.76 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82250e73-4cf4-45c9-95e5-086c215706db")
 		)
@@ -3711,7 +3856,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54ZFILM"
+		(property "Value" "BAT54T1G"
 			(at 139.7 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,7 +3877,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/BAT54.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C152458.pdf"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3743,7 +3888,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics BAT54ZFILM 30V 200mA Schottky Diode (+3V3 to MAX-M10S V_BCKP Hot-Start), SOD-123"
+		(property "Description" "onsemi BAT54T1G 30V 200mA Schottky Diode, SOD-123"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3754,7 +3899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "STMicroelectronics"
+		(property "Manufacturer" "onsemi"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3765,7 +3910,18 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54ZFILM"
+		(property "MPN" "BAT54T1G"
+			(at 139.7 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C152458"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3877,6 +4033,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4153167"
+			(at 218.44 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4e94a113-08dc-4906-82df-9075be9c81e7")
 		)
@@ -3971,7 +4138,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3982,7 +4149,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=LQW15AN"
+		(property "Datasheet" "https://www.yageo.com"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3993,7 +4160,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohm / Matching Inductor 0402 (GNSS Chip Antenna AE2 Pi-Match Series Element)"
+		(property "Description" "0 Ohm / Matching Inductor 0603 (GNSS Chip Antenna AE2 Pi-Match Series Element)"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4015,7 +4182,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-070RL"
+		(property "MPN" "RC0603JR-070RL"
+			(at 275.59 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C95177"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4127,6 +4305,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15127"
+			(at 152.4 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57047d1d-aa62-4960-8fb8-8636303211fb")
 		)
@@ -4176,7 +4365,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 266.7 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4198,7 +4387,7 @@
 				)
 			)
 		)
-		(property "Description" "Matching Capacitor DNP 0402 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 1)"
+		(property "Description" "Matching Capacitor DNP 0603 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 1)"
 			(at 266.7 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4332,6 +4521,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 137.16 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97ed43b3-8a9a-47bf-a3ef-171be1b33d1f")
 		)
@@ -4378,7 +4578,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4400,7 +4600,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohm 0402 Jumper Resistor (GNSS MAX-M10S RF_IN to Chip Antenna AE2 Select)"
+		(property "Description" "0 Ohm 0603 Jumper Resistor (GNSS MAX-M10S RF_IN to Chip Antenna AE2 Select)"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4422,7 +4622,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-070RL"
+		(property "MPN" "RC0603JR-070RL"
+			(at 255.27 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C95177"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4555,7 +4766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+		(property "Footprint" "airio_local:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 			(at 278.13 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4600,6 +4811,17 @@
 			)
 		)
 		(property "MPN" "U.FL-R-SMT-1(10)"
+			(at 278.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C88373"
 			(at 278.13 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 255.27 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4678,7 +4900,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohm 0402 Jumper Resistor DNP (GNSS MAX-M10S RF_IN to External U.FL J7 Select)"
+		(property "Description" "0 Ohm 0603 Jumper Resistor DNP (GNSS MAX-M10S RF_IN to External U.FL J7 Select)"
 			(at 255.27 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4833,7 +5055,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4844,7 +5066,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2991175.pdf"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4855,7 +5077,7 @@
 				)
 			)
 		)
-		(property "Description" "1.8pF 0402 C0G/NP0 shunt matching capacitor for Pulse W3011 GNSS antenna"
+		(property "Description" "1.8pF 0603 C0G/NP0 +/-0.1pF shunt matching capacitor for Pulse W3011 GNSS antenna"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4866,7 +5088,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4877,7 +5099,18 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1555C1H1R8BA01D"
+		(property "MPN" "0603CG1R8B500NT"
+			(at 287.02 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2991175"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4989,6 +5222,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45000"
+			(at 171.45 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36348de5-f98d-41d0-8e28-40e0b1a61905")
 		)
@@ -5090,6 +5334,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C86016"
+			(at 179.07 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8538c859-cf67-4495-b7a2-f0ca0cab1102")
 		)
@@ -5180,5 +5435,223 @@
 				)
 			)
 		)
+	)
+	(text "TEST POINTS (added 2026-12-27). Placement = Do Not Place: no room on the PCB, excluded from board."
+		(exclude_from_sim no)
+		(at 27.94 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3cdaf94-828a-4258-b58a-139702bc2220")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 30.48 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1c6f5168-0876-4ec7-ba83-b574605c3960")
+		(property "Reference" "TP7"
+			(at 31.75 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VCC_GPS"
+			(at 31.75 97.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 30.48 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 30.48 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 30.48 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15f4295f-1051-4490-bd41-381ca9a03f3d")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 30.48 101.6) (xy 30.48 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "620f93c3-bb37-4b8b-8887-3fb58a25b827")
+	)
+	(label "VCC_GPS"
+		(at 30.48 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "57378a56-16d9-45fb-84f1-7c7f675f4b6d")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 50.8 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "77c1ca09-af0b-4594-9144-1295217fa576")
+		(property "Reference" "TP38"
+			(at 52.07 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U11_V_BCKP"
+			(at 52.07 97.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 3"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "Do Not Place"
+			(at 52.07 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d6d31490-67a1-4056-ade2-20ac282e4373")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
+					(reference "TP38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 101.6) (xy 50.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fd055aa-6615-4df3-b9c0-5e2dad575fa5")
+	)
+	(label "U11_V_BCKP"
+		(at 50.8 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44f3ea25-b081-4f73-bdb2-b5177e5a196f")
 	)
 )

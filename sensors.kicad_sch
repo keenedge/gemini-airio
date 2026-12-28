@@ -5,12 +5,135 @@
 	(uuid "0aa94588-d99c-42a6-b619-9e05fea14bd1")
 	(paper "A3")
 	(title_block
-		(title "Gemini AirIO - Barometer (MS5611), 6-Axis IMU (ISM330DHCX) & Magnetometer (LIS3MDL)")
+		(title "Gemini AirIO - Barometer (MS5611), 6-Axis IMU (ISM330DHCX) & Magnetometer (LIS2MDL)")
 		(date "2026-12-13")
 		(rev "v2.0")
 		(company "Gemini AirIO")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1218,6 +1341,322 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "airio_local:LIS2MDL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -8.89 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LIS2MDL"
+				(at 7.62 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_LGA:LGA-12_2x2mm_P0.5mm"
+				(at 30.48 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C919695.pdf"
+				(at 38.1 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ultra-low-power 3-axis digital magnetometer, +/-50 gauss, I2C/SPI, LGA-12 2x2x0.7mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "digital magnetometer compass"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LGA*2x2mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LIS2MDL_0_1"
+				(rectangle
+					(start -10.16 10.16)
+					(end 10.16 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LIS2MDL_1_1"
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "SCL/SPC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "~{CS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 0 0)
+					(length 2.54)
+					(name "SDA/SDI/SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "INT/DRDY/SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "Vdd"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 12.7 270)
+					(length 2.54)
+					(name "Vdd_IO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1600,7 +2039,7 @@
 		)
 		(uuid "1d37199c-c81f-424f-b134-8126fb23ba4b")
 	)
-	(text "LIS3MDL 3-AXIS MAGNETOMETER & I2C PULL-UPS (BUS: U9 IMU 0x6A, U10 MAG 0x1C)"
+	(text "LIS2MDL 3-AXIS MAGNETOMETER & I2C PULL-UPS (BUS: U9 IMU 0x6A, U10 MAG 0x1E)"
 		(exclude_from_sim no)
 		(at 129.54 151.13 0)
 		(effects
@@ -1611,6 +2050,17 @@
 			(justify left bottom)
 		)
 		(uuid "3642a497-13bf-4a37-9d1c-eb2fe8f6bc41")
+	)
+	(text "I2C mode: CS high, SA0 low (0x6A)"
+		(exclude_from_sim no)
+		(at 260.35 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f45d437-6fb3-487a-bcb6-8ce76522e731")
 	)
 	(text "ISM330DHCX LOW-NOISE 6-AXIS IMU (I2C 0x6A, 3.3V NATIVE)"
 		(exclude_from_sim no)
@@ -1751,22 +2201,16 @@
 		(uuid "2850d34a-927b-4268-a1aa-c975eed3999a")
 	)
 	(no_connect
+		(at 162.56 189.23)
+		(uuid "7b9d8c07-c3d1-4d6f-8ffc-d33e02a6c601")
+	)
+	(no_connect
 		(at 307.34 107.95)
 		(uuid "bdd166dd-2003-4101-ae31-9e884b40477c")
 	)
 	(no_connect
 		(at 187.96 184.15)
 		(uuid "d24d9817-56f4-4efa-9101-43bdc9490e18")
-	)
-	(wire
-		(pts
-			(xy 157.48 203.2) (xy 157.48 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00181144-b5ed-4ef3-a4dd-00d1031965ce")
 	)
 	(wire
 		(pts
@@ -1950,7 +2394,7 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 92.71) (xy 316.23 105.41)
+			(xy 316.23 92.71) (xy 316.23 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2077,26 +2521,6 @@
 			(type default)
 		)
 		(uuid "5cfc49f6-ba11-4eb1-8f74-4ac85fa0a1a1")
-	)
-	(wire
-		(pts
-			(xy 160.02 87.63) (xy 157.48 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e0da83c-bf84-41a8-8977-8688f8acb02f")
-	)
-	(wire
-		(pts
-			(xy 162.56 189.23) (xy 157.48 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61e75567-03f2-486f-9832-d919b2af6346")
 	)
 	(wire
 		(pts
@@ -2280,7 +2704,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 87.63) (xy 149.86 87.63)
+			(xy 144.78 87.63) (xy 160.02 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2307,6 +2731,16 @@
 			(type default)
 		)
 		(uuid "a3973450-e52e-489e-94c7-1f9d0de30dec")
+	)
+	(wire
+		(pts
+			(xy 259.08 100.33) (xy 287.02 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa6135ae-1d1a-4d6b-a431-40ce24ec9474")
 	)
 	(wire
 		(pts
@@ -2390,26 +2824,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 208.28) (xy 175.26 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6527f08-4837-485b-b029-86e0baf8911b")
-	)
-	(wire
-		(pts
-			(xy 287.02 100.33) (xy 279.4 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6bf9009-9fe6-4d78-ae95-88cbb8d2c57b")
-	)
-	(wire
-		(pts
 			(xy 194.31 95.25) (xy 194.31 106.68)
 		)
 		(stroke
@@ -2417,16 +2831,6 @@
 			(type default)
 		)
 		(uuid "d8cfd11b-5a38-4b96-9492-1c798f664cf5")
-	)
-	(wire
-		(pts
-			(xy 316.23 113.03) (xy 316.23 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9b1b190-cb0c-4fa7-a311-55c4bb8ee234")
 	)
 	(wire
 		(pts
@@ -2457,16 +2861,6 @@
 			(type default)
 		)
 		(uuid "e4da12e2-521b-4597-8746-f4a95cb68fbc")
-	)
-	(wire
-		(pts
-			(xy 157.48 189.23) (xy 157.48 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8205e95-1788-43c4-ba99-30204d6f09ec")
 	)
 	(wire
 		(pts
@@ -2528,6 +2922,26 @@
 		)
 		(uuid "f665bb0c-1057-4e19-9401-a348b7382ed4")
 	)
+	(label "IMU_SA0"
+		(at 279.4 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c109eb0-a094-451b-b0a5-a73bc2e69927")
+	)
+	(label "IMU_SA0"
+		(at 279.4 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52f0c00d-87d6-43bf-856f-f409b1c371b2")
+	)
 	(label "BARO_VDD"
 		(at 171.45 80.01 0)
 		(effects
@@ -2547,6 +2961,17 @@
 			(justify right)
 		)
 		(uuid "d9d2490c-6593-4131-a609-64b6665be1a5")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 279.4 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "30d6de86-5458-4951-b5c5-a57d3d42ace0")
 	)
 	(hierarchical_label "BARO_CS"
 		(shape bidirectional)
@@ -2591,6 +3016,17 @@
 			(justify right)
 		)
 		(uuid "bd464472-e201-484d-8713-f36fe9d269e9")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape bidirectional)
+		(at 279.4 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dcf60315-d6ee-455c-8e24-27c42a0deee0")
 	)
 	(hierarchical_label "IMU_INT1"
 		(shape bidirectional)
@@ -2713,6 +3149,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 205.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0e0f836d-b6d8-4ac2-b658-1ed6f0345ffb")
 		)
@@ -2729,7 +3176,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Magnetic:LIS3MDL")
+		(lib_id "airio_local:LIS2MDL")
 		(at 175.26 186.69 0)
 		(unit 1)
 		(body_style 1)
@@ -2749,7 +3196,7 @@
 				)
 			)
 		)
-		(property "Value" "LIS3MDL"
+		(property "Value" "LIS2MDL"
 			(at 175.26 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2770,7 +3217,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lis3mdl.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C919695.pdf"
 			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -2781,7 +3228,7 @@
 				)
 			)
 		)
-		(property "Description" "ST LIS3MDLTR Ultra-Low-Power 3-Axis Digital Magnetometer (I2C Compass), LGA-12"
+		(property "Description" "ST LIS2MDLTR Ultra-Low-Power 3-Axis Digital Magnetometer (I2C 0x1E), LGA-12"
 			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -2803,7 +3250,18 @@
 				)
 			)
 		)
-		(property "MPN" "LIS3MDLTR"
+		(property "MPN" "LIS2MDLTR"
+			(at 175.26 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C919695"
 			(at 175.26 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -2937,7 +3395,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 157.48 199.39 0)
+		(at 279.4 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2945,9 +3403,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0b3847fc-6caf-49f1-b170-cb3f3a9de96a")
-		(property "Reference" "R30"
-			(at 157.48 195.58 0)
+		(uuid "0bf617ca-8d7d-48fc-b050-90552a3c3909")
+		(property "Reference" "R62"
+			(at 279.4 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2957,7 +3415,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 157.48 203.2 0)
+			(at 279.4 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2967,7 +3425,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 157.48 199.39 0)
+			(at 279.4 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2978,7 +3436,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com"
-			(at 157.48 199.39 0)
+			(at 279.4 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2988,8 +3446,8 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0.1W 0603 Resistor (LIS3MDL SDO/SA1 I2C Address 0x1C Select Pull-Down)"
-			(at 157.48 199.39 0)
+		(property "Description" "10k 1% 0603 ISM330DHCX SDO/SA0 pull-down: I2C address 0x6A"
+			(at 279.4 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3000,7 +3458,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 157.48 199.39 0)
+			(at 279.4 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3011,7 +3469,18 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710KL"
-			(at 157.48 199.39 0)
+			(at 279.4 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 279.4 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3022,15 +3491,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "26009a12-e6aa-4a6e-bc57-020c5991e1ca")
+			(uuid "31f68df6-25c8-48b0-b3df-6b6d7e082a8a")
 		)
 		(pin "2"
-			(uuid "58ed30cc-49d1-4f1e-8db5-83972b3b1883")
+			(uuid "d76312a2-04e8-4b9b-829e-d3ef7ea8b548")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "R30")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -3112,6 +3581,17 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
+			(at 198.12 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45000"
 			(at 198.12 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3299,6 +3779,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45000"
+			(at 331.47 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ecfa969f-0b3c-4fac-a80a-ab3c8e4151aa")
 		)
@@ -3385,107 +3876,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
 					(reference "#PWR812")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 153.67 87.63 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5bdadccd-42b7-4e79-a9ea-c454f980850f")
-		(property "Reference" "R27"
-			(at 153.67 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "33"
-			(at 153.67 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 153.67 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 153.67 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "33 Ohm 1% 0.1W 0603 Resistor (MS5611 SDO/MISO SPI Bus Series Resistor)"
-			(at 153.67 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 153.67 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0733RL"
-			(at 153.67 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ab92200-0d5b-4743-aa3e-04c207ef2550")
-		)
-		(pin "2"
-			(uuid "c63d1e20-3e23-438c-aecf-bcbcf862461a")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -3588,7 +3978,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "220nF"
 			(at 195.326 192.786 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3609,7 +3999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C106249.pdf"
 			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -3620,7 +4010,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (LIS3MDL Internal Charge Pump C1 Capacitor)"
+		(property "Description" "220nF 16V X7R 0603 MLCC Capacitor (LIS2MDL C1 set/reset capacitor, place close to pins 5-6)"
 			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -3631,7 +4021,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Yageo"
 			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -3642,7 +4032,18 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71C104KA01D"
+		(property "MPN" "CC0603KRX7R7BB224"
+			(at 195.58 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106249"
 			(at 195.58 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -3663,107 +4064,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
 					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 316.23 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "67949293-adc7-4566-8909-a96908e21d6a")
-		(property "Reference" "R29"
-			(at 316.23 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 316.23 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k 1% 0.1W 0603 Resistor (ISM330DHCX Auxiliary SDx/SCx Ground Strap)"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b2ba7425-ca46-45d5-af32-b50ea9bef722")
-		)
-		(pin "2"
-			(uuid "ace245c1-c25a-420f-b7f0-d72dd626ba5f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -3931,6 +4231,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C99782"
+			(at 118.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c3d5974-88e5-46da-bcb0-729d52f615af")
 		)
@@ -4032,6 +4343,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45000"
+			(at 325.12 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aa653173-1670-49cb-ac9b-af742317183f")
 		)
@@ -4042,6 +4364,82 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
 					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 279.4 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88dc8a49-d2f2-4f2a-ae34-ce6a9d2fb612")
+		(property "Reference" "#PWR964"
+			(at 279.4 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 279.4 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 279.4 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 279.4 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0fe648f-a53d-480f-abd9-2ede03069078")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "#PWR964")
 					(unit 1)
 				)
 			)
@@ -4201,6 +4599,17 @@
 			)
 		)
 		(property "MPN" "MS561101BA03-50"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15639"
 			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4408,6 +4817,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C109318"
+			(at 170.18 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "152b49f0-3d80-4400-ba4a-6a0162ac8316")
 		)
@@ -4509,6 +4929,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C99782"
+			(at 127 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "598c542b-0e02-401d-b90e-308e9eb27ca1")
 		)
@@ -4519,6 +4950,82 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 259.08 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf33dc0a-8183-45d1-a530-ffe2c81b8321")
+		(property "Reference" "#PWR965"
+			(at 259.08 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 259.08 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a9ef9dc-2cb9-4301-904d-bf443d588209")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "#PWR965")
 					(unit 1)
 				)
 			)
@@ -4600,6 +5107,17 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
+			(at 184.15 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45000"
 			(at 184.15 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4701,6 +5219,17 @@
 			)
 		)
 		(property "MPN" "ISM330DHCXTR"
+			(at 297.18 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2655101"
 			(at 297.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4924,6 +5453,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C77046"
+			(at 205.74 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "090989d7-2a0a-4203-976f-3889538ed3dc")
 		)
@@ -5103,6 +5643,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C77046"
+			(at 194.31 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "662e7de4-6cea-4065-90b4-4cda2ead5f08")
 		)
@@ -5118,71 +5669,52 @@
 			)
 		)
 	)
-	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
-		(at 279.4 97.79 180)
+	(text "TEST POINTS (added 2026-12-27). Placement = Do Not Place: no room on the PCB, excluded from board."
+		(exclude_from_sim no)
+		(at 27.94 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "dcf60315-d6ee-455c-8e24-27c42a0deee0")
-	)
-	(hierarchical_label "I2C_SDA"
-		(shape bidirectional)
-		(at 279.4 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "30d6de86-5458-4951-b5c5-a57d3d42ace0")
-	)
-	(label "IMU_SA0"
-		(at 279.4 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1c109eb0-a094-451b-b0a5-a73bc2e69927")
+		(uuid "295428c0-5a2d-4b8a-93a1-e6c447d4ea1e")
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 279.4 128.27 0)
+		(lib_id "Connector:TestPoint")
+		(at 30.48 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "0bf617ca-8d7d-48fc-b050-90552a3c3909")
-		(property "Reference" "R62"
-			(at 279.4 124.46 0)
+		(uuid "8f4f7f70-bbed-42b9-9f92-42e6aac4a5ab")
+		(property "Reference" "TP2"
+			(at 31.75 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 279.4 132.08 0)
+		(property "Value" "GND"
+			(at 31.75 59.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 279.4 128.27 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,8 +5724,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 279.4 128.27 0)
+		(property "Datasheet" "~"
+			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,30 +5735,8 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0603 ISM330DHCX SDO/SA0 pull-down: I2C address 0x6A"
-			(at 279.4 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 279.4 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 279.4 128.27 0)
+		(property "Description" "Test point, priority 1"
+			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5237,33 +5747,30 @@
 			)
 		)
 		(pin "1"
-			(uuid "31f68df6-25c8-48b0-b3df-6b6d7e082a8a")
-		)
-		(pin "2"
-			(uuid "d76312a2-04e8-4b9b-829e-d3ef7ea8b548")
+			(uuid "41dacd53-40f4-483d-97cb-2549db8f9696")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "R62")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(label "IMU_SA0"
-		(at 279.4 124.46 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 30.48 63.5) (xy 30.48 66.04)
 		)
-		(uuid "52f0c00d-87d6-43bf-856f-f409b1c371b2")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3f49918-7d08-4e2a-8bbb-8c1f575c0b7e")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 279.4 132.08 270)
+		(at 30.48 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5271,9 +5778,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "88dc8a49-d2f2-4f2a-ae34-ce6a9d2fb612")
-		(property "Reference" "#PWR964"
-			(at 279.4 132.08 0)
+		(uuid "845c6a8a-db66-486d-ae6f-ca0c3d3eee78")
+		(property "Reference" "#PWR0971"
+			(at 30.48 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5284,7 +5791,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 279.4 135.89 0)
+			(at 30.48 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5294,7 +5801,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.4 132.08 0)
+			(at 30.48 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,7 +5812,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 132.08 0)
+			(at 30.48 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5316,7 +5823,8 @@
 			)
 		)
 		(property "Description" ""
-			(at 279.4 132.08 0)
+			(at 30.48 66.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5326,112 +5834,113 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0fe648f-a53d-480f-abd9-2ede03069078")
+			(uuid "1600985c-4e6b-4877-8d57-04df5d55d260")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "#PWR964")
+					(reference "#PWR0971")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "I2C mode: CS high, SA0 low (0x6A)"
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 50.8 63.5 0)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(at 260.35 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a0453c7b-ecab-4db2-9a4e-ee94f2544f41")
+		(property "Reference" "TP8"
+			(at 52.07 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify left)
 		)
-		(uuid "4f45d437-6fb3-487a-bcb6-8ce76522e731")
+		(property "Value" "BARO_VDD"
+			(at 52.07 59.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 50.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 50.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bb34441-48e2-4691-a9dc-3a2dd9c27239")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 279.4 100.33) (xy 259.08 100.33)
+			(xy 50.8 63.5) (xy 50.8 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aa6135ae-1d1a-4d6b-a431-40ce24ec9474")
+		(uuid "1edd7e7a-0df2-4c84-9267-85befc75bb79")
 	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 259.08 100.33 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bf33dc0a-8183-45d1-a530-ffe2c81b8321")
-		(property "Reference" "#PWR965"
-			(at 259.08 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(label "BARO_VDD"
+		(at 50.8 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left bottom)
 		)
-		(property "Value" "+3V3"
-			(at 259.08 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 259.08 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8a9ef9dc-2cb9-4301-904d-bf443d588209")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/0aa94588-d99c-42a6-b619-9e05fea14bd1"
-					(reference "#PWR965")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "edf65d4e-c346-4d9f-a5fc-15676f7df2f5")
 	)
 )

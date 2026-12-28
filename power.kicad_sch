@@ -11,12 +11,12 @@
 		(company "Gemini AirIO")
 	)
 	(lib_symbols
-		(symbol "Switch:SW_Push"
+		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
+				(offset 0.762)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -24,19 +24,18 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -46,7 +45,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 5.08 0)
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -56,8 +55,8 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -67,7 +66,7 @@
 					)
 				)
 			)
-			(property "Description" "Push button switch, generic, two pins"
+			(property "Description" "test point"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -78,7 +77,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(property "ki_keywords" "test point tp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -89,10 +88,21 @@
 					)
 				)
 			)
-			(symbol "SW_Push_0_1"
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
 				(circle
-					(center -2.032 0)
-					(radius 0.508)
+					(center 0 3.302)
+					(radius 0.762)
 					(stroke
 						(width 0)
 						(type default)
@@ -101,43 +111,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "TestPoint_1_1"
 				(pin passive line
-					(at -5.08 0 0)
+					(at 0 0 90)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -147,24 +124,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3084,7 +3043,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_* RV_*"
+			(property "ki_fp_filters" "R_* RV_* NTC_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4163,6 +4122,170 @@
 						)
 					)
 					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5838,6 +5961,17 @@
 		)
 		(uuid "971a81b6-c153-4098-b371-522a09da8972")
 	)
+	(text "RESET = POWER CYCLE: hold SW2 ~1 s.\nEN low turns +3V3 off: nRF52840, SX1262,\nMAX-M10S and LCD all get a power-on reset.\n(nRF pin reset P0.18 is an inner aQFN pad: unused)"
+		(exclude_from_sim no)
+		(at 259.08 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c85861cd-0801-474a-91f9-e26bbda391b6")
+	)
 	(junction
 		(at 67.31 69.85)
 		(diameter 0)
@@ -5994,6 +6128,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 100.33) (xy 386.08 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0233855d-1f1d-4d7f-bca6-c80e504a2df1")
+	)
+	(wire
+		(pts
 			(xy 162.56 180.34) (xy 162.56 189.23)
 		)
 		(stroke
@@ -6064,7 +6208,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 116.84) (xy 110.49 116.84)
+			(xy 106.68 116.84) (xy 140.97 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6141,6 +6285,16 @@
 			(type default)
 		)
 		(uuid "2dead823-8d7e-4263-bb44-2e3b9c2dfee0")
+	)
+	(wire
+		(pts
+			(xy 325.12 162.56) (xy 322.58 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3586da73-b239-4143-903e-f3dfce3d0d9c")
 	)
 	(wire
 		(pts
@@ -6674,6 +6828,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 100.33) (xy 375.92 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac08a42-f8e5-4583-9fe2-259c7974e7a9")
+	)
+	(wire
+		(pts
 			(xy 303.53 59.69) (xy 303.53 72.39)
 		)
 		(stroke
@@ -6821,6 +6985,16 @@
 			(type default)
 		)
 		(uuid "a5e52dc0-f94f-494b-bb23-cb8116a0b4f3")
+	)
+	(wire
+		(pts
+			(xy 204.47 153.67) (xy 210.82 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7813b89-77aa-4e4e-b944-41691d2c87f5")
 	)
 	(wire
 		(pts
@@ -7004,16 +7178,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 116.84) (xy 140.97 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2096cfe-72ff-4b67-9eb3-5b0346ac0afc")
-	)
-	(wire
-		(pts
 			(xy 349.25 59.69) (xy 344.17 59.69)
 		)
 		(stroke
@@ -7024,7 +7188,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 165.1) (xy 322.58 175.26)
+			(xy 322.58 162.56) (xy 322.58 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7172,6 +7336,16 @@
 		)
 		(uuid "fceba19f-02a6-4510-89f7-8ba854cb1da4")
 	)
+	(label "VSYS"
+		(at 368.3 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d350a62-3291-4f0f-b0ba-7e2be40887ef")
+	)
 	(label "J1_CC2"
 		(at 90.17 44.45 90)
 		(effects
@@ -7191,6 +7365,16 @@
 			(justify left bottom)
 		)
 		(uuid "4ac911be-64c1-4aa4-b9d6-8a2d899ab637")
+	)
+	(label "U1_TS"
+		(at 308.61 162.56 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "557561f3-025e-4a67-b502-2214083d8d6d")
 	)
 	(label "U1_ISET"
 		(at 170.18 161.29 0)
@@ -7221,6 +7405,26 @@
 			(justify left bottom)
 		)
 		(uuid "7ca1e287-d14a-4006-9c0f-84bf570ee87b")
+	)
+	(label "U4_EN"
+		(at 323.85 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84b03ce7-0c55-4fa4-8ed3-7c0c48760ed2")
+	)
+	(label "U4_EN"
+		(at 368.3 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "95faa464-0a18-4302-b64c-03166f901a4c")
 	)
 	(label "USB_D+"
 		(at 137.16 60.96 0)
@@ -7281,6 +7485,16 @@
 			(justify left bottom)
 		)
 		(uuid "d46c0e59-3bca-4c62-bd00-07bbaad6fbc7")
+	)
+	(label "U1_TS"
+		(at 210.82 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d817f60c-0a1f-4d3b-bf5d-41026d4abed0")
 	)
 	(label "BAT_PACK"
 		(at 325.12 160.02 180)
@@ -7864,6 +8078,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C140782"
+			(at 273.05 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "405631d1-b412-4fe4-a18f-3040655317e7")
 		)
@@ -7874,6 +8099,82 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 386.08 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "191b1c7e-829f-476f-b30a-2856e228ddcc")
+		(property "Reference" "#PWR966"
+			(at 386.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 386.08 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3957aeeb-25b9-4eb7-ba50-3f10b0554ad2")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#PWR966")
 					(unit 1)
 				)
 			)
@@ -8271,6 +8572,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C157740"
+			(at 224.79 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f8c3af24-a5fd-40e8-8f45-dac154c4fd6c")
 		)
@@ -8393,7 +8705,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm"
+		(property "Footprint" "airio_local:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm"
 			(at 334.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8438,6 +8750,17 @@
 			)
 		)
 		(property "MPN" "TPS63031DSKR"
+			(at 334.01 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15516"
 			(at 334.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8679,6 +9002,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 247.65 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ce46409-f8a3-4b17-90aa-2d8474f9d3ad")
 		)
@@ -8689,6 +9023,118 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 359.41 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35cc7c1e-a9ff-4058-9406-035396928a40")
+		(property "Reference" "C4"
+			(at 361.188 54.864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22uF"
+			(at 362.204 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22uF 10V X5R 0603 MLCC Capacitor (TPS63031 +3V3 Output Bulk Capacitor)"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A226ME15D"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84419"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54a9bfe8-ce43-4e5a-a3b2-6cc8daad9abf")
+		)
+		(pin "2"
+			(uuid "9b6fedaf-ac01-4b6f-be46-fc9845641942")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8847,6 +9293,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071KL"
+			(at 237.49 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22548"
 			(at 237.49 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9026,6 +9483,17 @@
 			)
 		)
 		(property "MPN" "NCP18XH103F03RB"
+			(at 308.61 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C13564"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9280,107 +9748,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 295.91 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4aee46c2-1071-4684-8f6c-fce319a8d958")
-		(property "Reference" "C7"
-			(at 297.434 61.214 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 298.45 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 10V X5R 0603 MLCC Capacitor (TPS63031 VSYS Input Bulk Capacitor)"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R61A106KE69D"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fd12e9d7-e452-4bd1-a9a9-c6ee32b21179")
-		)
-		(pin "2"
-			(uuid "0507e090-2ea5-4c85-abcf-4bd131012643")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 157.48 176.53 0)
 		(unit 1)
@@ -9468,6 +9835,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02abc1b8-ffb8-4848-836d-e140b0b48c59")
 		)
@@ -9516,7 +9894,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9538,7 +9916,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 0402 X7R VINA control-stage bypass for TPS63031"
+		(property "Description" "100nF 16V X7R 0603 VINA control-stage bypass for TPS63031"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9560,7 +9938,18 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 284.48 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45000"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9693,7 +10082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+		(property "Footprint" "airio_local:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
 			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9738,6 +10127,17 @@
 			)
 		)
 		(property "MPN" "BQ24074RGTR"
+			(at 191.77 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54313"
 			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9894,6 +10294,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C77044"
+			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6385e87d-c04e-4a6b-9176-00e695872fcc")
 		)
@@ -9997,6 +10408,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C151296"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c974b9a-5f89-4e98-b088-9b3f85d6236a")
 		)
@@ -10088,6 +10510,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-072K7L"
+			(at 151.13 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114612"
 			(at 151.13 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10296,7 +10729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "airio_local:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10307,7 +10740,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gct.co/product/usb4105"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C165948.pdf"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10318,7 +10751,7 @@
 				)
 			)
 		)
-		(property "Description" "GCT USB4105 16-Pin USB 2.0 Type-C Receptacle (Charge + Native USB-FS), Horizontal SMT"
+		(property "Description" "Korean Hroparts TYPE-C-31-M-12 16-Pin USB 2.0 Type-C Receptacle (Charge + Native USB-FS), Horizontal Top-Mount, SMT pins + THT shell"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10329,7 +10762,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GCT"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10340,7 +10773,18 @@
 				)
 			)
 		)
-		(property "MPN" "USB4105-GF-A"
+		(property "MPN" "TYPE-C-31-M-12"
+			(at 52.07 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C165948"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10497,6 +10941,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 90.17 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d5dde28d-7af3-465e-ba1a-323371648701")
 		)
@@ -10507,6 +10962,118 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 381 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "828d4d1e-eb9d-4334-89b9-427f6caafdca")
+		(property "Reference" "SW2"
+			(at 381 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RESET"
+			(at 381 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C285519.pdf"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "C&K PTS645VL39-2 LFS 6x6mm right-angle (side-press) through-hole tactile switch, 130 gf, MCU hardware reset, mounted on B.Cu (back) at the bottom edge, actuator pointing out past the edge"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645VK39-2 LFS"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C285519"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8652bc54-d8f4-4406-b7f3-7e36793a2464")
+		)
+		(pin "2"
+			(uuid "e289ca71-2766-420f-a44e-6ac0f9ad307b")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -10600,6 +11167,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15127"
+			(at 314.96 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a319fef-c66f-42f4-8d8c-6a5b4fd9f6c4")
 		)
@@ -10613,6 +11191,120 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 368.3 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b17bff2-284e-4a68-977e-486c78a3d952")
+		(property "Reference" "R61"
+			(at 370.84 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 370.84 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100k 1% 0603 U4 EN pull-up to VSYS; SW2 pulls EN low to power-cycle +3V3 (board reset)"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87943303-620f-42d4-8904-feca87c06bc7")
+		)
+		(pin "2"
+			(uuid "aff562ae-24fa-435f-b0b9-371d3217b10c")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -10694,6 +11386,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071K8L"
+			(at 168.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C185354"
 			(at 168.91 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10894,7 +11597,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54ZFILM"
+		(property "Value" "BAT54T1G"
 			(at 224.79 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10915,7 +11618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/BAT54.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C152458.pdf"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -10926,7 +11629,7 @@
 				)
 			)
 		)
-		(property "Description" "ST BAT54ZFILM 30V 200mA Schottky Blocking Diode (Isolates 3.3V MCU P1.04 from VBUS CHG LED), SOD-123"
+		(property "Description" "onsemi BAT54T1G 30V 200mA Schottky Diode, SOD-123"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -10937,7 +11640,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "STMicroelectronics"
+		(property "Manufacturer" "onsemi"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -10948,7 +11651,18 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54ZFILM"
+		(property "MPN" "BAT54T1G"
+			(at 224.79 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C152458"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11136,6 +11850,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45000"
+			(at 355.6 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "138399d0-5cbf-4645-8313-21920db41eb8")
 		)
@@ -11227,6 +11952,17 @@
 			)
 		)
 		(property "MPN" "GRM188R61C475KAAJD"
+			(at 140.97 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C86016"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11718,6 +12454,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C12333"
+			(at 116.84 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91247451-69c8-45b8-96b0-ccc939c913cc")
 		)
@@ -11815,6 +12562,17 @@
 			)
 		)
 		(property "MPN" "GRM188R61A226ME15D"
+			(at 369.57 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84419"
 			(at 369.57 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11924,8 +12682,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "c4d93471-aef1-45fb-93c1-82712816c846")
 		(property "Reference" "J3"
 			(at 332.74 160.02 0)
@@ -11994,6 +12752,17 @@
 			)
 		)
 		(property "MPN" "S2B-PH-K-S"
+			(at 330.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C173752"
 			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12173,6 +12942,118 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 295.91 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2d0e864-f745-4ece-af0c-486b6841d5a1")
+		(property "Reference" "C7"
+			(at 295.91 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 295.91 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 10V X5R 0603 MLCC Capacitor (TPS63031 VIN Input Capacitor, place at U4 VIN/PGND)"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A106KE69D"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C77044"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad970fd1-2e5c-4f66-8cba-4c10f5a71d11")
+		)
+		(pin "2"
+			(uuid "f97b3487-95d9-432d-aefa-4e5e15e86bc4")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VBUS")
 		(at 116.84 35.56 0)
 		(unit 1)
@@ -12243,109 +13124,6 @@
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 359.41 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "deef8dfb-a08c-4710-8e09-1ac48de0dc10")
-		(property "Reference" "C71"
-			(at 359.918 54.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 360.172 59.436 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "22uF 10V X5R 0805 MLCC: 2nd TPS63031 VOUT capacitor (TI recommends 2x10uF effective at 3.3V)"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM21BR61A226ME51L"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0307cc2a-32a3-43dc-a72e-1a28bab93c51")
-		)
-		(pin "2"
-			(uuid "6d0f39b5-253f-480f-bad8-16dc79591455")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -12589,6 +13367,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105578"
+			(at 342.9 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "abbe8f81-cbdb-4d08-9836-b72fbfe95a04")
 		)
@@ -12681,6 +13470,17 @@
 			)
 		)
 		(property "MPN" "DFE252012F-1R5M=P2"
+			(at 313.69 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C909806"
 			(at 313.69 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -12945,6 +13745,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 82.55 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c89f4e2a-fb60-42f6-bed4-d85c301fc027")
 		)
@@ -13036,6 +13847,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071K5L"
+			(at 162.56 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114668"
 			(at 162.56 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13225,6 +14047,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105578"
+			(at 342.9 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "87ffc680-bce7-49e6-a83f-5c0095912ef8")
 		)
@@ -13240,172 +14073,52 @@
 			)
 		)
 	)
-	(label "U4_EN"
-		(at 323.85 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "84b03ce7-0c55-4fa4-8ed3-7c0c48760ed2")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 368.3 96.52 0)
-		(unit 1)
-		(body_style 1)
+	(text "TEST POINTS (added 2026-12-27). Placement = Do Not Place: no room on the PCB, excluded from board."
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b17bff2-284e-4a68-977e-486c78a3d952")
-		(property "Reference" "R61"
-			(at 370.84 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 370.84 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100k 1% 0603 U4 EN pull-up to VSYS; SW2 pulls EN low to power-cycle +3V3 (board reset)"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-07100KL"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87943303-620f-42d4-8904-feca87c06bc7")
-		)
-		(pin "2"
-			(uuid "aff562ae-24fa-435f-b0b9-371d3217b10c")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "R61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "VSYS"
-		(at 368.3 92.71 90)
+		(at 38.1 223.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1d350a62-3291-4f0f-b0ba-7e2be40887ef")
-	)
-	(label "U4_EN"
-		(at 368.3 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "95faa464-0a18-4302-b64c-03166f901a4c")
+		(uuid "108d6bc2-31cc-4177-96d0-070702b85d27")
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 381 100.33 0)
+		(lib_id "Connector:TestPoint")
+		(at 40.64 236.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "828d4d1e-eb9d-4334-89b9-427f6caafdca")
-		(property "Reference" "SW2"
-			(at 381 96.52 0)
+		(uuid "d4245cc3-408d-48f9-b270-80b552e5b81d")
+		(property "Reference" "TP1"
+			(at 41.91 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "RESET"
-			(at 381 104.14 0)
+		(property "Value" "GND"
+			(at 41.91 231.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
-			(at 381 100.33 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 40.64 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13415,8 +14128,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/c-k/PTS645VL39-2-LFS/1146765"
-			(at 381 100.33 0)
+		(property "Datasheet" "~"
+			(at 40.64 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13426,30 +14139,8 @@
 				)
 			)
 		)
-		(property "Description" "C&K PTS645VL39-2 LFS 6x6mm right-angle (side-press) through-hole tactile switch, 130 gf, MCU hardware reset, mounted on B.Cu (back) at the bottom edge, actuator pointing out past the edge"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PTS645VL39-2 LFS"
-			(at 381 100.33 0)
+		(property "Description" "Test point, priority 1"
+			(at 40.64 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13460,15 +14151,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8652bc54-d8f4-4406-b7f3-7e36793a2464")
-		)
-		(pin "2"
-			(uuid "e289ca71-2766-420f-a44e-6ac0f9ad307b")
+			(uuid "6bbc18d0-4987-4a70-bc43-79d2d30b728b")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "SW2")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -13476,27 +14164,17 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 100.33) (xy 375.92 100.33)
+			(xy 40.64 236.22) (xy 40.64 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ac08a42-f8e5-4583-9fe2-259c7974e7a9")
-	)
-	(wire
-		(pts
-			(xy 386.08 100.33) (xy 386.08 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0233855d-1f1d-4d7f-bca6-c80e504a2df1")
+		(uuid "ff1172ff-d715-4427-ad93-d3bd72cfd593")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 386.08 104.14 0)
+		(at 40.64 238.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13504,9 +14182,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "191b1c7e-829f-476f-b30a-2856e228ddcc")
-		(property "Reference" "#PWR966"
-			(at 386.08 104.14 0)
+		(uuid "91eb8d42-a32f-4e23-81bf-60f3c1a5c568")
+		(property "Reference" "#PWR0967"
+			(at 40.64 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13517,7 +14195,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 386.08 107.95 0)
+			(at 40.64 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13527,7 +14205,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 386.08 104.14 0)
+			(at 40.64 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13538,7 +14216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 386.08 104.14 0)
+			(at 40.64 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13549,7 +14227,8 @@
 			)
 		)
 		(property "Description" ""
-			(at 386.08 104.14 0)
+			(at 40.64 238.76 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13559,86 +14238,1523 @@
 			)
 		)
 		(pin "1"
-			(uuid "3957aeeb-25b9-4eb7-ba50-3f10b0554ad2")
+			(uuid "9da99226-6131-472d-983f-6a3228e03371")
 		)
 		(instances
 			(project "gemini-airio"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR966")
+					(reference "#PWR0967")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "RESET = POWER CYCLE: hold SW2 ~1 s.\nEN low turns +3V3 off: nRF52840, SX1262,\nMAX-M10S and LCD all get a power-on reset.\n(nRF pin reset P0.18 is an inner aQFN pad: unused)"
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 236.22 0)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(at 259.08 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "640d0a73-bc1c-4bb4-8632-b194649182bc")
+		(property "Reference" "TP3"
+			(at 62.23 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify left)
 		)
-		(uuid "c85861cd-0801-474a-91f9-e26bbda391b6")
+		(property "Value" "VBUS"
+			(at 62.23 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 60.96 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 60.96 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f96bcb05-f0d1-49ba-b055-3a6489d4d75c")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 110.49 116.84) (xy 118.11 116.84)
+			(xy 60.96 236.22) (xy 60.96 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "91bb35ef-4390-4f4d-9a91-74ddd8832e45")
+		(uuid "5b44f562-4e24-43ea-a74a-180bb14d6fcf")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 60.96 238.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4bc8151-fb8f-4019-98dd-1b90fbf634f4")
+		(property "Reference" "#PWR0968"
+			(at 60.96 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 60.96 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21a70a56-097c-457d-a8ca-73313eb9f789")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#PWR0968")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 81.28 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "98bd2a6e-3a66-4bb8-ba59-ceac5ea29a85")
+		(property "Reference" "TP4"
+			(at 82.55 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 82.55 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 81.28 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 81.28 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52cae31f-7ced-46a5-aeee-54dc7c6dd57f")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 204.47 153.67) (xy 210.82 153.67)
+			(xy 81.28 236.22) (xy 81.28 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a7813b89-77aa-4e4e-b944-41691d2c87f5")
+		(uuid "7852ebe8-0822-4442-a091-16609cccc574")
 	)
-	(label "U1_TS"
-		(at 210.82 153.67 0)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 81.28 238.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bf20f44-f468-4839-920c-90f8e1054740")
+		(property "Reference" "#PWR0969"
+			(at 81.28 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 81.28 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbfc7cef-bcc9-44c7-ab2c-aeb8fdd7043e")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#PWR0969")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9d87f536-31bb-4b63-89a8-b09a6deb2d89")
+		(property "Reference" "TP5"
+			(at 102.87 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 102.87 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 101.6 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c51b0b40-9a25-4ae4-a79e-657db396c581")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 236.22) (xy 101.6 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48c286ee-7ba5-4329-ae3a-84886b6c61d5")
+	)
+	(label "VSYS"
+		(at 101.6 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "d817f60c-0a1f-4d3b-bf5d-41026d4abed0")
+		(uuid "a1f656dd-6954-4805-816b-2d7486686d10")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "14315c99-894f-4a20-b8ee-072749126ce0")
+		(property "Reference" "TP6"
+			(at 123.19 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 123.19 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 121.92 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 121.92 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 121.92 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3d2b685-8a34-46dd-bdcf-a1d8a44a9f14")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 325.12 162.56) (xy 322.58 162.56)
+			(xy 121.92 236.22) (xy 121.92 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3586da73-b239-4143-903e-f3dfce3d0d9c")
+		(uuid "d491f902-2148-46c6-9147-e728fb28b9ee")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 121.92 238.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad52ca97-4087-4bfe-902f-d062db9847d7")
+		(property "Reference" "#PWR0970"
+			(at 121.92 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 121.92 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "366ed204-01b5-43e7-a257-116d864521d1")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#PWR0970")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 142.24 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "1805a6c6-2911-4e7c-a2c7-afd2966bf5bd")
+		(property "Reference" "TP9"
+			(at 143.51 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U4_L1"
+			(at 143.51 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 142.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 142.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 142.24 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "Do Not Place"
+			(at 143.51 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a69448f9-1ef9-4385-ab6a-8e4740c143d4")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 322.58 162.56) (xy 322.58 165.1)
+			(xy 142.24 236.22) (xy 142.24 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a0bd5f38-4a72-499a-9e77-b68158e323ce")
+		(uuid "949bdb2a-8633-429d-a7f9-bcbede42f626")
 	)
-	(label "U1_TS"
-		(at 308.61 162.56 90)
+	(label "U4_L1"
+		(at 142.24 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "557561f3-025e-4a67-b502-2214083d8d6d")
+		(uuid "c16f10e4-8bfe-4d00-9f71-9c7b69cff158")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 162.56 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5f82c4e4-5afb-4cf1-b1b0-a0e2cc829abc")
+		(property "Reference" "TP10"
+			(at 163.83 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U4_L2"
+			(at 163.83 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 162.56 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 162.56 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 1"
+			(at 162.56 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "856a27b5-1225-4aad-8623-e9b8376e12a0")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 162.56 236.22) (xy 162.56 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab55fd09-a698-49ea-b2e5-c46f74dd73b5")
+	)
+	(label "U4_L2"
+		(at 162.56 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d514dd2-3dbb-4aff-8fbe-c3de386213a9")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 182.88 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "52144683-f31f-410a-964d-fac5feb42391")
+		(property "Reference" "TP31"
+			(at 184.15 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U1_TS"
+			(at 184.15 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 182.88 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 182.88 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 2"
+			(at 182.88 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9cdf8139-d848-43de-9974-6a009cca3b05")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 182.88 236.22) (xy 182.88 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cc2275-7689-4bd8-b849-66cc61b8e20f")
+	)
+	(label "U1_TS"
+		(at 182.88 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ba68564-9220-468a-81a0-3595914f14ea")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 203.2 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "cf747b2c-54e5-4404-a20d-a8fbe18b2087")
+		(property "Reference" "TP34"
+			(at 204.47 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U4_EN"
+			(at 204.47 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 2"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cbf0f3b-7f8f-48f7-96fc-29cb7bb6fed2")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 236.22) (xy 203.2 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e938cf-b536-41a2-95f1-13a343a93784")
+	)
+	(label "U4_EN"
+		(at 203.2 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37b7e3fd-89b9-4a7e-8148-499ec5ba4169")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 223.52 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "72712724-3632-426b-ae09-8835f236df5a")
+		(property "Reference" "TP39"
+			(at 224.79 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U1_ISET"
+			(at 224.79 231.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 223.52 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 223.52 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 3"
+			(at 223.52 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "Do Not Place"
+			(at 224.79 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "f152d188-0d5e-4687-a500-b4df8431b0b0")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 223.52 236.22) (xy 223.52 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26934e17-9458-4537-bf56-8c807f92ef10")
+	)
+	(label "U1_ISET"
+		(at 223.52 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98301137-0237-41f4-bc4e-b4dc13bf4fbf")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 40.64 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7a1927e8-3027-4678-aecc-5936e0219b0d")
+		(property "Reference" "TP40"
+			(at 41.91 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U1_ILIM"
+			(at 41.91 252.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 40.64 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 3"
+			(at 40.64 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8cdff42-170d-4b19-9510-c5d23b13f09c")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 40.64 256.54) (xy 40.64 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60022659-7729-4361-99ed-e3e53de9cd35")
+	)
+	(label "U1_ILIM"
+		(at 40.64 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d76a69fd-693b-4400-a0b6-8b14838baa15")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c029450c-e8fd-49f6-be2e-38c790bb3754")
+		(property "Reference" "TP41"
+			(at 62.23 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U1_ITERM"
+			(at 62.23 252.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 60.96 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 3"
+			(at 60.96 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dae0c58-7ddb-427b-8a4b-5a83831b41cf")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 256.54) (xy 60.96 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ce4028-0ff1-4b3f-8abb-5b5598fcedc0")
+	)
+	(label "U1_ITERM"
+		(at 60.96 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c8936e5-697b-475f-b4eb-64c209da9572")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 81.28 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1f41f814-62e6-4ba7-9e0a-ab49b060f796")
+		(property "Reference" "TP45"
+			(at 82.55 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "J1_CC1"
+			(at 82.55 252.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 81.28 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 3"
+			(at 81.28 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bca1be40-5317-4b24-a35c-48654a870ca6")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 81.28 256.54) (xy 81.28 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcc2dc6b-b42e-4294-b124-e392f292ff12")
+	)
+	(label "J1_CC1"
+		(at 81.28 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2840e511-9c55-40aa-a866-965ffadba337")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "aeb1fbac-2288-42df-832b-960b4cfc3748")
+		(property "Reference" "TP46"
+			(at 102.87 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "J1_CC2"
+			(at 102.87 252.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test point, priority 3"
+			(at 101.6 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "Do Not Place"
+			(at 102.87 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b0abe4ad-61e2-4902-b500-a54335a65f68")
+		)
+		(instances
+			(project "gemini-airio"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "TP46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 256.54) (xy 101.6 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b77a25a-2d55-41d7-8fe0-c250921112c4")
+	)
+	(label "J1_CC2"
+		(at 101.6 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40ef7f4f-e012-4024-b2e0-28dcbbe06bc3")
 	)
 )
