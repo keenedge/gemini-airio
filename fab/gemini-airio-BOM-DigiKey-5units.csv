@@ -16,6 +16,7 @@ Digi-Key Part Number,Manufacturer Part Number,Manufacturer,Quantity,Qty per boar
 ,LTST-C190TBKT,Lite-On,10,1,5,D6,STAT_BLUE,LED_0603_1608Metric,
 ,BAT54T1G,onsemi,12,2,10,D7 D9,BAT54T1G,D_SOD-123,
 ,SMF5.0A,Littelfuse,7,1,5,D10,SMF5.0A,D_SOD-123F,
+,TYPE-C-31-M-12,Korean Hroparts Elec,6,1,5,J1,USB_C_16P,USB_C_Receptacle_HRO_TYPE-C-31-M-12,Not normally stocked at Digi-Key; buy from LCSC (C165948)
 455-1719-ND,S2B-PH-K-S,JST Sales America,6,1,5,J3,LIPO_1S,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,
 ,FTSH-105-01-L-DV,Samtec,6,1,5,J4,SWD_10P,PinHeader_2x05_P1.27mm_Vertical,Substitute for hanxia HX PZ1.27-2x5P ZZ; verify pins vs PinHeader_2x05_P1.27mm_Vertical
 ,F32Q-1A7H1-11024,Amphenol ICC,6,1,5,J5,ST7305_24P_FPC,Amphenol_F32Q-1A7x1-11024_1x24-1MP_P0.5mm_Horizontal,
