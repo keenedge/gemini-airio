@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "airio_local") (type "KiCad") (uri "${KIPRJMOD}/airio_local.pretty") (options "") (descr "Project-local custom footprints"))
+	(lib (name "TestPoint") (type "KiCad") (uri "${KIPRJMOD}/TestPoint.pretty") (options "") (descr "Project copy of the stock TestPoint library; TestPoint_Pad_D1.0mm uses 0.8 mm text"))
+)

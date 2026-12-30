@@ -1,0 +1,62 @@
+#VRML V2.0 utf8
+# Heltec HT-N5262M, simplified: 30 x 20 x 1.0 mm board + shield can to 3.2 mm
+Transform {
+  translation 0.00000 0.00000 0.19685
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.05 0.06
+          specularColor 0.25 0.25 0.25
+          shininess 0.2
+        }
+      }
+      geometry Box { size 11.81102 7.87402 0.39370 }
+    }
+  ]
+}
+Transform {
+  translation -0.01969 0.07874 0.82677
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.75 0.75 0.78
+          specularColor 0.25 0.25 0.25
+          shininess 0.8
+        }
+      }
+      geometry Box { size 8.46457 7.32283 0.86614 }
+    }
+  ]
+}
+Transform {
+  translation -5.47244 3.03150 0.62992
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.80 0.65 0.30
+          specularColor 0.25 0.25 0.25
+          shininess 0.6
+        }
+      }
+      geometry Box { size 0.78740 0.78740 0.47244 }
+    }
+  ]
+}
+Transform {
+  translation 5.27559 -2.99213 0.62992
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.80 0.65 0.30
+          specularColor 0.25 0.25 0.25
+          shininess 0.6
+        }
+      }
+      geometry Box { size 0.78740 0.78740 0.47244 }
+    }
+  ]
+}

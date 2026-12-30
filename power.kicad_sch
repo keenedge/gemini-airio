@@ -5,176 +5,12 @@
 	(uuid "f74b5c1f-79ea-43b7-9176-034e557feb37")
 	(paper "A3")
 	(title_block
-		(title "Gemini AirIO - Power, Solar, USB-C, LiPo & Regulators")
+		(title "Gemini AirIO - Power, USB-C, LiPo & Regulators")
 		(date "2026-12-13")
 		(rev "v2.0")
 		(company "Gemini AirIO")
 	)
 	(lib_symbols
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Battery_Management:AP9101CK6"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1992,193 +1828,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4360,6 +4009,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_SPDT"
 			(pin_names
 				(offset 0)
@@ -5978,7 +5791,7 @@
 		)
 		(uuid "2576c771-b9b8-4ae0-bc34-7d0f5ea8b81b")
 	)
-	(text "J3 pack options (BQ24074 TS sees ONE 10k NTC):\nDEFAULT BUILD (RT1 DNP) NEEDS A 3-WIRE NTC PACK OR IT WILL NOT CHARGE\na) 3-wire pack with NTC: J3 pin 3 = NTC, RT1 DNP\nb) 2-wire pack: plugs into J3 pins 1-2, fit RT1 (under the cell)\nNever fit RT1 with an NTC pack: 2 NTCs in parallel move the\ncold cut-off to about -15 C. With no NTC at all (TS open) charging never starts.\nQ5: reversed pack is blocked. D10: VBUS clamp, place at J1."
+	(text "Battery: 2-wire 1S protected pack on J3 (1 = BAT+, 2 = GND), no pack NTC.\nRT1 (10k NTC, always fitted) is the only thermistor on BQ24074 TS.\nThe TS pin sources ~75 uA itself, so there is no bias resistor:\nkeep the U1_TS trace short and away from switching nodes.\nRT1 layout: F.Cu island + tented thermal vias to a B.Cu pad under the pouch,\nall-layer keep-out ring, single 0.15 mm neck to GND.\nQ5: reversed pack is blocked. D10: VBUS clamp, place at J1."
 		(exclude_from_sim no)
 		(at 304.546 214.376 0)
 		(effects
@@ -5989,7 +5802,7 @@
 		)
 		(uuid "4637b54a-c3e9-435f-9e4c-658333623a30")
 	)
-	(text "1S PROTECTED LIPO CONNECTOR + BATTERY ADC DIVIDER"
+	(text "1S LIPO CONNECTOR (2-PIN) + RT1 NTC + BATTERY ADC"
 		(exclude_from_sim no)
 		(at 299.212 115.316 0)
 		(effects
@@ -6001,7 +5814,7 @@
 		)
 		(uuid "4dcc236f-6477-49f9-8e3e-629da721e086")
 	)
-	(text "USB-C + SOLAR INPUT & OR-ING"
+	(text "USB-C INPUT"
 		(exclude_from_sim no)
 		(at 31.75 31.75 0)
 		(effects
@@ -6013,7 +5826,7 @@
 		)
 		(uuid "8910f135-ced5-4fe7-87e5-4d76d274f51f")
 	)
-	(text "BQ24074 SOLAR/USB POWER-PATH LIPO CHARGER"
+	(text "BQ24074 USB POWER-PATH LIPO CHARGER"
 		(exclude_from_sim no)
 		(at 156.21 100.33 0)
 		(effects
@@ -6024,6 +5837,17 @@
 			(justify left bottom)
 		)
 		(uuid "971a81b6-c153-4098-b371-522a09da8972")
+	)
+	(text "RESET = POWER CYCLE: hold SW2 ~1 s.\nEN low turns +3V3 off: nRF52840, SX1262,\nMAX-M10S and LCD all get a power-on reset.\n(nRF pin reset P0.18 is an inner aQFN pad: unused)"
+		(exclude_from_sim no)
+		(at 259.08 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c85861cd-0801-474a-91f9-e26bbda391b6")
 	)
 	(junction
 		(at 67.31 69.85)
@@ -6056,12 +5880,6 @@
 		(uuid "7bfb84da-7369-4190-97cc-132c4988d1dc")
 	)
 	(junction
-		(at 129.54 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f4f63c6-b946-4158-9eb8-1790255fe9a1")
-	)
-	(junction
 		(at 140.97 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6090,12 +5908,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ad3ac111-c372-42e4-bbc5-de094f907b50")
-	)
-	(junction
-		(at 129.54 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b64938d1-8258-49f2-ad97-63363c37f396")
 	)
 	(junction
 		(at 67.31 67.31)
@@ -6193,13 +6005,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 129.54) (xy 115.57 129.54)
+			(xy 386.08 100.33) (xy 386.08 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "04624a8c-28e8-49f7-af65-cdcf4cfd8fc3")
+		(uuid "0233855d-1f1d-4d7f-bca6-c80e504a2df1")
 	)
 	(wire
 		(pts
@@ -6273,7 +6085,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 116.84) (xy 110.49 116.84)
+			(xy 106.68 116.84) (xy 140.97 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6333,16 +6145,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 129.54) (xy 129.54 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "274cfd0a-27b9-4bfe-b752-ae3ada586443")
-	)
-	(wire
-		(pts
 			(xy 241.3 172.72) (xy 243.84 172.72)
 		)
 		(stroke
@@ -6360,6 +6162,16 @@
 			(type default)
 		)
 		(uuid "2dead823-8d7e-4263-bb44-2e3b9c2dfee0")
+	)
+	(wire
+		(pts
+			(xy 325.12 162.56) (xy 322.58 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3586da73-b239-4143-903e-f3dfce3d0d9c")
 	)
 	(wire
 		(pts
@@ -6463,16 +6275,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 144.78) (xy 115.57 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "444c93ec-0a3e-419d-9773-9583c92d2a17")
-	)
-	(wire
-		(pts
 			(xy 295.91 67.31) (xy 295.91 72.39)
 		)
 		(stroke
@@ -6510,16 +6312,6 @@
 			(type default)
 		)
 		(uuid "49c8fcda-8858-492f-a000-ca623c6ea7e2")
-	)
-	(wire
-		(pts
-			(xy 129.54 129.54) (xy 129.54 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d244ee8-5b1a-45ab-8b6e-4186ac085486")
 	)
 	(wire
 		(pts
@@ -6913,6 +6705,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 100.33) (xy 375.92 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac08a42-f8e5-4583-9fe2-259c7974e7a9")
+	)
+	(wire
+		(pts
 			(xy 303.53 59.69) (xy 303.53 72.39)
 		)
 		(stroke
@@ -6940,16 +6742,6 @@
 			(type default)
 		)
 		(uuid "92a94228-6557-4375-8efa-82430790ac4d")
-	)
-	(wire
-		(pts
-			(xy 123.19 144.78) (xy 129.54 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "942dae12-bf24-49a6-9df1-4022c38f1519")
 	)
 	(wire
 		(pts
@@ -7063,16 +6855,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 129.54) (xy 129.54 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f03ae77-11d7-41f1-aa6d-fab886d8cc6e")
-	)
-	(wire
-		(pts
 			(xy 320.04 143.51) (xy 320.04 138.43)
 		)
 		(stroke
@@ -7083,13 +6865,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 132.08) (xy 105.41 132.08)
+			(xy 204.47 153.67) (xy 210.82 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a84249b9-d5e6-429a-9c1d-fda7c45308b1")
+		(uuid "a7813b89-77aa-4e4e-b944-41691d2c87f5")
 	)
 	(wire
 		(pts
@@ -7153,16 +6935,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 153.67) (xy 226.06 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b93132de-fd99-4df7-a084-6f5c0b45b328")
-	)
-	(wire
-		(pts
 			(xy 379.73 52.07) (xy 369.57 52.07)
 		)
 		(stroke
@@ -7170,16 +6942,6 @@
 			(type default)
 		)
 		(uuid "bb884450-204b-4293-860a-740b393caebd")
-	)
-	(wire
-		(pts
-			(xy 325.12 165.1) (xy 322.58 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf2812af-59e9-4998-84be-d502a8ed2823")
 	)
 	(wire
 		(pts
@@ -7253,16 +7015,6 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 162.56) (xy 325.12 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc004706-52ff-4fb0-b931-56ee31dfb12c")
-	)
-	(wire
-		(pts
 			(xy 220.98 182.88) (xy 213.36 182.88)
 		)
 		(stroke
@@ -7303,16 +7055,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 116.84) (xy 140.97 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2096cfe-72ff-4b67-9eb3-5b0346ac0afc")
-	)
-	(wire
-		(pts
 			(xy 349.25 59.69) (xy 344.17 59.69)
 		)
 		(stroke
@@ -7323,23 +7065,13 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 165.1) (xy 322.58 175.26)
+			(xy 322.58 162.56) (xy 322.58 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d9819abf-3776-42ac-b773-db1fcf594663")
-	)
-	(wire
-		(pts
-			(xy 140.97 113.03) (xy 140.97 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc9e4a66-d91d-4158-919f-85d856dbb19c")
 	)
 	(wire
 		(pts
@@ -7383,16 +7115,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 153.67) (xy 215.9 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7832783-a4fb-4b0a-bdff-eb2a596cadef")
-	)
-	(wire
-		(pts
 			(xy 331.47 80.01) (xy 334.01 80.01)
 		)
 		(stroke
@@ -7400,16 +7122,6 @@
 			(type default)
 		)
 		(uuid "e7b5da94-0884-47b2-a8fc-b4a6af8fa42e")
-	)
-	(wire
-		(pts
-			(xy 101.6 147.32) (xy 105.41 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e88db6a6-644e-442a-94a7-606c4ad2484f")
 	)
 	(wire
 		(pts
@@ -7501,25 +7213,15 @@
 		)
 		(uuid "fceba19f-02a6-4510-89f7-8ba854cb1da4")
 	)
-	(label "J2_PIN1"
-		(at 102.87 129.54 0)
+	(label "VSYS"
+		(at 368.3 92.71 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1310ad1b-3b62-412c-9e02-06176863c5c6")
-	)
-	(label "VIN_CHG"
-		(at 144.78 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "36dde339-e60e-4d11-81f7-76e7842a5d5c")
+		(uuid "1d350a62-3291-4f0f-b0ba-7e2be40887ef")
 	)
 	(label "J1_CC2"
 		(at 90.17 44.45 90)
@@ -7541,6 +7243,16 @@
 		)
 		(uuid "4ac911be-64c1-4aa4-b9d6-8a2d899ab637")
 	)
+	(label "U1_TS"
+		(at 308.61 162.56 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "557561f3-025e-4a67-b502-2214083d8d6d")
+	)
 	(label "U1_ISET"
 		(at 170.18 161.29 0)
 		(effects
@@ -7550,16 +7262,6 @@
 			(justify left bottom)
 		)
 		(uuid "564850b0-3d8f-4b8b-bcf7-e2f8909f2647")
-	)
-	(label "U1_TS"
-		(at 207.01 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "57e9cfe3-bf5b-4e95-9f47-f8f3a4c43f6d")
 	)
 	(label "U4_L1"
 		(at 323.85 62.23 180)
@@ -7571,16 +7273,6 @@
 		)
 		(uuid "6c27f6b4-c8ce-4672-b8d6-acc3d51bc428")
 	)
-	(label "U1_TS"
-		(at 321.31 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "75864c48-9943-4a2e-87d6-ad72552edb6d")
-	)
 	(label "VSYS"
 		(at 273.05 58.42 90)
 		(effects
@@ -7591,6 +7283,26 @@
 		)
 		(uuid "7ca1e287-d14a-4006-9c0f-84bf570ee87b")
 	)
+	(label "U4_EN"
+		(at 323.85 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84b03ce7-0c55-4fa4-8ed3-7c0c48760ed2")
+	)
+	(label "U4_EN"
+		(at 368.3 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "95faa464-0a18-4302-b64c-03166f901a4c")
+	)
 	(label "USB_D+"
 		(at 137.16 60.96 0)
 		(effects
@@ -7600,16 +7312,6 @@
 			(justify left bottom)
 		)
 		(uuid "a64b7ee2-787d-472a-9a96-01f79b4a7fa6")
-	)
-	(label "J9_PIN1"
-		(at 102.87 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "adb8be25-d0e8-47ca-8948-ba4a3af2323e")
 	)
 	(label "J1_CC2"
 		(at 67.31 59.69 0)
@@ -7660,6 +7362,16 @@
 			(justify left bottom)
 		)
 		(uuid "d46c0e59-3bca-4c62-bd00-07bbaad6fbc7")
+	)
+	(label "U1_TS"
+		(at 210.82 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d817f60c-0a1f-4d3b-bf5d-41026d4abed0")
 	)
 	(label "BAT_PACK"
 		(at 325.12 160.02 180)
@@ -7831,7 +7543,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 226.06 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7845,7 +7557,7 @@
 			(uuid "390d50e4-0638-4401-b274-ca394e857827")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR802")
 					(unit 1)
@@ -7907,7 +7619,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 52.07 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7921,7 +7633,7 @@
 			(uuid "fcce40dc-3969-4092-9e27-d41c959c1817")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR004")
 					(unit 1)
@@ -7983,7 +7695,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 369.57 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7997,187 +7709,9 @@
 			(uuid "0b1dd916-bb88-4669-90c1-aa2a7887f08d")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 114.3 116.84 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "134b5320-3bf1-47d0-a504-260e9bcbbeae")
-		(property "Reference" "D1"
-			(at 114.3 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB160M-40TR"
-			(at 114.3 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/RB160M-40.pdf"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ROHM RB160M-40TR 40V 1A Low-Leakage Schottky Diode (PMDU / SOD-123FL)"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ROHM Semiconductor"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RB160M-40TR"
-			(at 114.3 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "587fa3e3-ac2d-4530-ace9-961bae631d37")
-		)
-		(pin "2"
-			(uuid "a95efb1c-ea4d-44aa-9ad6-3b0f8c52fa3f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 105.41 147.32 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "147add4b-4ce2-4bc3-b562-1b67000d0f89")
-		(property "Reference" "#PWR013"
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1da336e-bb2d-4e66-a46f-412d597a3f62")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8237,7 +7771,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 72.39 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8251,7 +7785,7 @@
 			(uuid "ff07d9ea-ccc8-4710-a3fb-c88f81d1efd4")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR006")
 					(unit 1)
@@ -8313,7 +7847,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 140.97 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8327,7 +7861,7 @@
 			(uuid "da186b62-6a96-4a04-b3b6-d1c77406be0e")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR016")
 					(unit 1)
@@ -8388,7 +7922,7 @@
 				)
 			)
 		)
-		(property "Description" "47uF 6.3V X5R 0603 MLCC Capacitor (VSYS Main System Power-Path Bulk Cap)"
+		(property "Description" "Unpolarized capacitor"
 			(at 273.05 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8421,6 +7955,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C140782"
+			(at 273.05 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "405631d1-b412-4fe4-a18f-3040655317e7")
 		)
@@ -8428,9 +7973,85 @@
 			(uuid "0908c1fc-47f3-4c1a-b406-0db475bd288c")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 386.08 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "191b1c7e-829f-476f-b30a-2856e228ddcc")
+		(property "Reference" "#PWR966"
+			(at 386.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 386.08 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 386.08 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3957aeeb-25b9-4eb7-ba50-3f10b0554ad2")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#PWR966")
 					(unit 1)
 				)
 			)
@@ -8490,7 +8111,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 82.55 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8504,111 +8125,9 @@
 			(uuid "76091485-6493-4a08-b116-83b6d9c5ffce")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 96.52 144.78 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bdf68a6-97c7-4e2f-817a-c45415361a3d")
-		(property "Reference" "J9"
-			(at 96.52 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SOLAR_RIGHT"
-			(at 87.122 146.558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/JST_PH.pdf"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, right solar panel, B.Cu, opening faces the board centre (away from the bottom edge)"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "S2B-PH-K-S"
-			(at 96.52 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4400dc8-da9a-451c-8d05-c01bc72c3ed4")
-		)
-		(pin "2"
-			(uuid "b979fd65-dde6-4dc0-89fe-d1671b6b415f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -8668,7 +8187,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
 			(at 228.6 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8683,7 +8202,7 @@
 			(uuid "da498aab-c2a4-4589-b0ec-1126a932455a")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR709")
 					(unit 1)
@@ -8745,7 +8264,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 353.06 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8759,7 +8278,7 @@
 			(uuid "f6cb5d0c-346c-4d07-8ef1-be663aa01865")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#FLG057")
 					(unit 1)
@@ -8821,7 +8340,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 243.84 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8836,7 +8355,7 @@
 			(uuid "cad84c03-4451-467d-a181-d541b0ab8652")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR705")
 					(unit 1)
@@ -8897,7 +8416,7 @@
 				)
 			)
 		)
-		(property "Description" "Lite-On LTST-C190 Amber 0603 Indicator LED (BQ24074 ~CHG Charging Status)"
+		(property "Description" "Light emitting diode"
 			(at 224.79 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8930,6 +8449,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C157740"
+			(at 224.79 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 224.79 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f8c3af24-a5fd-40e8-8f45-dac154c4fd6c")
 		)
@@ -8937,85 +8478,9 @@
 			(uuid "fb3f66c0-9a9d-4161-8214-2ad3cf282516")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 140.97 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2201daa2-4d81-408e-80c9-523bc7b1b95f")
-		(property "Reference" "#FLG015"
-			(at 140.97 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 140.97 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 140.97 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 140.97 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b482845-f6d8-49b0-a544-c1cf2bf902c0")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#FLG015")
 					(unit 1)
 				)
 			)
@@ -9075,7 +8540,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 359.41 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9089,7 +8554,7 @@
 			(uuid "95af5748-ad1e-42b0-92a8-7f21f94c7fff")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR811")
 					(unit 1)
@@ -9150,7 +8615,7 @@
 				)
 			)
 		)
-		(property "Description" "TI TPS63031DSKR 3.3V Fixed High-Efficiency Buck-Boost Converter, 1A, VSON-10"
+		(property "Description" "Buck-Boost Converter, 1.8-5.5V Input Voltage, 1A Switch Current, 3.3V Output Voltage, VSON-10 (DSK0010A)"
 			(at 334.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9173,6 +8638,17 @@
 			)
 		)
 		(property "MPN" "TPS63031DSKR"
+			(at 334.01 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15516"
 			(at 334.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9217,111 +8693,9 @@
 			(uuid "cf23f4f5-e2d7-45f5-8fe1-9b3a890a4259")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 96.52 129.54 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cc38e0f-d3db-492a-bf0e-a965ab6a6b74")
-		(property "Reference" "J2"
-			(at 96.52 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SOLAR_LEFT"
-			(at 88.392 130.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/JST_PH.pdf"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole header, left solar panel, B.Cu, opening faces the board centre (away from the top edge)"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "S2B-PH-K-S"
-			(at 96.52 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b436b07c-b02f-46b6-8db8-f5a33567aa46")
-		)
-		(pin "2"
-			(uuid "ebdb3c72-36f0-47ef-b8f6-1c28e283538f")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -9380,7 +8754,7 @@
 				)
 			)
 		)
-		(property "Description" "DNP: optional extra +3V3 bypass at TPS63031 VOUT/PGND, fit only for EMI tuning (VINA bypass is C61)"
+		(property "Description" "Unpolarized capacitor"
 			(at 379.73 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9420,7 +8794,7 @@
 			(uuid "bde7cdee-8289-4761-8ab5-97d741d95a84")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C9")
 					(unit 1)
@@ -9483,7 +8857,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% 0603 BQ24074 PGOOD pull-up to +3V3"
+		(property "Description" "Resistor"
 			(at 247.65 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -9516,6 +8890,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 247.65 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ce46409-f8a3-4b17-90aa-2d8474f9d3ad")
 		)
@@ -9523,9 +8908,121 @@
 			(uuid "b61c1a60-2b90-4237-a279-d267c55d56ae")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 359.41 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35cc7c1e-a9ff-4058-9406-035396928a40")
+		(property "Reference" "C4"
+			(at 361.188 54.864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22uF"
+			(at 362.204 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A226ME15D"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84419"
+			(at 359.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54a9bfe8-ce43-4e5a-a3b2-6cc8daad9abf")
+		)
+		(pin "2"
+			(uuid "9b6fedaf-ac01-4b6f-be46-fc9845641942")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -9586,7 +9083,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 175.26 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9600,7 +9097,7 @@
 			(uuid "9ba35d6d-38c4-4e17-8603-0ae5e3c80066")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR951")
 					(unit 1)
@@ -9661,7 +9158,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0.1W 0603 Resistor (Amber Charge LED D4 Current-Limiting Resistor)"
+		(property "Description" "Resistor"
 			(at 237.49 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9694,6 +9191,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22548"
+			(at 237.49 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "316fe263-af6d-44b3-a5e6-33081d3be0c7")
 		)
@@ -9701,7 +9209,7 @@
 			(uuid "b719c3b8-c70d-4e05-a9ef-c7fd0cb892c9")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R7")
 					(unit 1)
@@ -9763,7 +9271,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 349.25 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9777,7 +9285,7 @@
 			(uuid "32a82b63-c003-40e4-a35e-0b7fc156356b")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR048")
 					(unit 1)
@@ -9794,7 +9302,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "40a051a5-8b70-44cf-b2da-fac4c9c70a7f")
 		(property "Reference" "RT1"
 			(at 299.974 171.45 0)
@@ -9807,7 +9315,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k B3435"
+		(property "Value" "10k B3380"
 			(at 295.148 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9818,7 +9326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "airio_local:NTC_Bead_D1.8mm_L4.0mm_P2.54mm_Horizontal"
+		(property "Footprint" "vario:NTC_0603_ThermalIsland"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9829,7 +9337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semitec-global.com/"
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=NCP18XH103F03RB"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9840,7 +9348,7 @@
 				)
 			)
 		)
-		(property "Description" "10k B3435 NTC bead thermistor, through-hole on B.Cu under the LiPo pouch, bead touching the cell. Fit ONLY when the pack has no NTC (never both)."
+		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9851,7 +9359,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SEMITEC"
+		(property "Manufacturer" "Murata"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9862,7 +9370,18 @@
 				)
 			)
 		)
-		(property "MPN" "103AT-2"
+		(property "MPN" "NCP18XH103F03RB"
+			(at 308.61 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C13564"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9880,7 +9399,7 @@
 			(uuid "ac868b49-d4b1-4c27-90c9-10360c586d74")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "RT1")
 					(unit 1)
@@ -9942,7 +9461,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 67.31 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,7 +9475,7 @@
 			(uuid "14341888-3b61-455c-b3e0-06a84ef8c363")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#FLG007")
 					(unit 1)
@@ -10018,7 +9537,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 273.05 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10032,7 +9551,7 @@
 			(uuid "06fda5b7-8efa-4a89-b6d1-9fbe3450cb38")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR026")
 					(unit 1)
@@ -10094,7 +9613,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 157.48 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10108,110 +9627,9 @@
 			(uuid "2d42c6cb-646f-4018-b0c6-806659077ec3")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 295.91 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4aee46c2-1071-4684-8f6c-fce319a8d958")
-		(property "Reference" "C7"
-			(at 297.434 61.214 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 298.45 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 10V X5R 0603 MLCC Capacitor (TPS63031 VSYS Input Bulk Capacitor)"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R61A106KE69D"
-			(at 295.91 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fd12e9d7-e452-4bd1-a9a9-c6ee32b21179")
-		)
-		(pin "2"
-			(uuid "0507e090-2ea5-4c85-abcf-4bd131012643")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -10272,7 +9690,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% 0603 BQ24074 CE pull-down: charging stays enabled while the nRF GPIO is floating/reset"
+		(property "Description" "Resistor"
 			(at 157.48 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10305,6 +9723,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 157.48 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02abc1b8-ffb8-4848-836d-e140b0b48c59")
 		)
@@ -10312,7 +9741,7 @@
 			(uuid "ad79df52-d330-4062-841e-a23d528b3df7")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R43")
 					(unit 1)
@@ -10353,7 +9782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10375,7 +9804,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 0402 X7R VINA control-stage bypass for TPS63031"
+		(property "Description" "Unpolarized capacitor"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10397,7 +9826,18 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM188R71C104KA01D"
+			(at 284.48 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45000"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10415,7 +9855,7 @@
 			(uuid "3c0208e9-d5dc-4940-b6dc-675deea45729")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C61")
 					(unit 1)
@@ -10477,7 +9917,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 320.04 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,7 +9931,7 @@
 			(uuid "fae079a3-8732-4774-b071-86e720cd7662")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR805")
 					(unit 1)
@@ -10552,7 +9992,7 @@
 				)
 			)
 		)
-		(property "Description" "TI BQ24074RGTR 1.5A USB/Solar 1S Li-Ion Charger with VIN-DPM & Power-Path, VQFN-16"
+		(property "Description" "USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16"
 			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -10575,6 +10015,17 @@
 			)
 		)
 		(property "MPN" "BQ24074RGTR"
+			(at 191.77 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54313"
 			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -10637,7 +10088,7 @@
 			(uuid "6ee0ee81-b87b-4aea-bb18-8cbfccd5de5c")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "U1")
 					(unit 1)
@@ -10698,7 +10149,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 10V X5R 0603 MLCC Capacitor (BQ24074 BAT_PROT Battery Terminal Cap)"
+		(property "Description" "Unpolarized capacitor"
 			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10731,6 +10182,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C77044"
+			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6385e87d-c04e-4a6b-9176-00e695872fcc")
 		)
@@ -10738,7 +10200,7 @@
 			(uuid "e4bbff0c-f6a9-4ba8-92fb-1098a9499ce4")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C3")
 					(unit 1)
@@ -10801,7 +10263,7 @@
 				)
 			)
 		)
-		(property "Description" "5.0V unidirectional 200W TVS (SOD-123FL) on USB VBUS: clamps hot-plug ringing for the nRF52840 VBUS pin (5.5V max). Place at J1."
+		(property "Description" "Zener diode"
 			(at 226.06 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10834,6 +10296,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C151296"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c974b9a-5f89-4e98-b088-9b3f85d6236a")
 		)
@@ -10841,7 +10314,7 @@
 			(uuid "7edcce2b-a973-401f-9019-d2e174fb7b7d")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "D10")
 					(unit 1)
@@ -10902,7 +10375,7 @@
 				)
 			)
 		)
-		(property "Description" "2.7k 1% 0.1W 0603 Resistor (BQ24074 ITERM = 45mA Termination)"
+		(property "Description" "Resistor"
 			(at 151.13 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10935,6 +10408,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C114612"
+			(at 151.13 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "10617eb9-2ddd-45ab-8a7f-eb7dd3cda077")
 		)
@@ -10942,7 +10426,7 @@
 			(uuid "05a3051b-6c94-4b9b-9928-b2cce698ebeb")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R6")
 					(unit 1)
@@ -11004,7 +10488,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 90.17 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11018,7 +10502,7 @@
 			(uuid "da0e67e0-fc96-46ad-a832-014cdd8bc5c7")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR009")
 					(unit 1)
@@ -11080,7 +10564,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 162.56 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11094,7 +10578,7 @@
 			(uuid "4e87b7ff-4a64-470b-9abb-ca5610a61133")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR024")
 					(unit 1)
@@ -11133,7 +10617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "vario:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11144,7 +10628,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gct.co/product/usb4105"
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11155,7 +10639,7 @@
 				)
 			)
 		)
-		(property "Description" "GCT USB4105 16-Pin USB 2.0 Type-C Receptacle (Charge + Native USB-FS), Horizontal SMT"
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11166,7 +10650,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GCT"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11177,7 +10661,18 @@
 				)
 			)
 		)
-		(property "MPN" "USB4105-GF-A"
+		(property "MPN" "TYPE-C-31-M-12"
+			(at 52.07 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C165948"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11240,7 +10735,7 @@
 			(uuid "9ced2d97-3451-4d1e-baca-ec7a61599e8f")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "J1")
 					(unit 1)
@@ -11301,7 +10796,7 @@
 				)
 			)
 		)
-		(property "Description" "5.1k 1% 0.1W 0603 Resistor (USB-C J1 CC2 UFP Pull-Down)"
+		(property "Description" "Resistor"
 			(at 90.17 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11334,6 +10829,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 90.17 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d5dde28d-7af3-465e-ba1a-323371648701")
 		)
@@ -11341,9 +10847,121 @@
 			(uuid "21f78c3e-9e47-4cbe-8542-803ae5d65a7c")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 381 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "828d4d1e-eb9d-4334-89b9-427f6caafdca")
+		(property "Reference" "SW2"
+			(at 381 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RESET"
+			(at 381 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C285519.pdf"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS645VK39-2 LFS"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C285519"
+			(at 381 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8652bc54-d8f4-4406-b7f3-7e36793a2464")
+		)
+		(pin "2"
+			(uuid "e289ca71-2766-420f-a44e-6ac0f9ad307b")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -11404,7 +11022,7 @@
 				)
 			)
 		)
-		(property "Description" "AO3401A P-MOSFET reverse-battery protection: drain to pack (J3.1), source to BAT/+BATT, gate to GND; conducts both ways (charge + discharge) once on, blocks a reversed pack"
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 			(at 314.96 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11437,6 +11055,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15127"
+			(at 314.96 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a319fef-c66f-42f4-8d8c-6a5b4fd9f6c4")
 		)
@@ -11447,7 +11076,7 @@
 			(uuid "53122b0e-73e9-4f3e-a578-2ba9c92bf2a0")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "Q5")
 					(unit 1)
@@ -11456,8 +11085,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 119.38 144.78 180)
+		(lib_id "Device:R")
+		(at 368.3 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11465,29 +11094,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8bee8360-d47b-4ead-9071-ca8d8f6c6165")
-		(property "Reference" "D8"
-			(at 119.38 140.97 0)
+		(uuid "8b17bff2-284e-4a68-977e-486c78a3d952")
+		(property "Reference" "R61"
+			(at 370.84 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "RB160M-40TR"
-			(at 119.38 148.59 0)
+		(property "Value" "100k"
+			(at 370.84 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 119.38 144.78 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11497,8 +11128,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/RB160M-40.pdf"
-			(at 119.38 144.78 0)
+		(property "Datasheet" "https://www.yageo.com"
+			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11508,8 +11139,8 @@
 				)
 			)
 		)
-		(property "Description" "ROHM RB160M-40TR 40V 1A Low-Leakage Schottky Diode (PMDU / SOD-123FL)"
-			(at 119.38 144.78 0)
+		(property "Description" "Resistor"
+			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11519,8 +11150,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ROHM Semiconductor"
-			(at 119.38 144.78 0)
+		(property "Manufacturer" "Yageo"
+			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11530,8 +11161,19 @@
 				)
 			)
 		)
-		(property "MPN" "RB160M-40TR"
-			(at 119.38 144.78 0)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 368.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11542,15 +11184,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "d611a0b1-4ce5-43a8-99bd-38deae19c7ac")
+			(uuid "87943303-620f-42d4-8904-feca87c06bc7")
 		)
 		(pin "2"
-			(uuid "8311048e-ada3-43d8-8ac5-a7f66bda5ec2")
+			(uuid "aff562ae-24fa-435f-b0b9-371d3217b10c")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "D8")
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -11609,7 +11251,7 @@
 				)
 			)
 		)
-		(property "Description" "1.8k 1% 0.1W 0603 Resistor (BQ24074 ISET = 494mA LiPo Charge)"
+		(property "Description" "Resistor"
 			(at 168.91 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -11642,6 +11284,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C185354"
+			(at 168.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aaafb793-7198-47b8-9eca-d17a2f63f1fc")
 		)
@@ -11649,7 +11302,7 @@
 			(uuid "def9285e-04d7-4dbe-af4b-8e1aa7d748b9")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R4")
 					(unit 1)
@@ -11712,7 +11365,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 171.45 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11726,7 +11379,7 @@
 			(uuid "19af8d66-2066-4120-96b7-e0442b1360e4")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR950")
 					(unit 1)
@@ -11788,7 +11441,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 191.77 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11802,7 +11455,7 @@
 			(uuid "ff7313d6-d34d-445e-99cd-9f56f9c40ffb")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR018")
 					(unit 1)
@@ -11832,7 +11485,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54ZFILM"
+		(property "Value" "BAT54T1G"
 			(at 224.79 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11853,7 +11506,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/BAT54.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C152458.pdf"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11864,7 +11517,7 @@
 				)
 			)
 		)
-		(property "Description" "ST BAT54ZFILM 30V 200mA Schottky Blocking Diode (Isolates 3.3V MCU P1.04 from VBUS CHG LED), SOD-123"
+		(property "Description" "Schottky diode"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11875,7 +11528,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "STMicroelectronics"
+		(property "Manufacturer" "onsemi"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11886,7 +11539,18 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54ZFILM"
+		(property "MPN" "BAT54T1G"
+			(at 224.79 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C152458"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11904,7 +11568,7 @@
 			(uuid "1c059b15-ac4b-4705-89bd-46e0bce3cbeb")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "D9")
 					(unit 1)
@@ -11966,7 +11630,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 247.65 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11980,287 +11644,9 @@
 			(uuid "a5e688a2-a53a-4940-8261-6db3e455e231")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR801")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 226.06 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9fe565aa-5d66-4876-a011-14e243c30f55")
-		(property "Reference" "#PWR021"
-			(at 226.06 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eacbb0f4-80c6-499c-bc6d-81454ff187bb")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 219.71 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a24cc64f-f9b4-4b10-a3dd-d74310a18d16")
-		(property "Reference" "R3"
-			(at 215.9 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k DNP"
-			(at 223.52 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Optional 10k through-hole (axial 0204, top side) DNP bypass on U1 TS: fit only to charge with no NTC at all (bench testing)"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "DNP"
-			(at 219.71 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a90d7f1-df93-43fa-b8f7-a75abc502af7")
-		)
-		(pin "2"
-			(uuid "fe2f8062-796d-42a5-b7d7-a1c2dcaa986e")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 119.38 129.54 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a37b0a9a-345d-40c8-861e-3bd5349d0a8f")
-		(property "Reference" "D2"
-			(at 119.38 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB160M-40TR"
-			(at 119.38 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "datasheets/RB160M-40.pdf"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ROHM RB160M-40TR 40V 1A Low-Leakage Schottky Diode (PMDU / SOD-123FL)"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ROHM Semiconductor"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RB160M-40TR"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c0721b4-357b-40ad-9164-83c97a00c11f")
-		)
-		(pin "2"
-			(uuid "9605e277-29c1-4195-b25c-c9261e071241")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -12319,7 +11705,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0603 Battery ADC Filter Capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 355.6 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -12352,6 +11738,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45000"
+			(at 355.6 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "138399d0-5cbf-4645-8313-21920db41eb8")
 		)
@@ -12359,7 +11756,7 @@
 			(uuid "999a7e2d-a2fc-4d79-a899-5757251d3e0f")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C69")
 					(unit 1)
@@ -12420,7 +11817,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 16V X5R 0603 MLCC Capacitor (BQ24074 VIN_CHG Input Decoupling)"
+		(property "Description" "Unpolarized capacitor"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -12453,6 +11850,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C86016"
+			(at 140.97 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4b2a43de-9dca-4b48-ada7-822dfae18070")
 		)
@@ -12460,7 +11868,7 @@
 			(uuid "92009777-52f2-4ce4-943b-4929d0998764")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C1")
 					(unit 1)
@@ -12522,7 +11930,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 334.01 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12536,7 +11944,7 @@
 			(uuid "42cd168c-0552-453e-aa6f-c9c6e80313a9")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR046")
 					(unit 1)
@@ -12598,7 +12006,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 226.06 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12612,7 +12020,7 @@
 			(uuid "67469c8a-7bb8-49b2-9d38-fed4e263978a")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR803")
 					(unit 1)
@@ -12674,7 +12082,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 308.61 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12688,86 +12096,9 @@
 			(uuid "d1cf689f-29ff-4e11-8164-60aeed1c5e36")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR806")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 105.41 132.08 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b1dac96e-6a31-4622-97a7-45bd82d65de9")
-		(property "Reference" "#PWR012"
-			(at 105.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da135f70-8304-4e64-ab81-3b6875c52e50")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -12827,7 +12158,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 168.91 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12841,7 +12172,7 @@
 			(uuid "c6a9407d-1b4d-4e47-a70a-6ccb873d5694")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR023")
 					(unit 1)
@@ -12903,7 +12234,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 106.68 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12917,7 +12248,7 @@
 			(uuid "030d4f91-d18a-4dd4-be75-4973410ed05e")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR014")
 					(unit 1)
@@ -12978,7 +12309,7 @@
 				)
 			)
 		)
-		(property "Description" "Nexperia PRTR5V0U2X Low-Capacitance USB 2.0 D+/D-/VBUS ESD Protection Diode, SOT-143"
+		(property "Description" "Ultra low capacitance double rail-to-rail ESD protection diode, SOT-143"
 			(at 116.84 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -13011,6 +12342,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C12333"
+			(at 116.84 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91247451-69c8-45b8-96b0-ccc939c913cc")
 		)
@@ -13024,7 +12366,7 @@
 			(uuid "fc69b9b7-4aea-4963-89b8-680fbe222b18")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "D3")
 					(unit 1)
@@ -13085,7 +12427,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 10V X5R 0603 MLCC Capacitor (TPS63031 +3V3 Output Bulk Capacitor)"
+		(property "Description" "Unpolarized capacitor"
 			(at 369.57 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13118,6 +12460,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C84419"
+			(at 369.57 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "170f1b3f-f260-4cf4-bfdc-bce8a295bdc6")
 		)
@@ -13125,7 +12478,7 @@
 			(uuid "9c0488ec-d679-4918-a380-c843fa245964")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C8")
 					(unit 1)
@@ -13187,7 +12540,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 151.13 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13201,7 +12554,7 @@
 			(uuid "63c1e77e-e7f3-4773-80bc-7e0cc8a8250e")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR025")
 					(unit 1)
@@ -13210,15 +12563,15 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 330.2 162.56 0)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 330.2 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "c4d93471-aef1-45fb-93c1-82712816c846")
 		(property "Reference" "J3"
 			(at 332.74 160.02 0)
@@ -13231,8 +12584,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LIPO_1S_NTC"
-			(at 326.39 170.18 0)
+		(property "Value" "LIPO_1S"
+			(at 326.39 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13242,8 +12595,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
-			(at 330.2 162.56 0)
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13254,7 +12607,7 @@
 			)
 		)
 		(property "Datasheet" "datasheets/JST_PH.pdf"
-			(at 330.2 162.56 0)
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13264,8 +12617,8 @@
 				)
 			)
 		)
-		(property "Description" "JST S3B-PH-K-S 3-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery along the long board edge (+X): 1 = BAT+ (via Q5), 2 = GND, 3 = pack 10k NTC to GND (leave open on 2-wire packs and fit RT1)"
-			(at 330.2 162.56 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13276,7 +12629,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 330.2 162.56 0)
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13286,8 +12639,19 @@
 				)
 			)
 		)
-		(property "MPN" "S3B-PH-K-S"
-			(at 330.2 162.56 0)
+		(property "MPN" "S2B-PH-K-S"
+			(at 330.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C173752"
+			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13303,11 +12667,8 @@
 		(pin "2"
 			(uuid "60802e4c-01b6-4f29-b4da-0061cfd41473")
 		)
-		(pin "3"
-			(uuid "d4777cfc-4af1-4dca-b112-b9333e24b3ae")
-		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "J3")
 					(unit 1)
@@ -13369,7 +12730,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 342.9 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -13384,7 +12745,7 @@
 			(uuid "634739bc-a4a0-4212-b5a0-edfda2372660")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR707")
 					(unit 1)
@@ -13446,7 +12807,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 379.73 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13460,9 +12821,121 @@
 			(uuid "eb8e850a-bbb3-4574-904b-9bf68ed264b0")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 295.91 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2d0e864-f745-4ece-af0c-486b6841d5a1")
+		(property "Reference" "C7"
+			(at 295.91 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 295.91 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61A106KE69D"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C77044"
+			(at 295.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad970fd1-2e5c-4f66-8cba-4c10f5a71d11")
+		)
+		(pin "2"
+			(uuid "f97b3487-95d9-432d-aefa-4e5e15e86bc4")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -13522,7 +12995,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 116.84 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13536,112 +13009,9 @@
 			(uuid "56c3bb5d-9cad-4dca-91c3-27a3841cf74e")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 359.41 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "deef8dfb-a08c-4710-8e09-1ac48de0dc10")
-		(property "Reference" "C71"
-			(at 359.918 54.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 360.172 59.436 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "22uF 10V X5R 0805 MLCC: 2nd TPS63031 VOUT capacitor (TI recommends 2x10uF effective at 3.3V)"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM21BR61A226ME51L"
-			(at 359.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0307cc2a-32a3-43dc-a72e-1a28bab93c51")
-		)
-		(pin "2"
-			(uuid "6d0f39b5-253f-480f-bad8-16dc79591455")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -13701,7 +13071,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 215.9 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13715,7 +13085,7 @@
 			(uuid "119ec8b6-a4e8-46f1-95d4-76cf12718f3c")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR027")
 					(unit 1)
@@ -13777,7 +13147,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 295.91 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13791,7 +13161,7 @@
 			(uuid "f88d56ae-72be-4c14-be6a-40c7aad6e623")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR047")
 					(unit 1)
@@ -13852,7 +13222,7 @@
 				)
 			)
 		)
-		(property "Description" "1M 1% 0603 Battery Voltage ADC Divider Top Resistor"
+		(property "Description" "Resistor"
 			(at 342.9 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -13885,6 +13255,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105578"
+			(at 342.9 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "abbe8f81-cbdb-4d08-9836-b72fbfe95a04")
 		)
@@ -13892,7 +13273,7 @@
 			(uuid "f082e8af-39f4-4ee2-be53-ac0269ee55b8")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R41")
 					(unit 1)
@@ -13954,7 +13335,7 @@
 				)
 			)
 		)
-		(property "Description" "Murata DFE252012F 1.5uH Shielded Power Inductor (TPS63031 3.3V Buck-Boost), 1008/2520"
+		(property "Description" "Inductor"
 			(at 313.69 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13987,6 +13368,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C909806"
+			(at 313.69 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c6456fe1-cf93-41c9-91dd-0cb3e551a2f3")
 		)
@@ -13994,7 +13386,7 @@
 			(uuid "0a7d7ce4-310c-46d0-9d4b-458b12d55a21")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "L1")
 					(unit 1)
@@ -14056,7 +13448,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 116.84 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14070,7 +13462,7 @@
 			(uuid "167c7915-26e7-48c2-986e-8d582f680acd")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR010")
 					(unit 1)
@@ -14132,7 +13524,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
 			(at 342.9 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -14147,7 +13539,7 @@
 			(uuid "1a75ab90-e0a0-4c55-a427-83ad1c7e5ce9")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR706")
 					(unit 1)
@@ -14208,7 +13600,7 @@
 				)
 			)
 		)
-		(property "Description" "5.1k 1% 0.1W 0603 Resistor (USB-C J1 CC1 UFP Pull-Down)"
+		(property "Description" "Resistor"
 			(at 82.55 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14241,6 +13633,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 82.55 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c89f4e2a-fb60-42f6-bed4-d85c301fc027")
 		)
@@ -14248,7 +13651,7 @@
 			(uuid "a6ff74f0-76f1-4ea4-bfdc-ff12e8af8976")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R1")
 					(unit 1)
@@ -14309,7 +13712,7 @@
 				)
 			)
 		)
-		(property "Description" "1.5k 1% 0.1W 0603 Resistor (BQ24074 ILIM = ~1.07A, used only in ILIM mode when the USB-C source advertises 1.5A or 3A)"
+		(property "Description" "Resistor"
 			(at 162.56 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -14342,6 +13745,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C114668"
+			(at 162.56 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86d0695e-16dd-4187-af9e-a222c349ed29")
 		)
@@ -14349,7 +13763,7 @@
 			(uuid "9d01f4fb-6e17-46a5-9f24-676f767735aa")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R5")
 					(unit 1)
@@ -14411,7 +13825,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
 			(at 215.9 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14426,7 +13840,7 @@
 			(uuid "2c6d0d88-581a-4258-b78e-fd419d905470")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR704")
 					(unit 1)
@@ -14488,7 +13902,7 @@
 				)
 			)
 		)
-		(property "Description" "1M 1% 0603 Battery Voltage ADC Divider Bottom Resistor"
+		(property "Description" "Resistor"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -14521,6 +13935,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105578"
+			(at 342.9 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "87ffc680-bce7-49e6-a83f-5c0095912ef8")
 		)
@@ -14528,353 +13953,12 @@
 			(uuid "30c43c63-71d7-4992-8575-9e6f97111666")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "R42")
 					(unit 1)
 				)
 			)
 		)
-	)
-	(label "U4_EN"
-		(at 323.85 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "84b03ce7-0c55-4fa4-8ed3-7c0c48760ed2")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 368.3 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b17bff2-284e-4a68-977e-486c78a3d952")
-		(property "Reference" "R61"
-			(at 370.84 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 370.84 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100k 1% 0603 U4 EN pull-up to VSYS; SW2 pulls EN low to power-cycle +3V3 (board reset)"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-07100KL"
-			(at 368.3 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87943303-620f-42d4-8904-feca87c06bc7")
-		)
-		(pin "2"
-			(uuid "aff562ae-24fa-435f-b0b9-371d3217b10c")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "R61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "VSYS"
-		(at 368.3 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d350a62-3291-4f0f-b0ba-7e2be40887ef")
-	)
-	(label "U4_EN"
-		(at 368.3 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "95faa464-0a18-4302-b64c-03166f901a4c")
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 381 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "828d4d1e-eb9d-4334-89b9-427f6caafdca")
-		(property "Reference" "SW2"
-			(at 381 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RESET"
-			(at 381 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/c-k/PTS645VL39-2-LFS/1146765"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "C&K PTS645VL39-2 LFS 6x6mm right-angle (side-press) through-hole tactile switch, 130 gf, MCU hardware reset, mounted on B.Cu (back) at the bottom edge, actuator pointing out past the edge"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "C&K"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PTS645VL39-2 LFS"
-			(at 381 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8652bc54-d8f4-4406-b7f3-7e36793a2464")
-		)
-		(pin "2"
-			(uuid "e289ca71-2766-420f-a44e-6ac0f9ad307b")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 368.3 100.33) (xy 375.92 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ac08a42-f8e5-4583-9fe2-259c7974e7a9")
-	)
-	(wire
-		(pts
-			(xy 386.08 100.33) (xy 386.08 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0233855d-1f1d-4d7f-bca6-c80e504a2df1")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 386.08 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "191b1c7e-829f-476f-b30a-2856e228ddcc")
-		(property "Reference" "#PWR966"
-			(at 386.08 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 386.08 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 386.08 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 386.08 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 386.08 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3957aeeb-25b9-4eb7-ba50-3f10b0554ad2")
-		)
-		(instances
-			(project "gemini-airio"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR966")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "RESET = POWER CYCLE: hold SW2 ~1 s.\nEN low turns +3V3 off: nRF52840, SX1262,\nMAX-M10S and LCD all get a power-on reset.\n(nRF pin reset P0.18 is an inner aQFN pad: unused)"
-		(exclude_from_sim no)
-		(at 259.08 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c85861cd-0801-474a-91f9-e26bbda391b6")
 	)
 )

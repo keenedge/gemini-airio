@@ -197,6 +197,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Antenna_Chip"
 			(pin_numbers
 				(hide yes)
@@ -2312,6 +2435,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TEST POINTS (added 2026-12-27). Placement = Do Not Place: no room on the PCB, excluded from board."
+		(exclude_from_sim no)
+		(at 27.94 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3cdaf94-828a-4258-b58a-139702bc2220")
+	)
 	(text "MAX-M10S GNSS RECEIVER (POWER-GATED + HOT-START BACKUP)"
 		(exclude_from_sim no)
 		(at 132.08 88.9 0)
@@ -2618,6 +2752,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 101.6) (xy 50.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fd055aa-6615-4df3-b9c0-5e2dad575fa5")
+	)
+	(wire
+		(pts
 			(xy 154.94 107.95) (xy 154.94 111.76)
 		)
 		(stroke
@@ -2645,6 +2789,16 @@
 			(type default)
 		)
 		(uuid "5817e933-80e8-498b-9df8-ab16a575a14d")
+	)
+	(wire
+		(pts
+			(xy 30.48 101.6) (xy 30.48 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "620f93c3-bb37-4b8b-8887-3fb58a25b827")
 	)
 	(wire
 		(pts
@@ -2947,6 +3101,26 @@
 		(uuid "ffb8160f-067d-4933-81c0-d9a90acaa149")
 	)
 	(label "U11_V_BCKP"
+		(at 50.8 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44f3ea25-b081-4f73-bdb2-b5177e5a196f")
+	)
+	(label "VCC_GPS"
+		(at 30.48 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "57378a56-16d9-45fb-84f1-7c7f675f4b6d")
+	)
+	(label "U11_V_BCKP"
 		(at 218.44 135.89 90)
 		(effects
 			(font
@@ -3084,7 +3258,7 @@
 				)
 			)
 		)
-		(property "Description" "Pulse W3011 1.575GHz Ceramic GNSS Chip Antenna (MAX-M10S, Top Exposed Edge), 3.2x1.6mm"
+		(property "Description" "Ceramic chip antenna with pin for PCB trace"
 			(at 289.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3117,6 +3291,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C6604735"
+			(at 289.56 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "18681da2-6ab7-423f-8910-3fee065f2941")
 		)
@@ -3124,7 +3309,7 @@
 			(uuid "ee95a9dd-d70a-4b23-8bce-1dd180b55938")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "AE2")
 					(unit 1)
@@ -3186,7 +3371,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 171.45 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3200,7 +3385,7 @@
 			(uuid "114e51fe-29e7-4c3d-9612-b572843f7b31")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR154")
 					(unit 1)
@@ -3262,7 +3447,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 130.81 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3277,9 +3462,87 @@
 			(uuid "eae2a066-1dda-4d93-9bb4-0488c3faabf2")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR711")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 30.48 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1c6f5168-0876-4ec7-ba83-b574605c3960")
+		(property "Reference" "TP7"
+			(at 31.75 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VCC_GPS"
+			(at 31.75 97.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 30.48 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 30.48 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 30.48 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15f4295f-1051-4490-bd41-381ca9a03f3d")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -3339,7 +3602,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 152.4 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3353,7 +3616,7 @@
 			(uuid "2fcce1d9-d298-419e-be6d-5b07c2126392")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#FLG160")
 					(unit 1)
@@ -3415,7 +3678,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 137.16 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3429,7 +3692,7 @@
 			(uuid "1f5bd2bd-214a-4c1c-8c52-82d9e4a16c25")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR152")
 					(unit 1)
@@ -3491,7 +3754,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 292.1 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3505,7 +3768,7 @@
 			(uuid "f860b6a3-e19d-4de8-b217-af926c43dd4e")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR191")
 					(unit 1)
@@ -3567,7 +3830,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 154.94 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3581,7 +3844,7 @@
 			(uuid "9e469c55-5c4e-4427-b684-7434e5067275")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR151")
 					(unit 1)
@@ -3642,7 +3905,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF 10V X7R 0603 MLCC Capacitor (MAX-M10S V_BCKP Backup Retention Capacitor)"
+		(property "Description" "Unpolarized capacitor"
 			(at 238.76 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3675,6 +3938,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C77046"
+			(at 238.76 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82250e73-4cf4-45c9-95e5-086c215706db")
 		)
@@ -3682,7 +3956,7 @@
 			(uuid "7bc805f7-d377-4d93-846a-f4f81d7bfbfd")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "C30")
 					(unit 1)
@@ -3711,7 +3985,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54ZFILM"
+		(property "Value" "BAT54T1G"
 			(at 139.7 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,7 +4006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/BAT54.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C152458.pdf"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3743,7 +4017,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics BAT54ZFILM 30V 200mA Schottky Diode (+3V3 to MAX-M10S V_BCKP Hot-Start), SOD-123"
+		(property "Description" "Schottky diode"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3754,7 +4028,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "STMicroelectronics"
+		(property "Manufacturer" "onsemi"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3765,7 +4039,18 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54ZFILM"
+		(property "MPN" "BAT54T1G"
+			(at 139.7 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C152458"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3783,9 +4068,98 @@
 			(uuid "2ab0eeee-498a-4b03-bdda-0be82f46db61")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 50.8 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "77c1ca09-af0b-4594-9144-1295217fa576")
+		(property "Reference" "TP38"
+			(at 52.07 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U11_V_BCKP"
+			(at 52.07 97.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Placement" "Do Not Place"
+			(at 52.07 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d6d31490-67a1-4056-ade2-20ac282e4373")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
+					(reference "TP38")
 					(unit 1)
 				)
 			)
@@ -3844,7 +4218,7 @@
 				)
 			)
 		)
-		(property "Description" "u-blox MAX-M10S-00B Concurrent Multi-Constellation GNSS Receiver Module, LCC-18"
+		(property "Description" "GNSS Module MAX M10, VCC 1.65V to 3.6V"
 			(at 218.44 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3867,6 +4241,17 @@
 			)
 		)
 		(property "MPN" "MAX-M10S-00B"
+			(at 218.44 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4153167"
 			(at 218.44 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3932,7 +4317,7 @@
 			(uuid "308d39bf-c5d4-490e-810e-77981fa8f649")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "U11")
 					(unit 1)
@@ -3971,7 +4356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3982,7 +4367,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=LQW15AN"
+		(property "Datasheet" "https://www.yageo.com"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3993,7 +4378,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohm / Matching Inductor 0402 (GNSS Chip Antenna AE2 Pi-Match Series Element)"
+		(property "Description" "Inductor"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4015,7 +4400,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-070RL"
+		(property "MPN" "RC0603JR-070RL"
+			(at 275.59 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C95177"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4033,7 +4429,7 @@
 			(uuid "1f5029d6-5f18-4d5e-9af0-2f64a1cc2c80")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "L9")
 					(unit 1)
@@ -4094,7 +4490,7 @@
 				)
 			)
 		)
-		(property "Description" "AOS AO3401A -30V -4.0A P-Channel MOSFET (High-Side GNSS VCC_GPS Load Switch), SOT-23"
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 			(at 152.4 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4127,6 +4523,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15127"
+			(at 152.4 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57047d1d-aa62-4960-8fb8-8636303211fb")
 		)
@@ -4137,7 +4544,7 @@
 			(uuid "d7ab5952-b104-44b3-9c14-4f960d932aa9")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "Q4")
 					(unit 1)
@@ -4176,7 +4583,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 266.7 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4198,7 +4605,7 @@
 				)
 			)
 		)
-		(property "Description" "Matching Capacitor DNP 0402 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 1)"
+		(property "Description" "Unpolarized capacitor"
 			(at 266.7 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4238,7 +4645,7 @@
 			(uuid "308ae1ed-cb69-411b-a3ab-4a515f86eb30")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "C59")
 					(unit 1)
@@ -4299,7 +4706,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% 0.1W 0603 Resistor (Q4 GNSS P-MOSFET Gate Default-Off Pull-Up)"
+		(property "Description" "Resistor"
 			(at 137.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4332,6 +4739,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 137.16 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97ed43b3-8a9a-47bf-a3ef-171be1b33d1f")
 		)
@@ -4339,7 +4757,7 @@
 			(uuid "32d92bd6-09cc-4efe-9674-d9cb0b3bbf1d")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "R25")
 					(unit 1)
@@ -4378,7 +4796,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4400,7 +4818,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohm 0402 Jumper Resistor (GNSS MAX-M10S RF_IN to Chip Antenna AE2 Select)"
+		(property "Description" "Resistor"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4422,7 +4840,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-070RL"
+		(property "MPN" "RC0603JR-070RL"
+			(at 255.27 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C95177"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4440,7 +4869,7 @@
 			(uuid "59478eeb-f8e8-423a-893d-8b22920ac462")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "R31")
 					(unit 1)
@@ -4502,7 +4931,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 179.07 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4516,7 +4945,7 @@
 			(uuid "4e23c69f-1b07-4e5b-94b9-a466fc3e7c0b")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR155")
 					(unit 1)
@@ -4555,7 +4984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+		(property "Footprint" "vario:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 			(at 278.13 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4577,7 +5006,7 @@
 				)
 			)
 		)
-		(property "Description" "Hirose U.FL-R-SMT-1 50 Ohm Micro Coaxial Receptacle (External GNSS Antenna, Top Edge)"
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 278.13 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4610,6 +5039,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C88373"
+			(at 278.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b5e3d425-a91a-4d55-b7ca-bd3bef1e047e")
 		)
@@ -4617,7 +5057,7 @@
 			(uuid "0b1278b4-dd45-464f-a476-c9e6aac07c10")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "J7")
 					(unit 1)
@@ -4656,7 +5096,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 255.27 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4678,7 +5118,7 @@
 				)
 			)
 		)
-		(property "Description" "0 Ohm 0402 Jumper Resistor DNP (GNSS MAX-M10S RF_IN to External U.FL J7 Select)"
+		(property "Description" "Resistor"
 			(at 255.27 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4718,7 +5158,7 @@
 			(uuid "f80d3355-5665-44c2-8664-e91577f2ef3e")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "R32")
 					(unit 1)
@@ -4780,7 +5220,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 152.4 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4794,7 +5234,7 @@
 			(uuid "b49003a7-8cd1-44b0-b650-79af36f25ea1")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#FLG153")
 					(unit 1)
@@ -4833,7 +5273,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4844,7 +5284,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2991175.pdf"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4855,7 +5295,7 @@
 				)
 			)
 		)
-		(property "Description" "1.8pF 0402 C0G/NP0 shunt matching capacitor for Pulse W3011 GNSS antenna"
+		(property "Description" "Unpolarized capacitor"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4866,7 +5306,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4877,7 +5317,18 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1555C1H1R8BA01D"
+		(property "MPN" "0603CG1R8B500NT"
+			(at 287.02 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2991175"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4895,7 +5346,7 @@
 			(uuid "658387c4-d764-4b3c-bfe0-c7410d9fc1a7")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "C60")
 					(unit 1)
@@ -4956,7 +5407,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (MAX-M10S GNSS VCC_GPS HF Decoupling)"
+		(property "Description" "Unpolarized capacitor"
 			(at 171.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4989,6 +5440,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45000"
+			(at 171.45 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36348de5-f98d-41d0-8e28-40e0b1a61905")
 		)
@@ -4996,7 +5458,7 @@
 			(uuid "1c3e160d-2d10-4d15-ab2d-6abe5e70e867")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "C28")
 					(unit 1)
@@ -5057,7 +5519,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 10V X5R 0603 MLCC Capacitor (MAX-M10S GNSS VCC_GPS Bulk Capacitor)"
+		(property "Description" "Unpolarized capacitor"
 			(at 179.07 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5090,6 +5552,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C86016"
+			(at 179.07 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8538c859-cf67-4495-b7a2-f0ca0cab1102")
 		)
@@ -5097,7 +5570,7 @@
 			(uuid "570e3b0c-544d-40eb-a54e-23d965badccf")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "C29")
 					(unit 1)
@@ -5159,7 +5632,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 218.44 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5173,7 +5646,7 @@
 			(uuid "98017f72-a460-45b9-94c0-591f6e2f5e2c")
 		)
 		(instances
-			(project "gemini-airio"
+			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "#PWR161")
 					(unit 1)
