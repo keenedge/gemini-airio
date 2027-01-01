@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.0,
-          "width": 1.05
+          "height": 0.775,
+          "width": 0.25
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -81,7 +81,12 @@
           "width": 0.3
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|126892500|102772500|075d2197-2b77-4bec-be6c-a722b3ca095e|4dc9ce05-bdf6-465f-99d4-7e75329cb649|F.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -535,7 +540,9 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "vario"
+    ],
     "pinned_symbol_libs": [
       "vario"
     ]
@@ -775,6 +782,14 @@
       {
         "netclass": "GND",
         "pattern": "GND"
+      },
+      {
+        "netclass": "PWR_HI",
+        "pattern": "/Power/CHG_VIN"
+      },
+      {
+        "netclass": "PWR_HI",
+        "pattern": "/Power/REG_VIN"
       }
     ]
   },
@@ -782,7 +797,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "plots/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -919,13 +934,17 @@
         "uuid": "e2dfb46b-fe9d-4d0c-a87d-012afab8c548"
       }
     ],
-    "used_designators": "#PWR1,C4-5",
+    "used_designators": "#PWR1,C4-5,U2-3",
     "variants": []
   },
   "sheets": [
     [
       "e2dfb46b-fe9d-4d0c-a87d-012afab8c548",
       "vario"
+    ],
+    [
+      "073fce8b-2ad1-4bfd-b029-653d591121e4",
+      "Heltec V3"
     ],
     [
       "0aa94588-d99c-42a6-b619-9e05fea14bd1",

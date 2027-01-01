@@ -2602,6 +2602,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 101.6) (xy 137.16 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13748b1f-7b49-4450-8ad5-b325aad98da7")
+	)
+	(wire
+		(pts
 			(xy 154.94 111.76) (xy 213.36 111.76)
 		)
 		(stroke
@@ -2669,16 +2679,6 @@
 			(type default)
 		)
 		(uuid "2f728bd5-4440-4949-afd0-f8d95152ed9b")
-	)
-	(wire
-		(pts
-			(xy 154.94 124.46) (xy 154.94 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35de3ae1-2cbc-44fb-850e-b1ede685f384")
 	)
 	(wire
 		(pts
@@ -3214,7 +3214,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "06ec0ce1-d9e7-46b1-91d2-1125bc958090")
 		(property "Reference" "AE2"
 			(at 289.56 133.35 0)
@@ -3247,7 +3247,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/Pulse_W3011.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Pulse_W3011.pdf"
 			(at 289.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3258,7 +3258,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic chip antenna with pin for PCB trace"
+		(property "Description" "Pulse W3011 1.575GHz Ceramic GNSS Chip Antenna (MAX-M10S, Top Exposed Edge), 3.2x1.6mm"
 			(at 289.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3373,6 +3373,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 171.45 139.7 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3403,9 +3404,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "11aab208-778f-4c41-9af1-af5146567b30")
-		(property "Reference" "#PWR711"
-			(at 130.81 177.8 0)
+		(uuid "1aa96ca2-2e8b-4c1e-9f58-bba01baa2ef7")
+		(property "Reference" "#PWR7005"
+			(at 130.81 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3416,7 +3417,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 130.81 172.72 0)
+			(at 130.81 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3459,12 +3460,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "eae2a066-1dda-4d93-9bb4-0488c3faabf2")
+			(uuid "13a40381-ec0b-41f1-a4a7-6b1cc076e134")
 		)
 		(instances
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
-					(reference "#PWR711")
+					(reference "#PWR7005")
 					(unit 1)
 				)
 			)
@@ -3479,7 +3480,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp no)
+		(dnp yes)
 		(uuid "1c6f5168-0876-4ec7-ba83-b574605c3960")
 		(property "Reference" "TP7"
 			(at 31.75 95.25 0)
@@ -3525,7 +3526,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, priority 1"
 			(at 30.48 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3604,6 +3605,7 @@
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 152.4 172.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3626,7 +3628,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 137.16 101.6 0)
+		(at 127 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3636,7 +3638,7 @@
 		(dnp no)
 		(uuid "356cf960-e85d-445e-b7fd-7bf0f2009512")
 		(property "Reference" "#PWR152"
-			(at 137.16 101.6 0)
+			(at 127 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3647,7 +3649,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 137.16 97.79 0)
+			(at 127 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3657,7 +3659,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 101.6 0)
+			(at 127 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3668,7 +3670,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 101.6 0)
+			(at 127 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3679,7 +3681,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 137.16 101.6 0)
+			(at 127 101.6 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3756,6 +3759,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 292.1 185.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3778,7 +3782,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 154.94 121.92 0)
+		(at 137.16 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3786,9 +3790,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3fee1566-e91b-457f-ad2d-7246dd3a599f")
-		(property "Reference" "#PWR151"
-			(at 154.94 121.92 0)
+		(uuid "4bdcec66-33aa-42b0-8b25-550de85a87f1")
+		(property "Reference" "#PWR7007"
+			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3799,7 +3803,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 162.814 124.714 0)
+			(at 137.16 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3809,7 +3813,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 121.92 0)
+			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3820,7 +3824,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 121.92 0)
+			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3831,7 +3835,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 154.94 121.92 0)
+			(at 137.16 101.6 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3841,12 +3846,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9e469c55-5c4e-4427-b684-7434e5067275")
+			(uuid "975d743e-40ed-4143-99f3-48552ff221a4")
 		)
 		(instances
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
-					(reference "#PWR151")
+					(reference "#PWR7007")
 					(unit 1)
 				)
 			)
@@ -3861,7 +3866,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "60d9967f-b77c-4088-a757-a261c7007350")
 		(property "Reference" "C30"
 			(at 234.95 180.34 0)
@@ -3894,7 +3899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61E105KA12D.pdf"
 			(at 238.76 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3905,7 +3910,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 10V X7R 0603 MLCC Capacitor (MAX-M10S V_BCKP Backup Retention Capacitor)"
 			(at 238.76 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -3973,7 +3978,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "61315eaf-8c96-4925-963b-989a5d388724")
 		(property "Reference" "D7"
 			(at 139.7 173.99 0)
@@ -4006,7 +4011,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C152458.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/onsemi_BAT54T1G.pdf"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -4017,7 +4022,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "onsemi BAT54T1G 30V 200mA Schottky Diode, SOD-123"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -4071,6 +4076,83 @@
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
 					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 154.94 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7470f02e-5895-46d2-9a45-104b353be1e8")
+		(property "Reference" "#PWR7006"
+			(at 154.94 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 154.94 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 154.94 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52c53ded-9ef7-4aad-8e4b-11f17c69f7e7")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/78a20fd5-e063-4e33-930f-83fc32c055ea"
+					(reference "#PWR7006")
 					(unit 1)
 				)
 			)
@@ -4174,7 +4256,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "78c3ce31-a463-4804-9c5a-68c834992744")
 		(property "Reference" "U11"
 			(at 218.44 156.21 0)
@@ -4207,7 +4289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/MAX-M10S.pdf"
 			(at 218.44 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -4218,7 +4300,7 @@
 				)
 			)
 		)
-		(property "Description" "GNSS Module MAX M10, VCC 1.65V to 3.6V"
+		(property "Description" "u-blox MAX-M10S-00B Concurrent Multi-Constellation GNSS Receiver Module, LCC-18"
 			(at 218.44 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -4334,7 +4416,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "7b173f90-3375-488b-9c0d-82bbdddf570a")
 		(property "Reference" "L9"
 			(at 275.59 143.764 0)
@@ -4367,7 +4449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4378,7 +4460,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "0 Ohm / Matching Inductor 0603 (GNSS Chip Antenna AE2 Pi-Match Series Element)"
 			(at 275.59 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4446,7 +4528,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "7ca19d77-c704-4153-8522-2168cd33dc57")
 		(property "Reference" "Q4"
 			(at 152.4 115.57 0)
@@ -4479,7 +4561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/AO3401A.pdf"
 			(at 152.4 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4490,7 +4572,7 @@
 				)
 			)
 		)
-		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+		(property "Description" "AOS AO3401A -30V -4.0A P-Channel MOSFET (High-Side GNSS VCC_GPS Load Switch), SOT-23"
 			(at 152.4 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4594,7 +4676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
 			(at 266.7 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4605,7 +4687,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Matching Capacitor DNP 0603 C0G/NP0 (GNSS Chip Antenna AE2 Pi-Match Shunt 1)"
 			(at 266.7 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4662,7 +4744,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8d896469-8f3a-440c-9954-2de31308ecdb")
 		(property "Reference" "R25"
 			(at 137.16 105.41 0)
@@ -4695,7 +4777,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 137.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4706,7 +4788,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100k 1% 0.1W 0603 Resistor (Q4 GNSS P-MOSFET Gate Default-Off Pull-Up)"
 			(at 137.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4774,7 +4856,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "af2a53f9-fedb-47c1-821a-79c413f2acb4")
 		(property "Reference" "R31"
 			(at 255.27 143.764 0)
@@ -4807,7 +4889,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4818,7 +4900,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "0 Ohm 0603 Jumper Resistor (GNSS MAX-M10S RF_IN to Chip Antenna AE2 Select)"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4933,6 +5015,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 179.07 139.7 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4962,7 +5045,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "bf0f667b-465c-4922-af85-6d036a371a3b")
 		(property "Reference" "J7"
 			(at 278.13 168.91 0)
@@ -4995,7 +5078,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.hirose.com/product/series/U.FL"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Hirose_UFL.pdf"
 			(at 278.13 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5006,7 +5089,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" "Hirose U.FL-R-SMT-1 50 Ohm Micro Coaxial Receptacle (External GNSS Antenna, Top Edge)"
 			(at 278.13 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5107,7 +5190,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 255.27 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5118,7 +5201,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "0 Ohm 0603 Jumper Resistor DNP (GNSS MAX-M10S RF_IN to External U.FL J7 Select)"
 			(at 255.27 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5222,6 +5305,7 @@
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 152.4 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5251,7 +5335,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "da9b123c-01fb-4087-95b7-31eb6e8fdf40")
 		(property "Reference" "C60"
 			(at 290.83 152.4 0)
@@ -5284,7 +5368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2991175.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/FH_0603CG1R8B500NT.pdf"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -5295,7 +5379,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1.8pF 0603 C0G/NP0 +/-0.1pF shunt matching capacitor for Pulse W3011 GNSS antenna"
 			(at 287.02 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -5363,7 +5447,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ec3d7c41-164f-460c-b704-ba9000229862")
 		(property "Reference" "C28"
 			(at 171.45 129.54 0)
@@ -5396,7 +5480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
 			(at 171.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5407,7 +5491,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 16V X7R 0603 MLCC Capacitor (MAX-M10S GNSS VCC_GPS HF Decoupling)"
 			(at 171.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5475,7 +5559,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f00a120e-9f2f-423e-8564-2cc8cd3645f0")
 		(property "Reference" "C29"
 			(at 179.07 129.54 0)
@@ -5508,7 +5592,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61C475KAAJD.pdf"
 			(at 179.07 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5519,7 +5603,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "4.7uF 10V X5R 0603 MLCC Capacitor (MAX-M10S GNSS VCC_GPS Bulk Capacitor)"
 			(at 179.07 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5634,6 +5718,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 218.44 184.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

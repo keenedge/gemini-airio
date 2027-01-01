@@ -1,0 +1,88 @@
+(footprint "MECH_LCD_YDP290H001_FPC_Cbend"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3D mechanical reference (board only, no copper, not in BOM or position files): Osptek YDP290H001-V3 2.9in screen with its FPC C-bent back into J5. Origin and rotation must equal J5 (173.6375, 122.585, rot 90); model frame = J5 model frame.")
+	(tags "LCD screen ST7305 YDP290H001 mechanical 3D virtual")
+	(property "Reference" "MECH_LCD"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d4b08792-637c-452b-bfcc-5a664b3d06f1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "YDP290H001_LCD_FPC_Cbend"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6e237070-77d7-43c7-ba5f-05b83ec77675")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "datasheets/Osptek_YDP290H001-V3.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae00198d-3fad-497d-a551-c80dcae14f01")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "3D mechanical reference (board only, no copper, not in BOM or position files): Osptek YDP290H001-V3 2.9in screen with its FPC C-bent back into J5. Origin and rotation must equal J5 (173.6375, 122.585, rot 90); model frame = J5 model frame."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b6900765-5255-4a4e-9d18-7bc683a7d17a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -15.55 -64.24)
+		(end 15.55 6.71)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8a1ab16a-9107-4d27-9832-7e8bafeda08f")
+	)
+	(fp_text user "YDP290H001 screen (via J5)"
+		(at 0 -30 0)
+		(layer "F.Fab")
+		(uuid "3c58e7d2-3077-451c-b1d9-db00a7cfdcfa")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/YDP290H001_LCD_FPC_Cbend.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

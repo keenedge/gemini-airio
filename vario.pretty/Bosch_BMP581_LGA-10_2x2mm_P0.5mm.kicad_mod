@@ -1,0 +1,203 @@
+(footprint "Bosch_BMP581_LGA-10_2x2mm_P0.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bosch BMP581 LGA-10 2x2mm, land pattern per BST-BMP581-DS004-13 section 8.2: 2.2mm mask opening, no tracks or vias under the sensor")
+	(tags "Bosch LGA-10 BMP581 pressure sensor")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "91a08938-3b82-4a77-8ed2-9de7c7a59b51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Bosch_BMP581_LGA-10_2x2mm_P0.5mm"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(uuid "59377c5d-37df-4e74-a609-75d2ecec995e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp581-ds004.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91639782-dcce-4b76-9973-5b13019552c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Barometric pressure sensor, 30 to 125 kPa, I2C, I3C and SPI interface, 2.0x2.0mm LGA-10"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "096b568e-8931-4842-8cc9-e3805b8cc0d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd allow_soldermask_bridges)
+	(fp_poly
+		(pts
+			(xy -1.25 -1.25) (xy -1.65 -1.25) (xy -1.25 -1.65)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f95493a6-199c-4e46-9792-7128418f5e19")
+	)
+	(fp_poly
+		(pts
+			(xy -1.1 -1.1) (xy 1.1 -1.1) (xy 1.1 1.1) (xy -1.1 1.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "c905251c-3eaa-4455-994b-f2613cf3839a")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 -1.35) (xy 1.35 -1.35) (xy 1.35 1.35) (xy -1.35 1.35)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "81e0caa6-973d-4238-b8b3-d5f07b10ad7a")
+	)
+	(fp_poly
+		(pts
+			(xy -0.5 -1) (xy 1 -1) (xy 1 1) (xy -1 1) (xy -1 -0.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9eab46b0-e1b9-416d-bc4c-32c5a54221ca")
+	)
+	(pad "1" smd rect
+		(at -0.7625 -0.25)
+		(size 0.325 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "db95c0da-3844-463c-8720-9cf6626d7d23")
+	)
+	(pad "2" smd rect
+		(at -0.7625 0.25)
+		(size 0.325 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ddd3287c-0475-4c05-b90d-16ac035a2fb2")
+	)
+	(pad "3" smd rect
+		(at -0.5 0.7625)
+		(size 0.3 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b52d36fb-bc73-4341-9d82-0410a9b85e69")
+	)
+	(pad "4" smd rect
+		(at 0 0.7625)
+		(size 0.3 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "401d2a03-8952-477d-97ef-ea6187ebd81d")
+	)
+	(pad "5" smd rect
+		(at 0.5 0.7625)
+		(size 0.3 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "909f86a2-d818-4df9-af81-379c8380ddf0")
+	)
+	(pad "6" smd rect
+		(at 0.7625 0.25)
+		(size 0.325 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "73e03646-49f5-4274-b339-bb67c506bf42")
+	)
+	(pad "7" smd rect
+		(at 0.7625 -0.25)
+		(size 0.325 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f0c872bf-7c0a-42b0-b684-7ca4e2f20895")
+	)
+	(pad "8" smd rect
+		(at 0.5 -0.7625)
+		(size 0.3 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "180c793e-3a95-4242-8693-a08a6c79ca78")
+	)
+	(pad "9" smd rect
+		(at 0 -0.7625)
+		(size 0.3 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b91385ae-0fc6-4eb5-9c2c-fd73a5bec7e8")
+	)
+	(pad "10" smd rect
+		(at -0.5 -0.7625)
+		(size 0.3 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "96b8f980-53a0-43d9-b714-dbb63fa1d649")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "fd1f5d49-bbc7-4427-b6f9-f73443ba40b4")
+		(name "BMP581_no_copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.5 -0.5) (xy 0.5 -0.5) (xy 0.5 0.5) (xy -0.5 0.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_LGA.3dshapes/ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

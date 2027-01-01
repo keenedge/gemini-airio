@@ -2844,20 +2844,21 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Thermistor_NTC"
+		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TH"
-				(at -4.445 0 90)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2866,8 +2867,8 @@
 					)
 				)
 			)
-			(property "Value" "Thermistor_NTC"
-				(at 3.175 0 90)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2877,7 +2878,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 1.27 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2888,7 +2889,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 1.27 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2898,7 +2899,18 @@
 					)
 				)
 			)
-			(property "Description" "Temperature dependent resistor, negative temperature coefficient"
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2909,7 +2921,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "thermistor NTC resistor sensor RTD"
+			(property "ki_fp_filters" "SolderJumper*Open*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2920,120 +2932,37 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_* RV_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Thermistor_NTC_0_1"
-				(arc
-					(start -3.175 2.413)
-					(mid -3.0506 2.3165)
-					(end -3.048 2.159)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -3.048 2.794)
-					(mid -2.9736 2.9736)
-					(end -2.794 3.048)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.794 3.048)
-					(mid -2.6144 2.9736)
-					(end -2.54 2.794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.794 2.54)
-					(mid -2.9736 2.6144)
-					(end -3.048 2.794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.794 1.905)
-					(mid -2.9736 1.9794)
-					(end -3.048 2.159)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 2.159)
-					(mid -2.6144 1.9794)
-					(end -2.794 1.905)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.159 2.794)
-					(mid -2.434 2.5608)
-					(end -2.794 2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "SolderJumper_2_Open_0_1"
 				(polyline
 					(pts
-						(xy -2.54 2.159) (xy -2.54 2.794)
+						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -2.54 -3.683) (xy -2.54 -1.397) (xy -2.794 -2.159) (xy -2.286 -2.159) (xy -2.54 -1.397) (xy -2.54 -1.651)
-					)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
 					(stroke
-						(width 0)
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3042,34 +2971,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 2.54) (xy -1.778 1.524) (xy 1.778 -1.524) (xy 1.778 -2.54)
+						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -1.397) (xy -1.778 -3.683) (xy -2.032 -2.921) (xy -1.524 -2.921) (xy -1.778 -3.683)
-						(xy -1.778 -3.429)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3077,11 +2982,11 @@
 					)
 				)
 			)
-			(symbol "Thermistor_NTC_1_1"
+			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3097,9 +3002,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5778,6 +5683,279 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "vario:Thermistor_NTC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TH"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Thermistor_NTC"
+				(at 3.175 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Temperature dependent resistor, negative temperature coefficient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "thermistor NTC resistor sensor RTD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_* RV_* NTC_0603*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Thermistor_NTC_0_1"
+				(arc
+					(start -3.175 2.413)
+					(mid -3.0506 2.3165)
+					(end -3.048 2.159)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.048 2.794)
+					(mid -2.9736 2.9736)
+					(end -2.794 3.048)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.794 3.048)
+					(mid -2.6144 2.9736)
+					(end -2.54 2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.794 2.54)
+					(mid -2.9736 2.6144)
+					(end -3.048 2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.794 1.905)
+					(mid -2.9736 1.9794)
+					(end -3.048 2.159)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.54 2.159)
+					(mid -2.6144 1.9794)
+					(end -2.794 1.905)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.159 2.794)
+					(mid -2.434 2.5608)
+					(end -2.794 2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.159) (xy -2.54 2.794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.683) (xy -2.54 -1.397) (xy -2.794 -2.159) (xy -2.286 -2.159) (xy -2.54 -1.397) (xy -2.54 -1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.54) (xy -1.778 1.524) (xy 1.778 -1.524) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -1.397) (xy -1.778 -3.683) (xy -2.032 -2.921) (xy -1.524 -2.921) (xy -1.778 -3.683)
+						(xy -1.778 -3.429)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Thermistor_NTC_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "+3V3 BUCK-BOOST REGULATOR (ALWAYS-ON FROM VSYS)"
 		(exclude_from_sim no)
@@ -5838,7 +6016,7 @@
 		)
 		(uuid "971a81b6-c153-4098-b371-522a09da8972")
 	)
-	(text "RESET = POWER CYCLE: hold SW2 ~1 s.\nEN low turns +3V3 off: nRF52840, SX1262,\nMAX-M10S and LCD all get a power-on reset.\n(nRF pin reset P0.18 is an inner aQFN pad: unused)"
+	(text "RESET = POWER CYCLE: hold SW2 ~1 s.\nEN low turns +3V3 off: nRF52840, SX1262,\nMAX-M10S and LCD all get a power-on reset.\n"
 		(exclude_from_sim no)
 		(at 259.08 92.71 0)
 		(effects
@@ -5856,10 +6034,40 @@
 		(uuid "00bf0607-9e5e-4696-98d5-136af97bee24")
 	)
 	(junction
+		(at 349.25 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b3bd251-737f-4bf0-b7c3-95e9fb72a5fd")
+	)
+	(junction
+		(at 153.67 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10fb1226-2be2-41e7-bcfd-f14f9f0cf46a")
+	)
+	(junction
+		(at 284.48 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "159e4e3c-e3d6-44cc-aaee-8741a3a2180c")
+	)
+	(junction
 		(at 355.6 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1f44331f-245c-4b89-a1ae-e5835a3bb7f4")
+	)
+	(junction
+		(at 236.22 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21c3886c-2192-427f-91d8-7f97df6609c0")
+	)
+	(junction
+		(at 273.05 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22749886-2f94-4069-a430-f9b2e7984904")
 	)
 	(junction
 		(at 67.31 52.07)
@@ -5880,6 +6088,12 @@
 		(uuid "7bfb84da-7369-4190-97cc-132c4988d1dc")
 	)
 	(junction
+		(at 134.62 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d988de2-041a-45cc-bbb7-14ea589426e6")
+	)
+	(junction
 		(at 140.97 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5892,22 +6106,22 @@
 		(uuid "8fcefc61-caad-4328-8a55-4dbe6ef45f81")
 	)
 	(junction
-		(at 369.57 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "92fa1eda-6881-470c-ba13-829bdfd5bc89")
-	)
-	(junction
 		(at 342.9 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d60b5d7-fa13-4103-8727-846181aa6731")
 	)
 	(junction
-		(at 359.41 52.07)
+		(at 140.97 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ad3ac111-c372-42e4-bbc5-de094f907b50")
+		(uuid "a9c8adfe-a084-41bf-87b9-e3c62e1b99ee")
+	)
+	(junction
+		(at 270.51 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "accaeea0-e91e-4718-9e9f-8e13102da470")
 	)
 	(junction
 		(at 67.31 67.31)
@@ -5946,10 +6160,22 @@
 		(uuid "ccc1c6db-6e24-417d-bc0b-c10e92f30ca6")
 	)
 	(junction
+		(at 284.48 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d06afd39-c0f6-45ac-9089-93c75e354300")
+	)
+	(junction
 		(at 134.62 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d335b4cb-47da-49f0-98f8-27bcc3d2e9b2")
+	)
+	(junction
+		(at 369.57 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e329ec2b-79c2-49dc-b588-bfe7ccd99aab")
 	)
 	(junction
 		(at 247.65 158.75)
@@ -5981,6 +6207,18 @@
 		(color 0 0 0 0)
 		(uuid "f86ab015-bfbf-4f90-bb5e-dcd983d350fd")
 	)
+	(junction
+		(at 359.41 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb30d425-3e08-437b-b21f-671a2a4a60ca")
+	)
+	(junction
+		(at 300.99 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb3a5f1b-802e-4fed-a55a-a1b73aab5d0f")
+	)
 	(no_connect
 		(at 179.07 148.59)
 		(uuid "85273b4a-a449-4324-a09c-56e1dba9c3fe")
@@ -5995,23 +6233,33 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 116.84) (xy 140.97 116.84)
+			(xy 127 116.84) (xy 134.62 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00ecb2c5-b5f6-4e3e-9bc1-3c9b77dd005a")
+		(uuid "01756be6-bfb2-4851-acce-25ed49fb3cb8")
 	)
 	(wire
 		(pts
-			(xy 386.08 100.33) (xy 386.08 104.14)
+			(xy 288.29 39.37) (xy 288.29 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0233855d-1f1d-4d7f-bca6-c80e504a2df1")
+	)
+	(wire
+		(pts
+			(xy 236.22 129.54) (xy 236.22 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04a484d9-969a-4d1c-9d39-b8e91ecf73fd")
 	)
 	(wire
 		(pts
@@ -6085,16 +6333,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 116.84) (xy 140.97 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19f61881-eea9-4efd-99be-f1a54afc6d86")
-	)
-	(wire
-		(pts
 			(xy 323.85 59.69) (xy 303.53 59.69)
 		)
 		(stroke
@@ -6145,6 +6383,16 @@
 	)
 	(wire
 		(pts
+			(xy 284.48 54.61) (xy 295.91 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25db75c6-03da-4c25-9732-e4efda9dc45a")
+	)
+	(wire
+		(pts
 			(xy 241.3 172.72) (xy 243.84 172.72)
 		)
 		(stroke
@@ -6155,13 +6403,23 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 52.07) (xy 359.41 53.34)
+			(xy 236.22 133.35) (xy 236.22 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2dead823-8d7e-4263-bb44-2e3b9c2dfee0")
+		(uuid "2c91d3b7-5c6f-47c2-a84a-bbf908e6e05c")
+	)
+	(wire
+		(pts
+			(xy 273.05 72.39) (xy 284.48 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34e29d8e-c094-4bdc-a444-22e14ff5eb4d")
 	)
 	(wire
 		(pts
@@ -6205,7 +6463,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 53.34) (xy 379.73 52.07)
+			(xy 379.73 62.23) (xy 379.73 59.69)
 		)
 		(stroke
 			(width 0)
@@ -6255,7 +6513,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 60.96) (xy 359.41 63.5)
+			(xy 359.41 69.85) (xy 359.41 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6312,6 +6570,16 @@
 			(type default)
 		)
 		(uuid "49c8fcda-8858-492f-a000-ca623c6ea7e2")
+	)
+	(wire
+		(pts
+			(xy 134.62 116.84) (xy 140.97 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8c6744-68d8-413d-a9f0-887ebc495434")
 	)
 	(wire
 		(pts
@@ -6405,7 +6673,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 128.27) (xy 140.97 130.81)
+			(xy 140.97 128.27) (xy 140.97 132.08)
 		)
 		(stroke
 			(width 0)
@@ -6452,6 +6720,16 @@
 			(type default)
 		)
 		(uuid "636663da-a77e-4a07-930f-99110b6e7425")
+	)
+	(wire
+		(pts
+			(xy 270.51 39.37) (xy 278.13 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64045446-b6ad-444e-a75e-ca0ff1a36481")
 	)
 	(wire
 		(pts
@@ -6505,7 +6783,17 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 60.96) (xy 369.57 63.5)
+			(xy 359.41 59.69) (xy 359.41 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eab0593-a836-4aa5-bac6-283ca56be250")
+	)
+	(wire
+		(pts
+			(xy 369.57 69.85) (xy 369.57 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6545,17 +6833,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 52.07) (xy 369.57 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77ed0f93-0135-47ba-941a-ec24a410c491")
-	)
-	(wire
-		(pts
-			(xy 215.9 127) (xy 215.9 129.54)
+			(xy 236.22 148.59) (xy 236.22 151.13)
 		)
 		(stroke
 			(width 0)
@@ -6625,7 +6903,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 66.04) (xy 273.05 68.58)
+			(xy 273.05 67.31) (xy 273.05 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6705,16 +6983,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 100.33) (xy 375.92 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ac08a42-f8e5-4583-9fe2-259c7974e7a9")
-	)
-	(wire
-		(pts
 			(xy 303.53 59.69) (xy 303.53 72.39)
 		)
 		(stroke
@@ -6722,6 +6990,16 @@
 			(type default)
 		)
 		(uuid "8ba7c641-0962-4a85-83da-519a059f2ee0")
+	)
+	(wire
+		(pts
+			(xy 273.05 54.61) (xy 284.48 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fd4a149-14be-474c-95d1-69e376f31a1e")
 	)
 	(wire
 		(pts
@@ -6865,6 +7143,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 132.08) (xy 140.97 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a696a4ec-1f97-4b6f-bab8-d74913a42775")
+	)
+	(wire
+		(pts
 			(xy 204.47 153.67) (xy 210.82 153.67)
 		)
 		(stroke
@@ -6895,13 +7183,23 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 54.61) (xy 295.91 54.61)
+			(xy 349.25 59.69) (xy 359.41 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "abe61c5b-3c75-456e-b275-facf73b9f74f")
+		(uuid "ac05cc93-a07c-47d1-af68-ee64253744e9")
+	)
+	(wire
+		(pts
+			(xy 273.05 54.61) (xy 273.05 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b180cacf-46f3-496c-a96f-2f47a6e4744c")
 	)
 	(wire
 		(pts
@@ -6925,6 +7223,26 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 116.84) (xy 116.84 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b55bcf43-e329-4af5-b0b2-87f97db62916")
+	)
+	(wire
+		(pts
+			(xy 140.97 116.84) (xy 191.77 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5601631-d5db-494c-a0d9-821834656370")
+	)
+	(wire
+		(pts
 			(xy 300.99 54.61) (xy 300.99 52.07)
 		)
 		(stroke
@@ -6935,13 +7253,23 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 52.07) (xy 369.57 52.07)
+			(xy 153.67 124.46) (xy 153.67 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bb884450-204b-4293-860a-740b393caebd")
+		(uuid "b88822d0-dcea-4920-bd89-d595f73c8fa8")
+	)
+	(wire
+		(pts
+			(xy 140.97 132.08) (xy 140.97 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf8e93a4-35b5-4e13-8859-5dac423ed034")
 	)
 	(wire
 		(pts
@@ -6952,6 +7280,16 @@
 			(type default)
 		)
 		(uuid "c10c349c-86a4-437b-ac29-b8ab7528875a")
+	)
+	(wire
+		(pts
+			(xy 273.05 45.72) (xy 273.05 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e69db2-dd72-439f-b129-e476e9679bbe")
 	)
 	(wire
 		(pts
@@ -7005,7 +7343,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 60.96) (xy 379.73 63.5)
+			(xy 379.73 69.85) (xy 379.73 72.39)
 		)
 		(stroke
 			(width 0)
@@ -7025,6 +7363,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 59.69) (xy 369.57 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfddd98a-f055-4fc6-b6e0-e83807b55efa")
+	)
+	(wire
+		(pts
 			(xy 228.6 148.59) (xy 204.47 148.59)
 		)
 		(stroke
@@ -7035,7 +7383,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 144.78) (xy 228.6 148.59)
+			(xy 228.6 133.35) (xy 228.6 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7072,6 +7420,26 @@
 			(type default)
 		)
 		(uuid "d9819abf-3776-42ac-b773-db1fcf594663")
+	)
+	(wire
+		(pts
+			(xy 266.7 39.37) (xy 270.51 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbb9d8b9-3bc8-4d9b-bcdb-a2cc70cac4f3")
+	)
+	(wire
+		(pts
+			(xy 228.6 133.35) (xy 236.22 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcdf8058-cf39-4e1b-ae17-cf7a16b5c620")
 	)
 	(wire
 		(pts
@@ -7125,13 +7493,13 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 52.07) (xy 369.57 53.34)
+			(xy 369.57 59.69) (xy 379.73 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e89340dd-cb01-4a22-aa39-0f1a006bc8ad")
+		(uuid "e91af4b1-199f-4748-ac69-de4f8c6667b3")
 	)
 	(wire
 		(pts
@@ -7175,6 +7543,16 @@
 	)
 	(wire
 		(pts
+			(xy 359.41 59.69) (xy 369.57 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f46906a9-128f-428c-a16d-7ebf90da7797")
+	)
+	(wire
+		(pts
 			(xy 67.31 52.07) (xy 72.39 52.07)
 		)
 		(stroke
@@ -7213,8 +7591,8 @@
 		)
 		(uuid "fceba19f-02a6-4510-89f7-8ba854cb1da4")
 	)
-	(label "VSYS"
-		(at 368.3 92.71 90)
+	(label "REG_VIN"
+		(at 270.51 31.75 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7222,6 +7600,26 @@
 			(justify left bottom)
 		)
 		(uuid "1d350a62-3291-4f0f-b0ba-7e2be40887ef")
+	)
+	(label "CHG_VIN"
+		(at 142.24 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "263ec6eb-2d57-413c-b16e-39f9267f19e6")
+	)
+	(label "VSYS"
+		(at 262.89 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2bf6c2a0-0ba2-4f88-af9e-2e3499e30772")
 	)
 	(label "J1_CC2"
 		(at 90.17 44.45 90)
@@ -7273,16 +7671,6 @@
 		)
 		(uuid "6c27f6b4-c8ce-4672-b8d6-acc3d51bc428")
 	)
-	(label "VSYS"
-		(at 273.05 58.42 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ca1e287-d14a-4006-9c0f-84bf570ee87b")
-	)
 	(label "U4_EN"
 		(at 323.85 57.15 180)
 		(effects
@@ -7294,7 +7682,7 @@
 		(uuid "84b03ce7-0c55-4fa4-8ed3-7c0c48760ed2")
 	)
 	(label "U4_EN"
-		(at 368.3 100.33 180)
+		(at 266.7 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7383,7 +7771,7 @@
 		)
 		(uuid "e5c40bb4-d58b-4837-8d01-67e7e975008b")
 	)
-	(label "VSYS"
+	(label "REG_VIN"
 		(at 311.15 54.61 180)
 		(effects
 			(font
@@ -7422,6 +7810,28 @@
 			(justify left bottom)
 		)
 		(uuid "ff7637d6-8b1a-4997-8ed3-506fcc3b027f")
+	)
+	(global_label "VARIO_3V3"
+		(shape output)
+		(at 349.25 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "298d42ba-c9b3-418a-a6c6-15a2d12554d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 349.25 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(hierarchical_label "USB_D-"
 		(shape bidirectional)
@@ -7490,82 +7900,6 @@
 		(uuid "af71a968-da35-4eeb-9950-6d1408dbdb46")
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 226.06 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "035653c6-0a27-404a-88eb-b439cc2ce585")
-		(property "Reference" "#PWR802"
-			(at 226.06 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 226.06 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 226.06 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "390d50e4-0638-4401-b274-ca394e857827")
-		)
-		(instances
-			(project "vario"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR802")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 52.07 90.17 0)
 		(unit 1)
@@ -7621,6 +7955,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 52.07 90.17 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7643,7 +7978,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 369.57 63.5 0)
+		(at 369.57 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7653,7 +7988,7 @@
 		(dnp no)
 		(uuid "1324dd53-d288-4e5f-8a66-56c1cef1f343")
 		(property "Reference" "#PWR049"
-			(at 369.57 63.5 0)
+			(at 369.57 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7664,7 +7999,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 369.57 67.31 0)
+			(at 369.57 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7674,7 +8009,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 369.57 63.5 0)
+			(at 369.57 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7685,7 +8020,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 369.57 63.5 0)
+			(at 369.57 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7696,7 +8031,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 369.57 63.5 0)
+			(at 369.57 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7773,6 +8109,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 72.39 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7795,7 +8132,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 140.97 130.81 0)
+		(at 140.97 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7805,7 +8142,7 @@
 		(dnp no)
 		(uuid "15b61fe8-e6ea-4cf1-af7b-ffea00214a4d")
 		(property "Reference" "#PWR016"
-			(at 140.97 130.81 0)
+			(at 140.97 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7816,7 +8153,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 140.97 134.62 0)
+			(at 140.97 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7826,7 +8163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 130.81 0)
+			(at 140.97 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,7 +8174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 130.81 0)
+			(at 140.97 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7848,7 +8185,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 140.97 130.81 0)
+			(at 140.97 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7871,7 +8209,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 273.05 62.23 0)
+		(at 273.05 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7881,7 +8219,7 @@
 		(dnp no)
 		(uuid "17b5cd87-bf3d-47f5-a525-5d7ccfb9ea55")
 		(property "Reference" "C2"
-			(at 273.05 58.42 0)
+			(at 270.764 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7891,7 +8229,7 @@
 			)
 		)
 		(property "Value" "47uF"
-			(at 273.05 66.04 0)
+			(at 273.05 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7901,7 +8239,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 273.05 62.23 0)
+			(at 273.05 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7911,8 +8249,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 273.05 62.23 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R60J476ME15D.pdf"
+			(at 273.05 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,8 +8260,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 273.05 62.23 0)
+		(property "Description" "47uF 6.3V X5R 0603 MLCC Capacitor (VSYS Main System Power-Path Bulk Cap)"
+			(at 273.05 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7934,7 +8272,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 273.05 62.23 0)
+			(at 273.05 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7945,7 +8283,7 @@
 			)
 		)
 		(property "MPN" "GRM188R60J476ME15D"
-			(at 273.05 62.23 0)
+			(at 273.05 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7956,7 +8294,7 @@
 			)
 		)
 		(property "LCSC" "C140782"
-			(at 273.05 62.23 0)
+			(at 273.05 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7983,7 +8321,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 386.08 104.14 0)
+		(at 288.29 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7993,7 +8331,7 @@
 		(dnp no)
 		(uuid "191b1c7e-829f-476f-b30a-2856e228ddcc")
 		(property "Reference" "#PWR966"
-			(at 386.08 104.14 0)
+			(at 288.29 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,7 +8342,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 386.08 107.95 0)
+			(at 288.29 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8014,7 +8352,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 386.08 104.14 0)
+			(at 288.29 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8363,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 386.08 104.14 0)
+			(at 288.29 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8036,7 +8374,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 386.08 104.14 0)
+			(at 288.29 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8113,6 +8452,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 82.55 57.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8128,83 +8468,6 @@
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 228.6 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1c43a10c-7a06-4c41-9625-d9cbfbf440e1")
-		(property "Reference" "#PWR709"
-			(at 228.6 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+BATT"
-			(at 228.6 140.208 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 228.6 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "da498aab-c2a4-4589-b0ec-1126a932455a")
-		)
-		(instances
-			(project "vario"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR709")
 					(unit 1)
 				)
 			)
@@ -8266,6 +8529,7 @@
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 353.06 184.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8405,7 +8669,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/LiteOn_LTST-C190.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/LiteOn_LTST-C190KFKT.pdf"
 			(at 224.79 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8488,7 +8752,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 359.41 63.5 0)
+		(at 359.41 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8498,7 +8762,7 @@
 		(dnp no)
 		(uuid "27639937-2e6e-4a96-8fd4-2cb80bb31dbf")
 		(property "Reference" "#PWR811"
-			(at 359.41 63.5 0)
+			(at 359.41 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8509,7 +8773,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 359.41 67.31 0)
+			(at 359.41 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8519,7 +8783,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 359.41 63.5 0)
+			(at 359.41 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8530,7 +8794,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 359.41 63.5 0)
+			(at 359.41 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8541,7 +8805,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 359.41 63.5 0)
+			(at 359.41 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8604,7 +8869,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps63031.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/TPS63031.pdf"
 			(at 334.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8703,7 +8968,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 379.73 57.15 0)
+		(at 379.73 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8713,7 +8978,7 @@
 		(dnp yes)
 		(uuid "3440e65b-b5be-439b-b307-4f92e9697cf4")
 		(property "Reference" "C9"
-			(at 381.762 54.864 0)
+			(at 381.762 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8723,7 +8988,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 383.032 59.944 0)
+			(at 383.032 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8733,7 +8998,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 379.73 57.15 0)
+			(at 379.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8743,8 +9008,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 379.73 57.15 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
+			(at 379.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8754,8 +9019,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 379.73 57.15 0)
+		(property "Description" "DNP: optional extra +3V3 bypass at TPS63031 VOUT/PGND, fit only for EMI tuning (VINA bypass is C61)"
+			(at 379.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8766,7 +9031,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 379.73 57.15 0)
+			(at 379.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8777,7 +9042,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71C104KA01D"
-			(at 379.73 57.15 0)
+			(at 379.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8846,7 +9111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 247.65 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -8857,7 +9122,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100k 1% 0603 BQ24074 PGOOD pull-up to +3V3"
 			(at 247.65 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -8918,7 +9183,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 359.41 57.15 0)
+		(at 359.41 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8928,7 +9193,7 @@
 		(dnp no)
 		(uuid "35cc7c1e-a9ff-4058-9406-035396928a40")
 		(property "Reference" "C4"
-			(at 361.188 54.864 0)
+			(at 361.188 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8938,7 +9203,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 362.204 59.69 0)
+			(at 362.204 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8948,7 +9213,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 359.41 57.15 0)
+			(at 359.41 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8958,8 +9223,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 359.41 57.15 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61A226ME15D.pdf"
+			(at 359.41 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8969,8 +9234,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 359.41 57.15 0)
+		(property "Description" "22uF 10V X5R 0603 MLCC Capacitor (TPS63031 +3V3 Output Bulk Capacitor)"
+			(at 359.41 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8981,7 +9246,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 359.41 57.15 0)
+			(at 359.41 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8992,7 +9257,7 @@
 			)
 		)
 		(property "MPN" "GRM188R61A226ME15D"
-			(at 359.41 57.15 0)
+			(at 359.41 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9003,7 +9268,7 @@
 			)
 		)
 		(property "LCSC" "C84419"
-			(at 359.41 57.15 0)
+			(at 359.41 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9085,6 +9350,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 175.26 153.67 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9147,7 +9413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 237.49 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9158,7 +9424,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1k 1% 0.1W 0603 Resistor (Amber Charge LED D4 Current-Limiting Resistor)"
 			(at 237.49 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9218,83 +9484,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 349.25 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "37cc68ee-a2bb-461d-aa95-a916cf1746b2")
-		(property "Reference" "#PWR048"
-			(at 349.25 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 349.25 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 349.25 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 349.25 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 349.25 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "32a82b63-c003-40e4-a35e-0b7fc156356b")
-		)
-		(instances
-			(project "vario"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Thermistor_NTC")
+		(lib_id "vario:Thermistor_NTC")
 		(at 308.61 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -9337,7 +9527,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=NCP18XH103F03RB"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_NCP18XH103F03RB.pdf"
 			(at 308.61 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9408,6 +9598,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 121.92 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "464525b5-cd1a-4828-9d7f-f34d7e515e11")
+		(property "Reference" "JP2"
+			(at 121.92 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "U1_USB_IN"
+			(at 121.92 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 121.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 121.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8524263-69cb-4436-854d-fd25ad0b16c2")
+		)
+		(pin "2"
+			(uuid "cdb9edab-4524-4a0f-a7a7-095d3bd26d1b")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 67.31 49.53 0)
 		(unit 1)
@@ -9463,6 +9732,7 @@
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
 			(at 67.31 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9478,82 +9748,6 @@
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#FLG007")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 273.05 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48a2f47d-4d4f-4b26-ac9d-241d3002dfc8")
-		(property "Reference" "#PWR026"
-			(at 273.05 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 273.05 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 273.05 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 273.05 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 273.05 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06fda5b7-8efa-4a89-b6d1-9fbe3450cb38")
-		)
-		(instances
-			(project "vario"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9615,6 +9809,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 157.48 189.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9679,7 +9874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 157.48 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9690,7 +9885,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100k 1% 0603 BQ24074 CE pull-down: charging stays enabled while the nRF GPIO is floating/reset"
 			(at 157.48 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9750,6 +9945,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 267.97 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4f9ad8c7-9936-4f98-85a0-87eb46acd2ef")
+		(property "Reference" "JP3"
+			(at 267.97 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "U4_VIN"
+			(at 267.97 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7076ec6-a629-4500-9bed-7c37e2d3ae17")
+		)
+		(pin "2"
+			(uuid "9da2d2cc-49fb-4bb1-a8b4-4fb73dac83fe")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 284.48 63.5 0)
 		(unit 1)
@@ -9793,7 +10067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9804,7 +10078,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 16V X7R 0603 VINA control-stage bypass for TPS63031"
 			(at 284.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9919,6 +10193,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 320.04 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9981,7 +10256,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/bq24074.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/BQ24074.pdf"
 			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -10098,7 +10373,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 215.9 123.19 0)
+		(at 236.22 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10108,7 +10383,7 @@
 		(dnp no)
 		(uuid "5a14405b-6226-40a8-8794-0ab72f38c989")
 		(property "Reference" "C3"
-			(at 215.9 119.38 0)
+			(at 236.22 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10118,7 +10393,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 215.9 127 0)
+			(at 236.22 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10128,7 +10403,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 215.9 123.19 0)
+			(at 236.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10138,8 +10413,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 215.9 123.19 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61A106KE69D.pdf"
+			(at 236.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10149,8 +10424,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 215.9 123.19 0)
+		(property "Description" "10uF 10V X5R 0603 MLCC Capacitor (BQ24074 BAT_PROT Battery Terminal Cap)"
+			(at 236.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10161,7 +10436,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 215.9 123.19 0)
+			(at 236.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10172,7 +10447,7 @@
 			)
 		)
 		(property "MPN" "GRM188R61A106KE69D"
-			(at 215.9 123.19 0)
+			(at 236.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10183,7 +10458,7 @@
 			)
 		)
 		(property "LCSC" "C77044"
-			(at 215.9 123.19 0)
+			(at 236.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10210,7 +10485,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 226.06 124.46 270)
+		(at 153.67 120.65 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10220,7 +10495,7 @@
 		(dnp no)
 		(uuid "64275ba9-ec70-409b-9246-1935d6a95932")
 		(property "Reference" "D10"
-			(at 229.235 123.19 90)
+			(at 156.845 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10231,7 +10506,7 @@
 			)
 		)
 		(property "Value" "SMF5.0A"
-			(at 229.235 127 90)
+			(at 156.845 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10242,7 +10517,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 226.06 124.46 0)
+			(at 153.67 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10252,8 +10527,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-smf-datasheet"
-			(at 226.06 124.46 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Littelfuse_SMF5.0A.pdf"
+			(at 153.67 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10263,8 +10538,8 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
-			(at 226.06 124.46 0)
+		(property "Description" "5.0V unidirectional 200W TVS (SOD-123FL) on USB VBUS: clamps hot-plug ringing for the nRF52840 VBUS pin (5.5V max). Place at J1."
+			(at 153.67 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10275,7 +10550,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 226.06 124.46 0)
+			(at 153.67 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10286,7 +10561,7 @@
 			)
 		)
 		(property "MPN" "SMF5.0A"
-			(at 226.06 124.46 0)
+			(at 153.67 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10297,7 +10572,7 @@
 			)
 		)
 		(property "LCSC" "C151296"
-			(at 226.06 124.46 0)
+			(at 153.67 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10364,7 +10639,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 151.13 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10375,7 +10650,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "2.7k 1% 0.1W 0603 Resistor (BQ24074 ITERM = 45mA Termination)"
 			(at 151.13 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10490,6 +10765,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 90.17 57.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10566,6 +10842,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 162.56 189.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10628,7 +10905,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/HRO_TYPE-C-31-M-12.pdf"
 			(at 52.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10785,7 +11062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 90.17 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10796,7 +11073,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "5.1k 1% 0.1W 0603 Resistor (USB-C J1 CC2 UFP Pull-Down)"
 			(at 90.17 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10857,7 +11134,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 381 100.33 0)
+		(at 283.21 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10867,7 +11144,7 @@
 		(dnp yes)
 		(uuid "828d4d1e-eb9d-4334-89b9-427f6caafdca")
 		(property "Reference" "SW2"
-			(at 381 96.52 0)
+			(at 283.21 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10877,7 +11154,7 @@
 			)
 		)
 		(property "Value" "RESET"
-			(at 381 104.14 0)
+			(at 283.21 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10887,7 +11164,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
-			(at 381 100.33 0)
+			(at 283.21 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10897,8 +11174,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C285519.pdf"
-			(at 381 100.33 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/CK_PTS645VK39-2LFS.pdf"
+			(at 283.21 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10908,8 +11185,8 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 381 100.33 0)
+		(property "Description" "C&K PTS645VL39-2 LFS 6x6mm right-angle (side-press) through-hole tactile switch, 130 gf, MCU hardware reset, mounted on B.Cu (back) at the bottom edge, actuator pointing out past the edge"
+			(at 283.21 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10920,7 +11197,7 @@
 			)
 		)
 		(property "Manufacturer" "C&K"
-			(at 381 100.33 0)
+			(at 283.21 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10931,7 +11208,7 @@
 			)
 		)
 		(property "MPN" "PTS645VK39-2 LFS"
-			(at 381 100.33 0)
+			(at 283.21 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10942,7 +11219,7 @@
 			)
 		)
 		(property "LCSC" "C285519"
-			(at 381 100.33 0)
+			(at 283.21 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11011,7 +11288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/AO3401A.pdf"
 			(at 314.96 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11022,7 +11299,7 @@
 				)
 			)
 		)
-		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+		(property "Description" "AO3401A P-MOSFET reverse-battery protection: drain to pack (J3.1), source to BAT/+BATT, gate to GND; conducts both ways (charge + discharge) once on, blocks a reversed pack"
 			(at 314.96 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11086,7 +11363,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 368.3 96.52 0)
+		(at 270.51 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11096,7 +11373,7 @@
 		(dnp no)
 		(uuid "8b17bff2-284e-4a68-977e-486c78a3d952")
 		(property "Reference" "R61"
-			(at 370.84 95.25 0)
+			(at 273.05 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11107,7 +11384,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 370.84 97.79 0)
+			(at 273.05 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11118,7 +11395,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 368.3 96.52 0)
+			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11128,8 +11405,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
-			(at 368.3 96.52 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
+			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11139,8 +11416,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 368.3 96.52 0)
+		(property "Description" "100k 1% 0603 U4 EN pull-up to VSYS; SW2 pulls EN low to power-cycle +3V3 (board reset)"
+			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11151,7 +11428,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 368.3 96.52 0)
+			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11162,7 +11439,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07100KL"
-			(at 368.3 96.52 0)
+			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11173,7 +11450,7 @@
 			)
 		)
 		(property "LCSC" "C14675"
-			(at 368.3 96.52 0)
+			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11240,7 +11517,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 168.91 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -11251,7 +11528,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1.8k 1% 0.1W 0603 Resistor (BQ24074 ISET = 494mA LiPo Charge)"
 			(at 168.91 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -11367,6 +11644,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 171.45 151.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11443,6 +11721,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 191.77 175.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11506,7 +11785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C152458.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/onsemi_BAT54T1G.pdf"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11517,7 +11796,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "onsemi BAT54T1G 30V 200mA Schottky Diode, SOD-123"
 			(at 224.79 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -11632,6 +11911,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
 			(at 247.65 148.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11694,7 +11974,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/Murata_GRM_Series.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM_Series.pdf"
 			(at 355.6 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11705,7 +11985,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 16V X7R 0603 Battery ADC Filter Capacitor"
 			(at 355.6 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11806,7 +12086,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61C475KAAJD.pdf"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11817,7 +12097,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 16V X5R 0603 MLCC Capacitor (BQ24074 VIN_CHG Input Decoupling)"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11932,6 +12212,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 334.01 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11947,82 +12228,6 @@
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 226.06 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ac0a3dbe-561a-4347-84c4-285bfdba4fe1")
-		(property "Reference" "#PWR803"
-			(at 226.06 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 226.06 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67469c8a-7bb8-49b2-9d38-fed4e263978a")
-		)
-		(instances
-			(project "vario"
-				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
-					(reference "#PWR803")
 					(unit 1)
 				)
 			)
@@ -12084,6 +12289,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 308.61 180.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12099,6 +12305,83 @@
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "#PWR806")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 300.99 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0e0140a-884a-44cf-b44b-f400318369ae")
+		(property "Reference" "#FLG952"
+			(at 300.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 300.99 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 300.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 300.99 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13279414-cef4-4691-a3b9-a76d63161ec7")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#FLG952")
 					(unit 1)
 				)
 			)
@@ -12160,6 +12443,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 168.91 189.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12236,6 +12520,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 106.68 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12298,7 +12583,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/PRTR5V0U2X.pdf"
 			(at 116.84 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12309,7 +12594,7 @@
 				)
 			)
 		)
-		(property "Description" "Ultra low capacitance double rail-to-rail ESD protection diode, SOT-143"
+		(property "Description" "Nexperia PRTR5V0U2X Low-Capacitance USB 2.0 D+/D-/VBUS ESD Protection Diode, SOT-143"
 			(at 116.84 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12376,7 +12661,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 369.57 57.15 0)
+		(at 369.57 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12386,7 +12671,7 @@
 		(dnp no)
 		(uuid "b8d1c725-ca90-4ac7-93b9-de7a97146045")
 		(property "Reference" "C8"
-			(at 371.348 54.864 0)
+			(at 371.348 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12396,7 +12681,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 372.364 59.69 0)
+			(at 372.364 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12406,7 +12691,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 369.57 57.15 0)
+			(at 369.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12416,8 +12701,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
-			(at 369.57 57.15 0)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61A226ME15D.pdf"
+			(at 369.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12427,8 +12712,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 369.57 57.15 0)
+		(property "Description" "22uF 10V X5R 0603 MLCC Capacitor (TPS63031 +3V3 Output Bulk Capacitor)"
+			(at 369.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12439,7 +12724,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 369.57 57.15 0)
+			(at 369.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12450,7 +12735,7 @@
 			)
 		)
 		(property "MPN" "GRM188R61A226ME15D"
-			(at 369.57 57.15 0)
+			(at 369.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12461,7 +12746,7 @@
 			)
 		)
 		(property "LCSC" "C84419"
-			(at 369.57 57.15 0)
+			(at 369.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12542,6 +12827,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 151.13 189.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12606,7 +12892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "datasheets/JST_PH.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/JST_S2B-PH-K-S.pdf"
 			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12617,7 +12903,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "JST S2B-PH-K-S 2-pin 2.0mm right-angle (side-entry) through-hole LiPo pack header, B.Cu, opening faces the battery along the long board edge (+X): 1 = BAT+ (via Q5), 2 = GND. No NTC pin: battery temperature comes from the onboard RT1."
 			(at 330.2 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12755,7 +13041,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 379.73 63.5 0)
+		(at 379.73 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12765,7 +13051,7 @@
 		(dnp no)
 		(uuid "d285cc45-2287-4588-b589-d1846e84beb9")
 		(property "Reference" "#PWR050"
-			(at 379.73 63.5 0)
+			(at 379.73 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12776,7 +13062,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 379.73 67.31 0)
+			(at 379.73 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12786,7 +13072,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 379.73 63.5 0)
+			(at 379.73 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12797,7 +13083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 63.5 0)
+			(at 379.73 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12808,7 +13094,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 379.73 63.5 0)
+			(at 379.73 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12871,7 +13158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_GRM188R61A106KE69D.pdf"
 			(at 295.91 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -12882,7 +13169,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 10V X5R 0603 MLCC Capacitor (TPS63031 VIN Input Capacitor, place at U4 VIN/PGND)"
 			(at 295.91 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -12936,6 +13223,83 @@
 			(project "vario"
 				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 134.62 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4a58568-97a7-41fe-b9e0-1a9d030addbd")
+		(property "Reference" "#FLG951"
+			(at 134.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 134.62 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 134.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90fda4ee-4f9e-4b3f-adfc-e3d92df89fc0")
+		)
+		(instances
+			(project "vario"
+				(path "/e2dfb46b-fe9d-4d0c-a87d-012afab8c548/f74b5c1f-79ea-43b7-9176-034e557feb37"
+					(reference "#FLG951")
 					(unit 1)
 				)
 			)
@@ -12997,6 +13361,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
 			(at 116.84 35.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13019,7 +13384,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 215.9 129.54 0)
+		(at 236.22 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13029,7 +13394,7 @@
 		(dnp no)
 		(uuid "df09f0ba-4d08-4b67-882b-50a158dae054")
 		(property "Reference" "#PWR027"
-			(at 215.9 129.54 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13040,7 +13405,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 133.35 0)
+			(at 236.22 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13050,7 +13415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 129.54 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13061,7 +13426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 129.54 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13072,7 +13437,8 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 129.54 0)
+			(at 236.22 151.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13149,6 +13515,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 295.91 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13211,7 +13578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 342.9 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -13222,7 +13589,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1M 1% 0603 Battery Voltage ADC Divider Top Resistor"
 			(at 342.9 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -13324,7 +13691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=LQM21PN"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Murata_DFE2520_Inductor.pdf"
 			(at 313.69 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13335,7 +13702,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Murata DFE252012F 1.5uH Shielded Power Inductor (TPS63031 3.3V Buck-Boost), 1008/2520"
 			(at 313.69 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13450,6 +13817,7 @@
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 116.84 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13589,7 +13957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 82.55 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13600,7 +13968,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "5.1k 1% 0.1W 0603 Resistor (USB-C J1 CC1 UFP Pull-Down)"
 			(at 82.55 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13701,7 +14069,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 162.56 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13712,7 +14080,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1.5k 1% 0.1W 0603 Resistor (BQ24074 ILIM = ~1.07A, used only in ILIM mode when the USB-C source advertises 1.5A or 3A)"
 			(at 162.56 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13773,7 +14141,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 215.9 119.38 0)
+		(at 236.22 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13783,7 +14151,7 @@
 		(dnp no)
 		(uuid "f761a118-2947-46f3-a8e8-b8b6c0148456")
 		(property "Reference" "#PWR704"
-			(at 215.9 119.38 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13794,7 +14162,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 215.646 115.062 0)
+			(at 235.966 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13804,7 +14172,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 119.38 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13815,7 +14183,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 119.38 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13826,7 +14194,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 215.9 119.38 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13891,7 +14259,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com"
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Yageo_RC0603.pdf"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -13902,7 +14270,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1M 1% 0603 Battery Voltage ADC Divider Bottom Resistor"
 			(at 342.9 165.1 0)
 			(hide yes)
 			(show_name no)

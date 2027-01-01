@@ -85,16 +85,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 40.64) (xy 246.38 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1242dcb1-9d3e-47e7-9452-1062ad1bce9b")
-	)
-	(wire
-		(pts
 			(xy 86.36 50.8) (xy 93.98 50.8)
 		)
 		(stroke
@@ -145,23 +135,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 53.34) (xy 210.82 53.34)
+			(xy 203.2 50.8) (xy 210.82 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3be8c5b1-eef2-4538-97dd-457799099253")
-	)
-	(wire
-		(pts
-			(xy 203.2 40.64) (xy 210.82 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f1f23c4-fc5d-4995-9601-3f4d60f0b954")
 	)
 	(wire
 		(pts
@@ -225,26 +205,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 45.72) (xy 210.82 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7265cc7d-1744-4af5-9f45-31d3243c350d")
-	)
-	(wire
-		(pts
-			(xy 203.2 43.18) (xy 210.82 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8834cc08-b426-435e-8b28-462ca84aa94d")
-	)
-	(wire
-		(pts
 			(xy 203.2 60.96) (xy 210.82 60.96)
 		)
 		(stroke
@@ -252,16 +212,6 @@
 			(type default)
 		)
 		(uuid "9018ce8a-f7bc-4913-9d01-a22133823917")
-	)
-	(wire
-		(pts
-			(xy 254 43.18) (xy 246.38 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92495197-7ccd-4db7-abd5-faa82b98a67e")
 	)
 	(wire
 		(pts
@@ -282,16 +232,6 @@
 			(type default)
 		)
 		(uuid "a04c0a23-ac63-4c97-a67a-0cadeb0bd598")
-	)
-	(wire
-		(pts
-			(xy 254 45.72) (xy 246.38 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1b4154e-5c77-4c81-85f6-219f5ab53274")
 	)
 	(wire
 		(pts
@@ -394,7 +334,7 @@
 		(uuid "087e2653-53e3-4e70-b6d2-9fa852bb1e3f")
 	)
 	(label "IMU_INT1"
-		(at 210.82 53.34 0)
+		(at 210.82 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -473,16 +413,6 @@
 		)
 		(uuid "45a8fb86-6030-4891-82d9-b7ffdf61fcf5")
 	)
-	(label "SENS_SCK"
-		(at 210.82 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "46235235-8f4e-4a6b-b792-6cfa3d727c4d")
-	)
 	(label "I2C_SCL"
 		(at 124.46 55.88 180)
 		(effects
@@ -492,26 +422,6 @@
 			(justify right bottom)
 		)
 		(uuid "470a99f2-b3fd-4736-ba47-2698960914cb")
-	)
-	(label "SENS_MOSI"
-		(at 210.82 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4cda122b-2793-42c3-aa30-3e77b2ef91d4")
-	)
-	(label "SENS_MISO"
-		(at 246.38 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4db65955-5b26-45d2-930b-ffc181d1d874")
 	)
 	(label "CHG_CE"
 		(at 124.46 60.96 180)
@@ -523,7 +433,7 @@
 		)
 		(uuid "4f25881a-7f2a-48a3-9d65-d60452704b0e")
 	)
-	(label "BARO_CS"
+	(label "BARO_INT"
 		(at 210.82 48.26 0)
 		(effects
 			(font
@@ -542,36 +452,6 @@
 			(justify right bottom)
 		)
 		(uuid "5edf820a-8581-404e-9c21-9614beb9b926")
-	)
-	(label "SENS_MOSI"
-		(at 246.38 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7723d06a-170f-446b-83bf-e98b7c3e0842")
-	)
-	(label "SENS_MISO"
-		(at 210.82 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a561576-05af-4508-97f8-508d6972e017")
-	)
-	(label "SENS_SCK"
-		(at 246.38 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7fdac6bd-9091-49d2-8117-a9dda49a6ae0")
 	)
 	(label "BAT_ADC"
 		(at 124.46 50.8 180)
@@ -683,7 +563,7 @@
 		)
 		(uuid "d98594c1-090f-4da4-bc64-3f4b7b8fcf15")
 	)
-	(label "BARO_CS"
+	(label "BARO_INT"
 		(at 246.38 48.26 180)
 		(effects
 			(font
@@ -782,37 +662,7 @@
 				(justify left top)
 			)
 		)
-		(pin "SENS_SCK" input
-			(at 254 40.64 180)
-			(uuid "8bc512f8-404f-4755-9007-cc47f9b152d2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SENS_MOSI" input
-			(at 254 43.18 180)
-			(uuid "d998c067-8d18-416a-9286-cc02de5583da")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SENS_MISO" output
-			(at 254 45.72 180)
-			(uuid "ab7c9b8d-3b4e-4dd9-a350-2a2152437beb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BARO_CS" input
+		(pin "BARO_INT" output
 			(at 254 48.26 180)
 			(uuid "18505cc4-9e8d-409b-9225-957ccfcdbfee")
 			(effects
@@ -979,37 +829,7 @@
 				(justify left)
 			)
 		)
-		(pin "SENS_SCK" output
-			(at 203.2 40.64 0)
-			(uuid "d5c85396-d1bb-4a5b-abf4-6dc7301cb45b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SENS_MOSI" output
-			(at 203.2 43.18 0)
-			(uuid "ced2ebd1-e917-45db-bb4f-b4a9913a0664")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SENS_MISO" input
-			(at 203.2 45.72 0)
-			(uuid "5b29b2e4-6f56-4129-be0f-b7acdb5572da")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "BARO_CS" output
+		(pin "BARO_INT" input
 			(at 203.2 48.26 0)
 			(uuid "9a7c09c0-b289-4986-a29b-c46a3b756793")
 			(effects
@@ -1020,7 +840,7 @@
 			)
 		)
 		(pin "IMU_INT1" input
-			(at 203.2 53.34 0)
+			(at 203.2 50.8 0)
 			(uuid "e834ebf9-7b8d-4508-9638-4d0837791210")
 			(effects
 				(font

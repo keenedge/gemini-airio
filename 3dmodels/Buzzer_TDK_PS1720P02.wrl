@@ -1,0 +1,34 @@
+#VRML V2.0 utf8
+# TDK PS1720P02 piezo buzzer, simplified: dia 17 x 8 mm body, 2 flat pins 0.4x0.65x4 mm at 10 mm pitch
+Transform {
+  translation 0.00000 0.00000 1.57480
+  rotation 1 0 0 1.5708
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.06 0.06 0.07 specularColor 0.2 0.2 0.2 shininess 0.3 } }
+    geometry Cylinder { radius 3.34646 height 3.14961 }
+  } ]
+}
+Transform {
+  translation 0.00000 0.00000 3.15354
+  rotation 1 0 0 1.5708
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.0 0.0 0.0 specularColor 0.2 0.2 0.2 shininess 0.3 } }
+    geometry Cylinder { radius 0.39370 height 0.01575 }
+  } ]
+}
+Transform {
+  translation -1.96850 0.00000 -0.78740
+  rotation 0 0 1 0
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.82 0.82 0.85 specularColor 0.2 0.2 0.2 shininess 0.8 } }
+    geometry Box { size 0.25591 0.15748 1.57480 }
+  } ]
+}
+Transform {
+  translation 1.96850 0.00000 -0.78740
+  rotation 0 0 1 0
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.82 0.82 0.85 specularColor 0.2 0.2 0.2 shininess 0.8 } }
+    geometry Box { size 0.25591 0.15748 1.57480 }
+  } ]
+}
